@@ -1,0 +1,11 @@
+{"id":"lmAe64fV","at":"2026-12-26T08:36:24.721Z","ms":9,"error":"page.evaluate: Error: Stockfish worker failed to load. Retry analysis."}
+{"id":"Gqg8Fgan","at":"2026-12-26T09:21:54.587Z","ms":2315989,"error":"Game budget exceeded"}
+{"id":"B4ssjD50","at":"2026-12-26T09:21:54.745Z","ms":2310657,"error":"Game budget exceeded"}
+{"id":"AU7JwUeu","at":"2026-12-26T09:21:54.840Z","ms":2298796,"error":"Game budget exceeded"}
+{"id":"Kh5EU4vZ","at":"2026-12-26T09:21:55.002Z","ms":2292071,"error":"Game budget exceeded"}
+{"id":"Qy8Ts0WW","at":"2026-12-26T09:21:55.002Z","ms":2287537,"error":"Game budget exceeded"}
+{"id":"cyfDpuhO","at":"2026-12-26T09:21:55.002Z","ms":2286488,"error":"Game budget exceeded"}
+{"id":"Cl9l1KE7","at":"2026-12-26T09:49:28.479Z","ms":139759,"error":"page.evaluate: Error: Stockfish analysis timed out."}
+{"id":"ZnDvFkLr","at":"2026-12-26T09:53:25.533Z","ms":244415,"error":"page.evaluate: Error: Stockfish analysis timed out."}
+{"id":"Cl9l1KE7","at":"2026-12-26T09:57:20.573Z","ms":138878,"error":"page.evaluate: Error: Stockfish analysis timed out."}
+{"id":"ZnDvFkLr","at":"2026-12-26T09:58:36.895Z","ms":211155,"error":"page.evaluate: Error: Stockfish analysis timed out."}

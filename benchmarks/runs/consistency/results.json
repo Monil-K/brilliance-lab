@@ -1,0 +1,196 @@
+{
+  "games": {
+    "planned": 1000,
+    "completed": 998,
+    "unresolved": 2,
+    "failedAttempts": 11
+  },
+  "plies": 69083,
+  "baseline": {
+    "alerts": 208,
+    "per1000Moves": 3.01,
+    "gamesWithAlert": 173,
+    "supported": {
+      "count": 206,
+      "of": 208,
+      "percent": 99,
+      "wilson95": [
+        96.6,
+        99.7
+      ]
+    },
+    "exactBest": {
+      "count": 188,
+      "of": 208,
+      "percent": 90.4,
+      "wilson95": [
+        85.6,
+        93.7
+      ]
+    }
+  },
+  "candidate": {
+    "alerts": 209,
+    "per1000Moves": 3.03,
+    "gamesWithAlert": 174,
+    "supported": {
+      "count": 207,
+      "of": 209,
+      "percent": 99,
+      "wilson95": [
+        96.6,
+        99.7
+      ]
+    },
+    "exactBest": {
+      "count": 188,
+      "of": 209,
+      "percent": 90,
+      "wilson95": [
+        85.1,
+        93.3
+      ]
+    }
+  },
+  "added": [
+    {
+      "game": "https://lichess.org/0W7Swerk#70",
+      "move": "Reg3",
+      "played": 420,
+      "bestOther": 432,
+      "loss": 7,
+      "safe": true
+    }
+  ],
+  "removed": [],
+  "unsupported": [
+    {
+      "game": "https://lichess.org/5VQLYUyX#61",
+      "move": "Qe1+",
+      "played": 873,
+      "bestOther": 927,
+      "loss": 81,
+      "safe": false,
+      "baseline": true,
+      "candidate": true
+    },
+    {
+      "game": "https://lichess.org/7Q5ExwpI#16",
+      "move": "Nxd5",
+      "played": -127,
+      "bestOther": -84,
+      "loss": 38,
+      "safe": false,
+      "baseline": true,
+      "candidate": true
+    }
+  ],
+  "coverage": {
+    "all": {
+      "baseline": {
+        "count": 70,
+        "of": 115,
+        "percent": 60.9,
+        "wilson95": [
+          51.7,
+          69.3
+        ]
+      },
+      "candidate": {
+        "count": 70,
+        "of": 115,
+        "percent": 60.9,
+        "wilson95": [
+          51.7,
+          69.3
+        ]
+      }
+    },
+    "outside winning positions": {
+      "baseline": {
+        "count": 36,
+        "of": 44,
+        "percent": 81.8,
+        "wilson95": [
+          68,
+          90.5
+        ]
+      },
+      "candidate": {
+        "count": 36,
+        "of": 44,
+        "percent": 81.8,
+        "wilson95": [
+          68,
+          90.5
+        ]
+      }
+    },
+    "winning, another move also wins": {
+      "baseline": {
+        "count": 9,
+        "of": 46,
+        "percent": 19.6,
+        "wilson95": [
+          10.7,
+          33.2
+        ]
+      },
+      "candidate": {
+        "count": 9,
+        "of": 46,
+        "percent": 19.6,
+        "wilson95": [
+          10.7,
+          33.2
+        ]
+      }
+    },
+    "winning, only the sacrifice wins": {
+      "baseline": {
+        "count": 25,
+        "of": 25,
+        "percent": 100,
+        "wilson95": [
+          86.7,
+          100
+        ]
+      },
+      "candidate": {
+        "count": 25,
+        "of": 25,
+        "percent": 100,
+        "wilson95": [
+          86.7,
+          100
+        ]
+      }
+    }
+  },
+  "pairedChange95pp": {
+    "alertsPer1000Games": [
+      0,
+      3.01
+    ],
+    "engineSupport": [
+      0,
+      0.02
+    ],
+    "coverageAll": [
+      0,
+      0
+    ],
+    "coverageWhereItMatters": [
+      0,
+      0
+    ]
+  },
+  "cost": {
+    "baselineMinutes": 224.9,
+    "extraSeconds": 0,
+    "extraSearches": 0,
+    "movesWithExtra": 0,
+    "retries": 2,
+    "extraRetries": 0
+  }
+}

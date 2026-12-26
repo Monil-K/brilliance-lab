@@ -1,0 +1,13 @@
+{
+  "identity": "f870fb2b93b9132766cb5d6d9d3f80fe3ed9021399dd7358116398c0e1063f06",
+  "started": "2026-12-26T09:59:29.178Z",
+  "sample": "benchmarks/runs/thousand/sample.json",
+  "games": 83,
+  "mode": "cleared before every move",
+  "engine": "Stockfish 18 lite single",
+  "depths": [
+    12,
+    15,
+    18
+  ]
+}

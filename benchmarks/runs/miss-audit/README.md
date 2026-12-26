@@ -1,5 +1,7 @@
 # Why the detector rejected 43 accepted sacrifices
 
+> **Later finding.** These traces repeat whole-game reviews as they worked then, with Stockfish's memory kept between moves. With [consistent grading](../consistency/README.md), 22.Rd5 is awarded by the same detector without any change.
+
 **Most rejections were right.** Of the 38 misses in winning positions, 36 have another move that also wins without the sacrifice. Two do not, and those are the ones to recover: **22.Rd5** in eFdYjlig and, less clearly, **20...Rxh4** in kW9r55NR. None of the five misses outside winning positions is a strong case.
 
 These are engine facts plus my own reading of the chess. No human reviewer has judged any of these moves.

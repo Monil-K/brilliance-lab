@@ -3,7 +3,8 @@
 **Reading this as another agent or reviewer?** This public repository is a read-only snapshot for everyone except its owner. Clone it, then follow [Development](#development) to run and test it. Current work:
 
 - [Why the detector rejected 43 sacrifices](benchmarks/runs/miss-audit/README.md) is finished.
-- The fix that came out of it is now in the app ([src/lib/sacrifice.ts](src/lib/sacrifice.ts)). It was tested on [1,000 new games](benchmarks/runs/fresh/README.md) under a rule written beforehand. It added two awards and removed none, so treat it as a small, safe correction.
+- The app now gives a move [the same grade alone and in a whole-game review](benchmarks/runs/consistency/README.md). Another agent's audit found that it did not.
+- A detector change from the first study was tried and then removed, because it failed its own rule once grading was consistent. It is kept in [scripts/comparison/candidate](scripts/comparison/candidate).
 - [Future Paths](benchmarks/runs/paths/README.md) was tested on 320 new positions. Its suggestions were sound, but it suggested nothing on 200 ordinary positions.
 - Start with the [continuation note](CONTINUATION.md) for the current state and next steps.
 - Four `*.private.json` files are left out on purpose. They are the answer keys for the blinded human review. `HANDOFF_MANIFEST.sha256` still lists them, so a checksum run reports those four as missing. It also reports edited files, such as this one, as changed.

@@ -1,5 +1,7 @@
 # Future Paths results
 
+> **Rechecked on the final code.** After these runs the detector change was [removed](../consistency/README.md). The 320 planned positions were run again without Maia (`final-ordinary`, `final-tactical`) and gave the same suggestions. In the extra check below, one immediate suggestion disappeared (4UqFadNO 40.Nxc2), so 145 of 172 became 144 of 172. The second question gave identical answers.
+
 26 December 2026. The [plan](PLAN.md) was committed before the fresh runs. The planner was not changed. Suggestions were checked by full-network Stockfish 18 at depth 19.
 
 **Outcome: what the coach suggests is sound, but it suggests very little.** On 200 ordinary positions it suggested nothing. Maia made no difference to any suggestion.

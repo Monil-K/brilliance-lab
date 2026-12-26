@@ -1,0 +1,2098 @@
+[
+ {
+  "id": "3HgHS5RC",
+  "index": 51,
+  "san": "Nc3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "a3Jd3aag",
+  "index": 64,
+  "san": "Rxe4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "auLN1x8e",
+  "index": 56,
+  "san": "Bxb6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "lLHCNrRv",
+  "index": 58,
+  "san": "Nh5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "lLHCNrRv",
+  "index": 43,
+  "san": "Rxf3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "cHANYM53",
+  "index": 75,
+  "san": "Rxe7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "msaqzEU7",
+  "index": 36,
+  "san": "Ne5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "msaqzEU7",
+  "index": 41,
+  "san": "Qxd2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "8QBpGlIS",
+  "index": 28,
+  "san": "Rxd6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "5TUi58In",
+  "index": 56,
+  "san": "Rexe3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "8QBpGlIS",
+  "index": 36,
+  "san": "Nb6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "w1M4iaFB",
+  "index": 38,
+  "san": "Nb5",
+  "label": "Good",
+  "wholeGame": "Good",
+  "agree": true
+ },
+ {
+  "id": "wEfPz8mn",
+  "index": 61,
+  "san": "Rxe6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "4tleIbDK",
+  "index": 54,
+  "san": "Rxf1",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "UxUSXpCB",
+  "index": 109,
+  "san": "Rxb3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "EcIrKCAx",
+  "index": 45,
+  "san": "Qxc1+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "BD7yakII",
+  "index": 30,
+  "san": "Nxh5+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "BD7yakII",
+  "index": 28,
+  "san": "Nxf6+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "XvLTPaW4",
+  "index": 20,
+  "san": "Nf5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "53lJASGf",
+  "index": 40,
+  "san": "Nxh5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "HbtbTlus",
+  "index": 22,
+  "san": "Nxe6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "V3kEcs2Q",
+  "index": 21,
+  "san": "Bxh2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "BD7yakII",
+  "index": 26,
+  "san": "Nd5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "mVxIVvjt",
+  "index": 54,
+  "san": "Rxf8+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "B5zyKHe8",
+  "index": 60,
+  "san": "Nf8+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "B5zyKHe8",
+  "index": 56,
+  "san": "Nxg6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "laMcfIfx",
+  "index": 63,
+  "san": "Rxc7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "xLbSxpiC",
+  "index": 46,
+  "san": "exf5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "xLbSxpiC",
+  "index": 52,
+  "san": "Bxf7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "AdcEMXox",
+  "index": 56,
+  "san": "Nxc2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "yeMDly5P",
+  "index": 28,
+  "san": "Bxh7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "hubtJWAa",
+  "index": 56,
+  "san": "Bxa6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "53lJASGf",
+  "index": 44,
+  "san": "Re5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "lhtQrMUr",
+  "index": 30,
+  "san": "Nxf3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "WvyFkOo0",
+  "index": 36,
+  "san": "Rxd3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "B6URpBVZ",
+  "index": 46,
+  "san": "Rxe8+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "Ily6zyCV",
+  "index": 44,
+  "san": "Rxc7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "eqBxVF1E",
+  "index": 50,
+  "san": "Bg4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "lKS18mKP",
+  "index": 7,
+  "san": "Nxe4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "XtWQz0dg",
+  "index": 49,
+  "san": "Rxe3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "b7UuZLNI",
+  "index": 36,
+  "san": "Rxb4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "PRuZBmEg",
+  "index": 77,
+  "san": "Bxf2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "dNSdY6CX",
+  "index": 55,
+  "san": "Rxc8",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "JBZZU0vd",
+  "index": 31,
+  "san": "Rxe4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "ANG7vKS5",
+  "index": 66,
+  "san": "Rxg7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "hJhBQ2VJ",
+  "index": 38,
+  "san": "Nxf7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "PnE9XlFx",
+  "index": 48,
+  "san": "Rxd3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "oqgvm2vo",
+  "index": 63,
+  "san": "Nb3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "QuBiWoM8",
+  "index": 26,
+  "san": "Nc4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "7xaqhdMC",
+  "index": 78,
+  "san": "Rxe5",
+  "label": "Good",
+  "wholeGame": "Good",
+  "agree": true
+ },
+ {
+  "id": "ojhcMnk8",
+  "index": 29,
+  "san": "Ne4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "7xaqhdMC",
+  "index": 62,
+  "san": "Rxd3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "PL5T8qcW",
+  "index": 18,
+  "san": "Bxd7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "29j2hLar",
+  "index": 36,
+  "san": "Rxd6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "aPLKpDod",
+  "index": 67,
+  "san": "Qxh3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "Xo2a45p0",
+  "index": 12,
+  "san": "Nxg6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "PnE9XlFx",
+  "index": 50,
+  "san": "Qe5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "hE3iGwsH",
+  "index": 16,
+  "san": "Bd5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "AqLdddUp",
+  "index": 26,
+  "san": "Bxb6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "ZxP01PRg",
+  "index": 46,
+  "san": "Rxe1",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "cFES5mGU",
+  "index": 54,
+  "san": "dxe5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "0VDvrVZO",
+  "index": 41,
+  "san": "Nf3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "cFES5mGU",
+  "index": 44,
+  "san": "Bxg5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "N5a9lIcr",
+  "index": 51,
+  "san": "gxf5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "xfVzxdQw",
+  "index": 39,
+  "san": "Nxc4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "djkwm8v0",
+  "index": 39,
+  "san": "e3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "2wZa1ixN",
+  "index": 35,
+  "san": "Nxe4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "JvhgIkBw",
+  "index": 28,
+  "san": "Nxf7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "zmLhe5cr",
+  "index": 36,
+  "san": "Nxf7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "Y6r65dhN",
+  "index": 61,
+  "san": "Rxb2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "uIqALnP2",
+  "index": 50,
+  "san": "Rxe2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "5vgB7JNH",
+  "index": 23,
+  "san": "Ne6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "8H4sCPx6",
+  "index": 28,
+  "san": "Bh6+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "bRQrz23C",
+  "index": 108,
+  "san": "Nf5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "RywA8cXu",
+  "index": 102,
+  "san": "Qxg3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "yMZIYZh3",
+  "index": 65,
+  "san": "Rxe2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "WuWv8cEa",
+  "index": 22,
+  "san": "Nxc7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "WuWv8cEa",
+  "index": 29,
+  "san": "Kxe7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "Nau13cZD",
+  "index": 70,
+  "san": "Qg2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "75RyyAAR",
+  "index": 45,
+  "san": "Rxc3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "OfHew3eq",
+  "index": 28,
+  "san": "Ba5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "vRlgzgDi",
+  "index": 50,
+  "san": "Nxe5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "yAJHxDny",
+  "index": 31,
+  "san": "Nxg4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "OfHew3eq",
+  "index": 92,
+  "san": "Kxe4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "ZgPHfMam",
+  "index": 26,
+  "san": "Rxf2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "UCrQssOE",
+  "index": 59,
+  "san": "Bxe4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "plYg6UN1",
+  "index": 18,
+  "san": "Nc3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "plYg6UN1",
+  "index": 39,
+  "san": "Qxe1+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "plYg6UN1",
+  "index": 41,
+  "san": "Rc1+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "SMNcfkHS",
+  "index": 31,
+  "san": "Nxf2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "plYg6UN1",
+  "index": 42,
+  "san": "Ke2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "W7pXn7GM",
+  "index": 34,
+  "san": "Rxf6+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "d5dkpifY",
+  "index": 63,
+  "san": "Rd2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "d5dkpifY",
+  "index": 59,
+  "san": "Rd2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "4xjiB53z",
+  "index": 38,
+  "san": "Bf4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "K1eim6uW",
+  "index": 41,
+  "san": "g6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "UW9JbVMO",
+  "index": 48,
+  "san": "Qxd7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "pjRiulTy",
+  "index": 51,
+  "san": "Nxf2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "pjRiulTy",
+  "index": 49,
+  "san": "Nxh3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "aN13r1MG",
+  "index": 20,
+  "san": "Bxf3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "NI4af2jS",
+  "index": 55,
+  "san": "Nxg3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "kRrs9atx",
+  "index": 14,
+  "san": "Qxb7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "JfIxhBjO",
+  "index": 37,
+  "san": "Rxd4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "0gzREt1M",
+  "index": 49,
+  "san": "Nxf2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "StsvU6Hv",
+  "index": 54,
+  "san": "Ng4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "4xjiB53z",
+  "index": 40,
+  "san": "Rxe6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "uqFuioQy",
+  "index": 62,
+  "san": "Rxe4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "1HG1Owxp",
+  "index": 117,
+  "san": "Kf1",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "J3eGk10W",
+  "index": 14,
+  "san": "Nxc7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "5VQLYUyX",
+  "index": 61,
+  "san": "Qe1+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "70PKEcJ4",
+  "index": 8,
+  "san": "Nc3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "qCGLWX8h",
+  "index": 92,
+  "san": "Qxh6+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "5rtOCrsO",
+  "index": 62,
+  "san": "Rxd2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "ijjaPkQ0",
+  "index": 42,
+  "san": "Rxh7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "U2Fs3oQF",
+  "index": 51,
+  "san": "Rxf3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "TChVPmK5",
+  "index": 39,
+  "san": "Bxf5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "e9A5CK23",
+  "index": 47,
+  "san": "Nb3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "LRTTsbQd",
+  "index": 55,
+  "san": "Rhf8",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "LRTTsbQd",
+  "index": 57,
+  "san": "Rxf8",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "eyXUoeT0",
+  "index": 79,
+  "san": "Rxa5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "dcOlBMK3",
+  "index": 28,
+  "san": "Nxg5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "dcOlBMK3",
+  "index": 30,
+  "san": "Nxf7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "03QKWrDj",
+  "index": 30,
+  "san": "Bxg5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "5qZY9HUZ",
+  "index": 82,
+  "san": "Bxb1",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "rMDkC6CU",
+  "index": 24,
+  "san": "Nxc6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "JfIxhBjO",
+  "index": 43,
+  "san": "Nxh3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "XPOT7oYV",
+  "index": 45,
+  "san": "Qc6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "XPOT7oYV",
+  "index": 48,
+  "san": "Bc5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "bA1iYPc8",
+  "index": 37,
+  "san": "Rd6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "0XVgs3nR",
+  "index": 19,
+  "san": "Nxg3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "rMDkC6CU",
+  "index": 22,
+  "san": "Nxe5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "0uZQ7fX5",
+  "index": 23,
+  "san": "Qxd6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "HldR6J9y",
+  "index": 27,
+  "san": "Bxe4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "AJBLaOKu",
+  "index": 49,
+  "san": "axb6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "RYanufof",
+  "index": 40,
+  "san": "Qxc6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "7Q5ExwpI",
+  "index": 16,
+  "san": "Nxd5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "BbfZHzJZ",
+  "index": 13,
+  "san": "Nxg3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "sBtAwMCj",
+  "index": 24,
+  "san": "Ng5",
+  "label": "Great",
+  "wholeGame": "Great",
+  "agree": true
+ },
+ {
+  "id": "0tjjAwYE",
+  "index": 37,
+  "san": "Nxd4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "pDraeZIn",
+  "index": 118,
+  "san": "Rxa6+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "0tjjAwYE",
+  "index": 56,
+  "san": "Bb5+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "PMg1XNJx",
+  "index": 78,
+  "san": "Rxe2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "sBtAwMCj",
+  "index": 34,
+  "san": "Be3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "hwWOSdJF",
+  "index": 32,
+  "san": "Nxc6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "PMg1XNJx",
+  "index": 44,
+  "san": "Qxf7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "4TM6KQ8N",
+  "index": 18,
+  "san": "Ne6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "3fg5wRBG",
+  "index": 50,
+  "san": "Bxe5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "0W7Swerk",
+  "index": 70,
+  "san": "Reg3",
+  "label": "Best",
+  "wholeGame": "Best",
+  "agree": true
+ },
+ {
+  "id": "iySDK3bs",
+  "index": 29,
+  "san": "bxc6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "s8Y4ImFB",
+  "index": 29,
+  "san": "Bxb4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "kldPHG4T",
+  "index": 40,
+  "san": "Nxc4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "GicjBjYq",
+  "index": 56,
+  "san": "Re8+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "CX3HuTQC",
+  "index": 27,
+  "san": "Qxd4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "mEdVvWPG",
+  "index": 54,
+  "san": "Nxd4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "epVWB33a",
+  "index": 13,
+  "san": "Bxf2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "vmXTEEqW",
+  "index": 31,
+  "san": "Nc3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "0H9scbRS",
+  "index": 27,
+  "san": "Bxg3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "1qSzictg",
+  "index": 25,
+  "san": "Be5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "uqFuioQy",
+  "index": 25,
+  "san": "Bxg3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "iyN84avL",
+  "index": 23,
+  "san": "Nd5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "xmOU22Zs",
+  "index": 60,
+  "san": "Rxa7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "y6tUU5bW",
+  "index": 39,
+  "san": "Be6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "H84Xa4oG",
+  "index": 60,
+  "san": "Rh7+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "y6tUU5bW",
+  "index": 42,
+  "san": "Nd5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "iyN84avL",
+  "index": 35,
+  "san": "Nxd6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "y6tUU5bW",
+  "index": 20,
+  "san": "Nxe5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "HEjBQakh",
+  "index": 67,
+  "san": "Rxg2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "etdlSj2o",
+  "index": 33,
+  "san": "Nd3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "d6gmtMYm",
+  "index": 37,
+  "san": "Na3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "igkQz6nM",
+  "index": 27,
+  "san": "Nxg3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "eTtRMw5B",
+  "index": 47,
+  "san": "Rxg5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "p6de7Jj8",
+  "index": 61,
+  "san": "Rxf3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "d6gmtMYm",
+  "index": 63,
+  "san": "Rxa3+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "3zt0Ki8R",
+  "index": 27,
+  "san": "Nxf6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "Eo4av7Mh",
+  "index": 14,
+  "san": "Nxe5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "Eo4av7Mh",
+  "index": 41,
+  "san": "Rxe8",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "MWPEsNHg",
+  "index": 41,
+  "san": "Bxg4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "puYtGHGI",
+  "index": 13,
+  "san": "Nxg3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "JCyrp7je",
+  "index": 37,
+  "san": "Rxg3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "wDPHw476",
+  "index": 52,
+  "san": "Bxc5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "JFBV06DE",
+  "index": 7,
+  "san": "Nxe4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "f6vEw7Yx",
+  "index": 69,
+  "san": "Rxc8",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "IzKYP1rg",
+  "index": 39,
+  "san": "Ng4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "FjXYvaCs",
+  "index": 37,
+  "san": "Bxe3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "x99RVxZr",
+  "index": 49,
+  "san": "Rxf2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "ItmF8erq",
+  "index": 6,
+  "san": "Nxe5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "99wGloRl",
+  "index": 49,
+  "san": "Qxg2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "hbOpyU6K",
+  "index": 35,
+  "san": "Be4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "BAJsPNl1",
+  "index": 40,
+  "san": "Nd5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "nriQwj53",
+  "index": 83,
+  "san": "Nxa6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "hqTW4fbC",
+  "index": 49,
+  "san": "Nd7",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "nriQwj53",
+  "index": 59,
+  "san": "Nd5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "j7yzjBF3",
+  "index": 23,
+  "san": "Bxe5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "TgIna0iI",
+  "index": 76,
+  "san": "Bxc6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "ciPMQyaG",
+  "index": 99,
+  "san": "b2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "xPi7O3Si",
+  "index": 75,
+  "san": "Bxg2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "xKZtQj3k",
+  "index": 37,
+  "san": "Nxg3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "vmMKNHzO",
+  "index": 53,
+  "san": "Rxh6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "TgIna0iI",
+  "index": 30,
+  "san": "Bf4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "tYa27t65",
+  "index": 69,
+  "san": "Nxf3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "cdjfTK64",
+  "index": 33,
+  "san": "Qxd6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "YE0KXEih",
+  "index": 45,
+  "san": "Bxc3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "ciPMQyaG",
+  "index": 51,
+  "san": "Bxc4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "AibENwDp",
+  "index": 59,
+  "san": "Bxf2+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "tRSLBxbR",
+  "index": 29,
+  "san": "Bxb4+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "yIYgB8i2",
+  "index": 64,
+  "san": "Bd2",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "niHB3vH8",
+  "index": 104,
+  "san": "Nxb3",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "AibENwDp",
+  "index": 42,
+  "san": "Bxe6+",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "UxUSXpCB",
+  "index": 115,
+  "san": "Rxe5",
+  "label": "Mistake",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "hilSKRQa",
+  "index": 25,
+  "san": "Bd6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "3t2VchkF",
+  "index": 127,
+  "san": "Bxh6",
+  "label": "Great",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "qRP5hmLP",
+  "index": 37,
+  "san": "Ba6",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "eEmlwPAn",
+  "index": 106,
+  "san": "Nxg2+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "5VFJDVeM",
+  "index": 38,
+  "san": "Ne4",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "s3HqW1Dd",
+  "index": 28,
+  "san": "Ng5",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "0h5fpBIk",
+  "index": 55,
+  "san": "Nxd3+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "yG4JROkV",
+  "index": 25,
+  "san": "Rxf7",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "nQkiUJCy",
+  "index": 52,
+  "san": "Rxc8",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "ClZREy0y",
+  "index": 40,
+  "san": "Nxb5",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "XtWQz0dg",
+  "index": 53,
+  "san": "Be5+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "oRxOvW3P",
+  "index": 23,
+  "san": "Nxg2",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "mWcXok7C",
+  "index": 72,
+  "san": "Nxb4",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "OfHew3eq",
+  "index": 105,
+  "san": "Nxh6",
+  "label": "Excellent",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "NnGcXCg4",
+  "index": 96,
+  "san": "Nxh4",
+  "label": "Inaccuracy",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "BoFkxxoX",
+  "index": 35,
+  "san": "Nxd4",
+  "label": "Great",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "GadB7YTF",
+  "index": 77,
+  "san": "Qgg4+",
+  "label": "Blunder",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "1AAEo79j",
+  "index": 61,
+  "san": "Nd5",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "ZPbEamEK",
+  "index": 41,
+  "san": "Ne4",
+  "label": "Inaccuracy",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "z4wH0ifa",
+  "index": 95,
+  "san": "Qxe2+",
+  "label": "Mistake",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "XLw3O1DB",
+  "index": 95,
+  "san": "Rxf2",
+  "label": "Mistake",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "XLw3O1DB",
+  "index": 103,
+  "san": "Qxg3+",
+  "label": "Mistake",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "ZPbEamEK",
+  "index": 51,
+  "san": "Nf3+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "J3eGk10W",
+  "index": 12,
+  "san": "Qxd5",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "StsvU6Hv",
+  "index": 90,
+  "san": "Qxc6+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "eH27PFPX",
+  "index": 74,
+  "san": "Ng5+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "Z1ZuCEgr",
+  "index": 86,
+  "san": "Rxd5",
+  "label": "Great",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "uExg8uEQ",
+  "index": 52,
+  "san": "Qf8+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "4Djmx15L",
+  "index": 41,
+  "san": "Bxc3",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "hTcvaMgr",
+  "index": 70,
+  "san": "Rh8+",
+  "label": "Inaccuracy",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "H4QLUyic",
+  "index": 52,
+  "san": "Rxd5",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "t5GGBja7",
+  "index": 56,
+  "san": "Rxc8+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "N50qh6OH",
+  "index": 94,
+  "san": "Nf5",
+  "label": "Inaccuracy",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "ZDcKkkVy",
+  "index": 79,
+  "san": "Nf2+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "O0enwYkx",
+  "index": 73,
+  "san": "Rxh5+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "oKBeFNAp",
+  "index": 68,
+  "san": "Rxh7+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "0JaHxdlT",
+  "index": 40,
+  "san": "Bxg6",
+  "label": "Brilliant",
+  "wholeGame": "Brilliant",
+  "agree": true
+ },
+ {
+  "id": "HoVW59c9",
+  "index": 47,
+  "san": "Rxe3",
+  "label": "Inaccuracy",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "3zt0Ki8R",
+  "index": 82,
+  "san": "Qxh2+",
+  "label": "Blunder",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "unVRLCvp",
+  "index": 82,
+  "san": "Rd8+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "kMYss0us",
+  "index": 96,
+  "san": "Rxh4+",
+  "label": "Blunder",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "ZUURGVpk",
+  "index": 49,
+  "san": "Rxg3",
+  "label": "Inaccuracy",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "puYtGHGI",
+  "index": 70,
+  "san": "Nxg7",
+  "label": "Blunder",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "2eClmsuR",
+  "index": 56,
+  "san": "Nxd6",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "1HwZMD4X",
+  "index": 53,
+  "san": "Bxg2+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "We2uZQDv",
+  "index": 88,
+  "san": "Bc4",
+  "label": "Inaccuracy",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "MRyCY2pU",
+  "index": 34,
+  "san": "Bxg5",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "IDTLEnmh",
+  "index": 111,
+  "san": "Bxf4",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "ByiYznAM",
+  "index": 16,
+  "san": "Bf7+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "ZZn6pLI3",
+  "index": 58,
+  "san": "Rxc2",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "4E56QTSa",
+  "index": 40,
+  "san": "Nf5+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "8H4sCPx6",
+  "index": 12,
+  "san": "Bxh7+",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ },
+ {
+  "id": "iSfUiSH4",
+  "index": 32,
+  "san": "Rxd4",
+  "label": "Best",
+  "wholeGame": null,
+  "agree": true
+ }
+]

@@ -1,5 +1,7 @@
 # Fresh-game results
 
+> **Superseded.** These numbers describe whole-game reviews before grading was made consistent. The candidate below was adopted and later removed. See [the rerun](../consistency/README.md).
+
 26 December 2026. The [plan and adoption rule](PLAN.md) were committed before any result was read. Numbers come from [results.json](results.json).
 
 **Outcome: all five adoption conditions hold.** The change is safe on these games. It added 2 awards in 69,050 moves, so this run does not show a real gain in coverage.

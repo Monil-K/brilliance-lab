@@ -1,0 +1,14 @@
+{
+  "identity": "392441900ee75ff61b7a9344cc7c2eb7ca1996bacc8d8b60de8c7f8b8acac9d9",
+  "sample": "benchmarks/runs/fresh/sample.json",
+  "cohort": "ordinary",
+  "modes": [
+    "engine"
+  ],
+  "coach": "/src/lib",
+  "creativity": 50,
+  "budget": 20,
+  "roots": 200,
+  "maia": null,
+  "started": "2026-12-26T10:06:43.014Z"
+}
