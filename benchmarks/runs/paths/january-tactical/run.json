@@ -1,0 +1,28 @@
+{
+  "identity": "e335a265e7fa7237df847af072f14048c1fcd6fa9d93b8d4ac3cff74f6fe8e2d",
+  "sample": "benchmarks/runs/player-games/sample.json",
+  "cohort": "tactical",
+  "modes": [
+    "engine",
+    "maia"
+  ],
+  "coach": "/src/lib",
+  "creativity": 50,
+  "budget": 20,
+  "roots": 80,
+  "maia": {
+    "status": "ok",
+    "runtime": "ready",
+    "model_loaded": true,
+    "capacity": {
+      "active": 0,
+      "maximum": 8
+    },
+    "requests": {
+      "completed": 512,
+      "rejected": 0,
+      "failures": 0
+    }
+  },
+  "started": "2026-12-26T08:10:19.319Z"
+}

@@ -1,0 +1,14 @@
+{
+  "identity": "7e999e374e60c2e232f9f54cfbd1b7d66d780a99cb1131878aed827ac0d6fc5c",
+  "sample": "benchmarks/runs/fresh/sample.json",
+  "cohort": "benchmarks/runs/paths/award-roots.json",
+  "modes": [
+    "engine"
+  ],
+  "coach": "/src/lib",
+  "creativity": 50,
+  "budget": 20,
+  "roots": 172,
+  "maia": null,
+  "started": "2026-12-26T08:12:25.013Z"
+}

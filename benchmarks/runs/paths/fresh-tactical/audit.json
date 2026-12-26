@@ -1,0 +1,876 @@
+{
+ "engine": "Stockfish 18 full single",
+ "depth": 19,
+ "checked": [
+  {
+   "id": "zrnC20ma",
+   "index": 28,
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "setup",
+   "move": "f3e5",
+   "san": "Nxe5",
+   "shown": [
+    [
+     "f6e5",
+     "c3b5"
+    ]
+   ],
+   "root": {
+    "best": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 267,
+     "pv": [
+      "f3e5",
+      "f6e5",
+      "c3b5",
+      "e5b8",
+      "b5d4",
+      "e6d7",
+      "b1c1",
+      "g8f6",
+      "e2d3",
+      "h6h5",
+      "e1e2",
+      "h5h4",
+      "h2h3"
+     ]
+    },
+    "played": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 267,
+     "pv": [
+      "f3e5",
+      "f6e5",
+      "c3b5",
+      "e5b8",
+      "b5d4",
+      "e6d7",
+      "b1c1",
+      "g8f6",
+      "e2d3",
+      "h6h5",
+      "e1e2",
+      "h5h4",
+      "h2h3"
+     ]
+    },
+    "loss": 0,
+    "budget": 20,
+    "safe": true
+   },
+   "bestDefense": {
+    "depth": 19,
+    "unit": "cp",
+    "value": -262,
+    "pv": [
+     "f6e5",
+     "c3b5",
+     "e5b2",
+     "b5c7",
+     "e8e7",
+     "c7a8",
+     "b2c3",
+     "e1f1",
+     "g8f6",
+     "a8c7",
+     "e6f5",
+     "b1d1",
+     "d5d4",
+     "e2d3",
+     "f5g4",
+     "f2f3",
+     "g4d7",
+     "e3e4",
+     "h8c8",
+     "c7a6",
+     "d7e6",
+     "f1e2",
+     "f6d7",
+     "d1b1",
+     "c8a8",
+     "f3f4"
+    ]
+   },
+   "lines": [
+    {
+     "reply": "Bxe5",
+     "source": "engine",
+     "probability": 0,
+     "target": "Nxb5",
+     "replyIsBestDefense": true,
+     "replyScoreForMover": null,
+     "check": {
+      "best": {
+       "depth": 19,
+       "unit": "cp",
+       "value": 287,
+       "pv": [
+        "c3b5",
+        "e5b2",
+        "b5c7",
+        "e8e7",
+        "c7a8",
+        "b2c3",
+        "e1f1",
+        "c3e5",
+        "f2f4",
+        "e5b8",
+        "b1c1",
+        "g8f6",
+        "e2f3",
+        "a6a5",
+        "a8c7",
+        "a5b4",
+        "c7e6",
+        "f7e6",
+        "a3b4",
+        "b8d6",
+        "f1e2",
+        "f6e8"
+       ]
+      },
+      "played": {
+       "depth": 19,
+       "unit": "cp",
+       "value": 287,
+       "pv": [
+        "c3b5",
+        "e5b2",
+        "b5c7",
+        "e8e7",
+        "c7a8",
+        "b2c3",
+        "e1f1",
+        "c3e5",
+        "f2f4",
+        "e5b8",
+        "b1c1",
+        "g8f6",
+        "e2f3",
+        "a6a5",
+        "a8c7",
+        "a5b4",
+        "c7e6",
+        "f7e6",
+        "a3b4",
+        "b8d6",
+        "f1e2",
+        "f6e8"
+       ]
+      },
+      "loss": 0,
+      "budget": 25,
+      "safe": true
+     }
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Bxe5",
+     "forMover": 291
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": false
+  },
+  {
+   "id": "XvLTPaW4",
+   "index": 20,
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "immediate",
+   "move": "d4f5",
+   "san": "Nf5",
+   "shown": [],
+   "root": {
+    "best": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 346,
+     "pv": [
+      "d4f5",
+      "b6c7",
+      "f5g7",
+      "e8f8",
+      "g7h5",
+      "f6h5",
+      "e2h5",
+      "h8h7",
+      "g1h1",
+      "c8d7",
+      "d1d2",
+      "f8g8",
+      "a1d1",
+      "d7e8",
+      "f4f5"
+     ]
+    },
+    "played": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 346,
+     "pv": [
+      "d4f5",
+      "b6c7",
+      "f5g7",
+      "e8f8",
+      "g7h5",
+      "f6h5",
+      "e2h5",
+      "h8h7",
+      "g1h1",
+      "c8d7",
+      "d1d2",
+      "f8g8",
+      "a1d1",
+      "d7e8",
+      "f4f5"
+     ]
+    },
+    "loss": 0,
+    "budget": 20,
+    "safe": true
+   },
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b6b2",
+    "f5g7"
+   ]
+  },
+  {
+   "id": "4tleIbDK",
+   "index": 54,
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "immediate",
+   "move": "d1f1",
+   "san": "Rxf1",
+   "shown": [],
+   "root": {
+    "best": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 253,
+     "pv": [
+      "d1f1",
+      "f8c8",
+      "e2d1",
+      "c8c5",
+      "c2c4",
+      "b7b5",
+      "h5e2",
+      "b5c4",
+      "e2c4",
+      "e7d6",
+      "h2h4",
+      "c5c8",
+      "h4h5",
+      "c8f8",
+      "f1f8",
+      "d6f8",
+      "d1e2",
+      "f8c5",
+      "g2g4",
+      "a7a5",
+      "g4g5",
+      "b8c7",
+      "h5h6",
+      "g7h6",
+      "g5h6",
+      "c5d4",
+      "h6h7"
+     ]
+    },
+    "played": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 253,
+     "pv": [
+      "d1f1",
+      "f8c8",
+      "e2d1",
+      "c8c5",
+      "c2c4",
+      "b7b5",
+      "h5e2",
+      "b5c4",
+      "e2c4",
+      "e7d6",
+      "h2h4",
+      "c5c8",
+      "h4h5",
+      "c8f8",
+      "f1f8",
+      "d6f8",
+      "d1e2",
+      "f8c5",
+      "g2g4",
+      "a7a5",
+      "g4g5",
+      "b8c7",
+      "h5h6",
+      "g7h6",
+      "g5h6",
+      "c5d4",
+      "h6h7"
+     ]
+    },
+    "loss": 0,
+    "budget": 20,
+    "safe": true
+   },
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f8f1",
+    "e2f1"
+   ]
+  },
+  {
+   "id": "V3kEcs2Q",
+   "index": 21,
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "immediate",
+   "move": "d6h2",
+   "san": "Bxh2+",
+   "shown": [],
+   "root": {
+    "best": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 563,
+     "pv": [
+      "d6h2",
+      "f3h2",
+      "g4d1",
+      "b1a3",
+      "d1e2",
+      "f1e1",
+      "d8d2",
+      "h2f1",
+      "e2f1",
+      "e1f1",
+      "f6e6",
+      "b2b3",
+      "h8d8",
+      "a3c4",
+      "e6f6",
+      "a2a4",
+      "c6c5",
+      "c4d2",
+      "d8d2"
+     ]
+    },
+    "played": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 563,
+     "pv": [
+      "d6h2",
+      "f3h2",
+      "g4d1",
+      "b1a3",
+      "d1e2",
+      "f1e1",
+      "d8d2",
+      "h2f1",
+      "e2f1",
+      "e1f1",
+      "f6e6",
+      "b2b3",
+      "h8d8",
+      "a3c4",
+      "e6f6",
+      "a2a4",
+      "c6c5",
+      "c4d2",
+      "d8d2"
+     ]
+    },
+    "loss": 0,
+    "budget": 20,
+    "safe": true
+   },
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g1h2",
+    "d8d1"
+   ]
+  },
+  {
+   "id": "yeMDly5P",
+   "index": 24,
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "immediate",
+   "move": "d3h7",
+   "san": "Bxh7+",
+   "shown": [],
+   "root": {
+    "best": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 447,
+     "pv": [
+      "d3h7",
+      "g8h7",
+      "d1h5",
+      "h7g8",
+      "f1f3",
+      "d7e5",
+      "f3h3",
+      "f7f6",
+      "f4e5",
+      "g7g6",
+      "h5g6",
+      "c7g7",
+      "g6g7",
+      "g8g7",
+      "g5f6",
+      "f8f6",
+      "e5f6",
+      "g7f6",
+      "g1f2"
+     ]
+    },
+    "played": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 447,
+     "pv": [
+      "d3h7",
+      "g8h7",
+      "d1h5",
+      "h7g8",
+      "f1f3",
+      "d7e5",
+      "f3h3",
+      "f7f6",
+      "f4e5",
+      "g7g6",
+      "h5g6",
+      "c7g7",
+      "g6g7",
+      "g8g7",
+      "g5f6",
+      "f8f6",
+      "e5f6",
+      "g7f6",
+      "g1f2"
+     ]
+    },
+    "loss": 0,
+    "budget": 20,
+    "safe": true
+   },
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "id": "V24xhDA6",
+   "index": 12,
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "setup",
+   "move": "f5g7",
+   "san": "Nxg7+",
+   "shown": [
+    [
+     "e8f8",
+     "g7h5"
+    ]
+   ],
+   "root": {
+    "best": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 487,
+     "pv": [
+      "f5g7",
+      "e8f8",
+      "g7h5",
+      "h8g8",
+      "g5f6",
+      "d8e8",
+      "e2e3",
+      "d7d5",
+      "h2h3",
+      "e8e6",
+      "b1d2",
+      "g8g6",
+      "d1f3",
+      "d5d4",
+      "f1c4",
+      "d4c3",
+      "f6c3",
+      "e6f5",
+      "c4b3"
+     ]
+    },
+    "played": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 487,
+     "pv": [
+      "f5g7",
+      "e8f8",
+      "g7h5",
+      "h8g8",
+      "g5f6",
+      "d8e8",
+      "e2e3",
+      "d7d5",
+      "h2h3",
+      "e8e6",
+      "b1d2",
+      "g8g6",
+      "d1f3",
+      "d5d4",
+      "f1c4",
+      "d4c3",
+      "f6c3",
+      "e6f5",
+      "c4b3"
+     ]
+    },
+    "loss": 0,
+    "budget": 20,
+    "safe": true
+   },
+   "bestDefense": {
+    "depth": 19,
+    "unit": "cp",
+    "value": -480,
+    "pv": [
+     "e8f8",
+     "g7h5",
+     "h8g8",
+     "g5f6",
+     "d8e8",
+     "e2e3",
+     "d7d6",
+     "b1d2",
+     "a5b6",
+     "f6h4",
+     "c8g4",
+     "f1e2",
+     "g4h5",
+     "e2h5",
+     "e8e6",
+     "h4g3",
+     "a8e8",
+     "e1f1"
+    ]
+   },
+   "lines": [
+    {
+     "reply": "Kf8",
+     "source": "engine",
+     "probability": 0,
+     "target": "Nh5",
+     "replyIsBestDefense": true,
+     "replyScoreForMover": null,
+     "check": {
+      "best": {
+       "depth": 19,
+       "unit": "cp",
+       "value": 476,
+       "pv": [
+        "g7h5",
+        "h8g8",
+        "g5f6",
+        "d8e8",
+        "e2e3",
+        "a5b6",
+        "h2h3",
+        "d7d5",
+        "f1d3",
+        "d5d4",
+        "c3d4",
+        "c6d4",
+        "b1c3",
+        "g8g2",
+        "d3e4",
+        "c8f5",
+        "f6d4",
+        "f5e4",
+        "h5f6",
+        "e8c6",
+        "c3e4",
+        "a8d8",
+        "f6h7",
+        "f8g8",
+        "d1f3",
+        "g8h7",
+        "f3f7",
+        "h7h6"
+       ]
+      },
+      "played": {
+       "depth": 19,
+       "unit": "cp",
+       "value": 476,
+       "pv": [
+        "g7h5",
+        "h8g8",
+        "g5f6",
+        "d8e8",
+        "e2e3",
+        "a5b6",
+        "h2h3",
+        "d7d5",
+        "f1d3",
+        "d5d4",
+        "c3d4",
+        "c6d4",
+        "b1c3",
+        "g8g2",
+        "d3e4",
+        "c8f5",
+        "f6d4",
+        "f5e4",
+        "h5f6",
+        "e8c6",
+        "c3e4",
+        "a8d8",
+        "f6h7",
+        "f8g8",
+        "d1f3",
+        "g8h7",
+        "f3f7",
+        "h7h6"
+       ]
+      },
+      "loss": 0,
+      "budget": 25,
+      "safe": true
+     }
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Kf8",
+     "forMover": 489
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": false
+  },
+  {
+   "id": "c4rQ6k55",
+   "index": 13,
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "setup",
+   "move": "c8d7",
+   "san": "Bd7",
+   "shown": [
+    [
+     "b5b4",
+     "c5d3"
+    ]
+   ],
+   "root": {
+    "best": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 399,
+     "pv": [
+      "c8d7",
+      "b5b4",
+      "c5d3",
+      "e2d3",
+      "f8b4",
+      "c3b4",
+      "d8b6",
+      "c1d2",
+      "a7a5",
+      "g1e2",
+      "a5b4",
+      "a2a3",
+      "e8g8",
+      "e1g1",
+      "f8e8",
+      "d2b4",
+      "b6b4",
+      "a3b4",
+      "a8a1",
+      "e2c1",
+      "a1a4"
+     ]
+    },
+    "played": {
+     "depth": 19,
+     "unit": "cp",
+     "value": 399,
+     "pv": [
+      "c8d7",
+      "b5b4",
+      "c5d3",
+      "e2d3",
+      "f8b4",
+      "c3b4",
+      "d8b6",
+      "c1d2",
+      "a7a5",
+      "g1e2",
+      "a5b4",
+      "a2a3",
+      "e8g8",
+      "e1g1",
+      "f8e8",
+      "d2b4",
+      "b6b4",
+      "a3b4",
+      "a8a1",
+      "e2c1",
+      "a1a4"
+     ]
+    },
+    "loss": 0,
+    "budget": 20,
+    "safe": true
+   },
+   "bestDefense": {
+    "depth": 19,
+    "unit": "cp",
+    "value": -400,
+    "pv": [
+     "b5b4",
+     "c5d3",
+     "e2d3",
+     "f8b4",
+     "c3b4",
+     "d8b6",
+     "c1d2",
+     "d7b5",
+     "d3c2",
+     "f6e4",
+     "a2a4",
+     "e4d2",
+     "b1d2",
+     "b5d7",
+     "b4b5",
+     "a8c8",
+     "c2d3",
+     "g7g5"
+    ]
+   },
+   "lines": [
+    {
+     "reply": "Qb4",
+     "source": "engine",
+     "probability": 0,
+     "target": "Nd3+",
+     "replyIsBestDefense": true,
+     "replyScoreForMover": null,
+     "check": {
+      "best": {
+       "depth": 19,
+       "unit": "cp",
+       "value": 400,
+       "pv": [
+        "c5d3",
+        "e2d3",
+        "f8b4",
+        "c3b4",
+        "e6e5",
+        "g1e2",
+        "e8g8",
+        "e1g1",
+        "d7g4",
+        "f1e1",
+        "a8c8",
+        "b1c3",
+        "d5d4",
+        "e3d4",
+        "e5d4",
+        "c3b5",
+        "a7a6",
+        "c1g5",
+        "g4e2",
+        "b5a7",
+        "e2d3",
+        "a7c8",
+        "d8c8",
+        "g5f6",
+        "g7f6"
+       ]
+      },
+      "played": {
+       "depth": 19,
+       "unit": "cp",
+       "value": 400,
+       "pv": [
+        "c5d3",
+        "e2d3",
+        "f8b4",
+        "c3b4",
+        "e6e5",
+        "g1e2",
+        "e8g8",
+        "e1g1",
+        "d7g4",
+        "f1e1",
+        "a8c8",
+        "b1c3",
+        "d5d4",
+        "e3d4",
+        "e5d4",
+        "c3b5",
+        "a7a6",
+        "c1g5",
+        "g4e2",
+        "b5a7",
+        "e2d3",
+        "a7c8",
+        "d8c8",
+        "g5f6",
+        "g7f6"
+       ]
+      },
+      "loss": 0,
+      "budget": 25,
+      "safe": true
+     }
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Qb4",
+     "forMover": 404
+    },
+    {
+     "reply": "Qxb7",
+     "forMover": 720
+    },
+    {
+     "reply": "Qxd7+",
+     "forMover": 620
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": false
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "UV0325pL",
+  "index": 45,
+  "san": "Rxc3",
+  "expected": "found before and after",
+  "label": "!!Candidate",
+  "practice": true,
+  "afterVariation": "!!Candidate",
+  "errors": []
+ },
+ {
+  "id": "BlKSRxxG",
+  "index": 50,
+  "san": "Rxf5+",
+  "expected": "withheld before and after",
+  "label": "✓Best",
+  "practice": true,
+  "afterVariation": "✓Best",
+  "errors": []
+ },
+ {
+  "id": "eFdYjlig",
+  "index": 42,
+  "san": "Rd5",
+  "expected": "recovered",
+  "label": "!!Candidate",
+  "practice": true,
+  "afterVariation": "!!Candidate",
+  "errors": []
+ },
+ {
+  "id": "kW9r55NR",
+  "index": 39,
+  "san": "Rxh4",
+  "expected": "recovered",
+  "label": "!!Candidate",
+  "practice": true,
+  "afterVariation": "!!Candidate",
+  "errors": []
+ }
+]

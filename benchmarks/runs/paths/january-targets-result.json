@@ -1,0 +1,367 @@
+[
+ {
+  "id": "Elvctwpw",
+  "index": 45,
+  "shown": [
+   "e4e3",
+   "e1e3",
+   "c8c2"
+  ],
+  "handoff": {
+   "fen": "2r1r1k1/1N4pp/5p2/p2p1b2/8/4R3/PPPK1NPP/7R b - - 0 24",
+   "san": "Rxc2+",
+   "label": "Best",
+   "gap": "Already winning. The line shows no confirmed piece sacrifice.",
+   "played": 655,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "c8c2",
+    "d2d1",
+    "e8e3",
+    "h1e1",
+    "d5d4",
+    "b7a5",
+    "c2b2",
+    "a5c4"
+   ],
+   "bestOther": {
+    "move": "e8e3",
+    "cp": -196,
+    "mate": null,
+    "pv": [
+     "e8e3",
+     "d2e3",
+     "c8c2",
+     "h1d1",
+     "c2b2",
+     "d1d5"
+    ]
+   }
+  },
+  "current": {
+   "fen": "2r1r1k1/1N4pp/5p2/p2p1b2/8/4R3/PPPK1NPP/7R b - - 0 24",
+   "san": "Rxc2+",
+   "label": "Best",
+   "gap": "Already winning. The line shows no confirmed piece sacrifice.",
+   "played": 655,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "c8c2",
+    "d2d1",
+    "e8e3",
+    "h1e1",
+    "d5d4",
+    "b7a5",
+    "c2b2",
+    "a5c4"
+   ],
+   "bestOther": {
+    "move": "e8e3",
+    "cp": -196,
+    "mate": null,
+    "pv": [
+     "e8e3",
+     "d2e3",
+     "c8c2",
+     "h1d1",
+     "c2b2",
+     "d1d5"
+    ]
+   }
+  }
+ },
+ {
+  "id": "Elvctwpw",
+  "index": 45,
+  "shown": [
+   "e4e3",
+   "d2d1",
+   "c8c2"
+  ],
+  "handoff": {
+   "fen": "2r1r1k1/1N4pp/5p2/p2p1b2/8/4p3/PPP2NPP/3KR2R b - - 1 24",
+   "san": "Rxc2",
+   "label": "Best",
+   "gap": null,
+   "played": 358,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "c8c2",
+    "e1e2",
+    "c2e2",
+    "d1e2",
+    "e3f2",
+    "e2f2",
+    "e8b8",
+    "b7a5"
+   ],
+   "bestOther": {
+    "move": "e3f2",
+    "cp": 465,
+    "mate": null,
+    "pv": [
+     "e3f2",
+     "e1e8",
+     "c8e8",
+     "h1f1",
+     "f5g4",
+     "d1d2"
+    ]
+   }
+  },
+  "current": {
+   "fen": "2r1r1k1/1N4pp/5p2/p2p1b2/8/4p3/PPP2NPP/3KR2R b - - 1 24",
+   "san": "Rxc2",
+   "label": "Best",
+   "gap": null,
+   "played": 358,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "c8c2",
+    "e1e2",
+    "c2e2",
+    "d1e2",
+    "e3f2",
+    "e2f2",
+    "e8b8",
+    "b7a5"
+   ],
+   "bestOther": {
+    "move": "e3f2",
+    "cp": 465,
+    "mate": null,
+    "pv": [
+     "e3f2",
+     "e1e8",
+     "c8e8",
+     "h1f1",
+     "f5g4",
+     "d1d2"
+    ]
+   }
+  }
+ },
+ {
+  "id": "NQQYI2fx",
+  "index": 44,
+  "shown": [
+   "e3g3",
+   "g7f8",
+   "e5g6"
+  ],
+  "handoff": {
+   "fen": "r4k1r/pp1b1p2/3qpn1p/4Np2/3P3R/3B2Q1/PP3PPP/R5K1 w - - 10 24",
+   "san": "Ng6+",
+   "label": "Best",
+   "gap": "Stockfish found another decisive continuation.",
+   "played": 508,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "e5g6",
+    "f7g6",
+    "g3d6",
+    "f8f7",
+    "d4d5",
+    "e6d5",
+    "h4b4",
+    "h8b8"
+   ],
+   "bestOther": {
+    "move": "d3f5",
+    "cp": 334,
+    "mate": null,
+    "pv": [
+     "d3f5",
+     "d6e7",
+     "f5e4",
+     "f6e4",
+     "h4e4",
+     "d7e8"
+    ]
+   }
+  },
+  "current": {
+   "fen": "r4k1r/pp1b1p2/3qpn1p/4Np2/3P3R/3B2Q1/PP3PPP/R5K1 w - - 10 24",
+   "san": "Ng6+",
+   "label": "Best",
+   "gap": "Stockfish found another decisive continuation.",
+   "played": 508,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "e5g6",
+    "f7g6",
+    "g3d6",
+    "f8f7",
+    "d4d5",
+    "e6d5",
+    "h4b4",
+    "h8b8"
+   ],
+   "bestOther": {
+    "move": "d3f5",
+    "cp": 334,
+    "mate": null,
+    "pv": [
+     "d3f5",
+     "d6e7",
+     "f5e4",
+     "f6e4",
+     "h4e4",
+     "d7e8"
+    ]
+   }
+  }
+ },
+ {
+  "id": "iSjpt213",
+  "index": 20,
+  "shown": [
+   "d3e4",
+   "d5e4",
+   "d2e4"
+  ],
+  "handoff": {
+   "fen": "r2qkb1r/ppp3p1/2n2n1p/8/4p3/4BN2/PPPN1PPP/R2QR1K1 w kq - 0 12",
+   "san": "Nxe4",
+   "label": "Brilliant",
+   "gap": null,
+   "played": 245,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "d2e4",
+    "f6e4",
+    "e3f4",
+    "d8d1",
+    "a1d1",
+    "e8f7",
+    "e1e4",
+    "f8d6"
+   ],
+   "bestOther": {
+    "move": "e3f4",
+    "cp": 179,
+    "mate": null,
+    "pv": [
+     "e3f4",
+     "d8d7",
+     "d2e4",
+     "e8c8",
+     "d1d7",
+     "f6d7"
+    ]
+   }
+  },
+  "current": {
+   "fen": "r2qkb1r/ppp3p1/2n2n1p/8/4p3/4BN2/PPPN1PPP/R2QR1K1 w kq - 0 12",
+   "san": "Nxe4",
+   "label": "Brilliant",
+   "gap": null,
+   "played": 245,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "d2e4",
+    "f6e4",
+    "e3f4",
+    "d8d1",
+    "a1d1",
+    "e8f7",
+    "e1e4",
+    "f8d6"
+   ],
+   "bestOther": {
+    "move": "e3f4",
+    "cp": 179,
+    "mate": null,
+    "pv": [
+     "e3f4",
+     "d8d7",
+     "d2e4",
+     "e8c8",
+     "d1d7",
+     "f6d7"
+    ]
+   }
+  }
+ },
+ {
+  "id": "CHs01lK8",
+  "index": 26,
+  "shown": [
+   "d3h7",
+   "g8h8",
+   "f3e5"
+  ],
+  "handoff": {
+   "fen": "r2q1r1k/1b2bppB/p3pn1p/1p1pn1N1/3P3P/2P2N2/PPQ2PP1/R3K2R w KQ - 2 15",
+   "san": "Nxe5",
+   "label": "Best",
+   "gap": null,
+   "played": 331,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "f3e5",
+    "h6g5",
+    "h4g5",
+    "g7g6",
+    "g5f6",
+    "e7f6",
+    "h7g6",
+    "h8g8"
+   ],
+   "bestOther": {
+    "move": "d4e5",
+    "cp": 79,
+    "mate": null,
+    "pv": [
+     "d4e5",
+     "f6e4",
+     "g5e4",
+     "d5e4",
+     "h7e4",
+     "d8c7"
+    ]
+   }
+  },
+  "current": {
+   "fen": "r2q1r1k/1b2bppB/p3pn1p/1p1pn1N1/3P3P/2P2N2/PPQ2PP1/R3K2R w KQ - 2 15",
+   "san": "Nxe5",
+   "label": "Best",
+   "gap": null,
+   "played": 331,
+   "mate": null,
+   "cost": 0,
+   "line": [
+    "f3e5",
+    "h6g5",
+    "h4g5",
+    "g7g6",
+    "g5f6",
+    "e7f6",
+    "h7g6",
+    "h8g8"
+   ],
+   "bestOther": {
+    "move": "d4e5",
+    "cp": 79,
+    "mate": null,
+    "pv": [
+     "d4e5",
+     "f6e4",
+     "g5e4",
+     "d5e4",
+     "h7e4",
+     "d8c7"
+    ]
+   }
+  }
+ }
+]

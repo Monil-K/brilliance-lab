@@ -1,0 +1,2359 @@
+{
+ "cohort": "benchmarks/runs/paths/award-roots.json",
+ "sample": "benchmarks/runs/fresh/sample.json",
+ "modes": {
+  "engine": {
+   "roots": 172,
+   "errors": {
+    "Stockfish analysis timed out.": 1
+   },
+   "immediate": 145,
+   "setup": 2,
+   "noSuggestion": 24,
+   "maiaUnavailable": 0,
+   "unstable": 12,
+   "rejectedSetups": {
+    "no verified target": 25,
+    "setup score": 6,
+    "safety or defense changed at depth 15": 2
+   },
+   "audited": {
+    "immediate": 145,
+    "survives best defense": 2
+   },
+   "seconds": {
+    "median": 1.7,
+    "p95": 7.4,
+    "max": 92
+   }
+  }
+ },
+ "differ": [],
+ "suggestions": [
+  {
+   "game": "https://lichess.org/lLHCNrRv#43",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxf3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g2f3",
+    "g7h6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/cHANYM53#75",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe7",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e3e7",
+    "b4d3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/auLN1x8e#56",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxb6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e7h7",
+    "b6e3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/a3Jd3aag#64",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe4",
+   "loss": 1,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f5e4",
+    "f3e4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/EcIrKCAx#45",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Qxc1+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a3c1",
+    "c8c1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/msaqzEU7#36",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Ne5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b7g2",
+    "e5c4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/XvLTPaW4#20",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nf5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b6b2",
+    "f5g7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/UxUSXpCB#109",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxb3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d4d5",
+    "b3b2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/5TUi58In#56",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rdxe3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/wEfPz8mn#61",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e3e6",
+    "f7e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/4tleIbDK#54",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxf1",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f8f1",
+    "e2f1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/V3kEcs2Q#21",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxh2+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g1h2",
+    "d8d1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/BD7yakII#26",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nd5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a5d2",
+    "d5f6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/HbtbTlus#22",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d7e6",
+    "d4d5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/53lJASGf#40",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxh5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g6h5",
+    "g4h5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/mVxIVvjt#54",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxf8+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g8f8",
+    "g5e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/yeMDly5P#28",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxh7+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g8h7",
+    "f3h3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/B5zyKHe8#56",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g7h6",
+    "c1b1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/laMcfIfx#63",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxc7",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a5d5",
+    "d1e2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/XtWQz0dg#49",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe3+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e1e3",
+    "f5f1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/hubtJWAa#56",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxa6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c8e8",
+    "a6b7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/xLbSxpiC#46",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "exf5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e6d7",
+    "g2d5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/lhtQrMUr#30",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxf3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e7g5",
+    "f3g5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/AdcEMXox#56",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxc2",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c8c2",
+    "d6d7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/b7UuZLNI#36",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxb4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g5f3",
+    "e2f3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/B6URpBVZ#46",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe8+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d8e8",
+    "a6c8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/JBZZU0vd#31",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c1e3",
+    "d8f6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/WvyFkOo0#36",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxd3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h7h6",
+    "d3d8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/lKS18mKP#7",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c3e4",
+    "d7d5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/Ily6zyCV#44",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxc7+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c8c7",
+    "c4g8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/PRuZBmEg#77",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxf2+",
+   "loss": null,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f1f2",
+    "d7d1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/dNSdY6CX#55",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxc8",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c2b2",
+    "f7f6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/hJhBQ2VJ#38",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxf7",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g8f7",
+    "f3g5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/oqgvm2vo#63",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nb3+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c1d1",
+    "b3c5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/29j2hLar#36",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxd6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c7d6",
+    "b3f7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/PnE9XlFx#48",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxd3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e7c5",
+    "e4e5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/AqLdddUp#26",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxb6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a7b6",
+    "b5c7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/QuBiWoM8#26",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nc4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d6c5",
+    "c4e5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/7xaqhdMC#62",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxd3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e4d3",
+    "f1d3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/PL5T8qcW#16",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Bb5+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Qd7",
+     "source": "engine",
+     "maia": 0,
+     "target": "Bxd7+",
+     "best": true,
+     "safe": true,
+     "loss": 6
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Qd7",
+     "forMover": -11
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d8d7",
+    "b5d7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/Xo2a45p0#12",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h7g6",
+    "h5h8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/xfVzxdQw#39",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxc4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d3c4",
+    "b2d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/ZxP01PRg#46",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe1",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e8b8",
+    "b2b3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/cFES5mGU#44",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxg5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h6g5",
+    "g4g5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/2wZa1ixN#35",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g2g3",
+    "e4f6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/0VDvrVZO#41",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nf3+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g2f3",
+    "e7e1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/hE3iGwsH#16",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bd5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f6d5",
+    "e4d5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/djkwm8v0#39",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "e3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f2e3",
+    "b7g2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/N5a9lIcr#51",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "gxf5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d4f5",
+    "g4f6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/zmLhe5cr#36",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxf7",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g8f7",
+    "e3e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/yAJHxDny#31",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c3e4",
+    "d6c7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/JvhgIkBw#28",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxf7",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f8f7",
+    "c4e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/uIqALnP2#50",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe2",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e8e2",
+    "d2e2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/5vgB7JNH#23",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Ne6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d4e6",
+    "c8e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/Y6r65dhN#61",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxb2+",
+   "loss": null,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b1b2",
+    "b8b2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/bRQrz23C#108",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Ne8",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/yMZIYZh3#65",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe2+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h5e2",
+    "g5g3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/WuWv8cEa#22",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxc7+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e8d7",
+    "c7a8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/75RyyAAR#45",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxc3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e4e5",
+    "e8e5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/vRlgzgDi#50",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f7e7",
+    "e5g6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/UCrQssOE#59",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxe4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d3e4",
+    "f8f7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/ZgPHfMam#26",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxf2",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b6f2",
+    "f7e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/OfHew3eq#28",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Ba5",
+   "loss": 20,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b7b6",
+    "a5d2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/4UqFadNO#78",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxc2",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a3c2",
+    "f1f2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/UW9JbVMO#48",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Qxd7",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": []
+  },
+  {
+   "game": "https://lichess.org/SMNcfkHS#31",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxf2",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f1f2",
+    "h4d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/d5dkpifY#59",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rd2+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g2g1",
+    "d2d1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/plYg6UN1#18",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nc3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e4c3",
+    "c6b7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/W7pXn7GM#34",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxf6+",
+   "loss": null,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e7f6",
+    "e6f6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/4xjiB53z#38",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bf4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d6d7",
+    "e1e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/pjRiulTy#49",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxh3+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Kg2",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nxf2",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Kg2",
+     "forMover": -4
+    }
+   ],
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g1g2",
+    "h3f2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/K1eim6uW#41",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "g6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h6f8",
+    "e7f8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/kRrs9atx#14",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Qxb7",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f8d6",
+    "c4e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/NI4af2jS#55",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h2g3",
+    "h8h1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/0gzREt1M#49",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxf2",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c2d4",
+    "f2d3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/0H9scbRS#27",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxg3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f2g3",
+    "g8g3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/StsvU6Hv#54",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Ng4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b6d7",
+    "g4h6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/JuzBgX2i#49",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxc5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c1c5",
+    "d6c5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/JfIxhBjO#37",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxd4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c3d4",
+    "b6d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/uqFuioQy#62",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d5e4",
+    "e1d2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/U2Fs3oQF#51",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxf3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g2f3",
+    "e7h4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/qCGLWX8h#92",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Qxh6+",
+   "loss": null,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g7h6",
+    "f7h7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/70PKEcJ4#8",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nc3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d5a5",
+    "f3d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/LRTTsbQd#55",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rhf8",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Bxf8",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxf8",
+     "best": false,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Qb7",
+     "forMover": 0
+    },
+    {
+     "reply": "Bxf8",
+     "forMover": 0
+    }
+   ],
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d6f8",
+    "a8f8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/TChVPmK5#39",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxf5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e4f5",
+    "g6e5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/5rtOCrsO#62",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxd2",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h4h3",
+    "d2d8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/ijjaPkQ0#42",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxh7+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h8h7",
+    "g4h4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/eyXUoeT0#79",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxa5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a1a5",
+    "e6e1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/e9A5CK23#47",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nb3+",
+   "loss": null,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b2b3",
+    "a3b3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/dcOlBMK3#28",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f6d5",
+    "g5f7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/5qZY9HUZ#82",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxb1",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c3b1",
+    "g5g6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/03QKWrDj#30",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxg5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f6e5",
+    "h5h6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/XPOT7oYV#48",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bc5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c6a5",
+    "e1e8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/rMDkC6CU#22",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe5",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Bxd1",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nxc6",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Bxd1",
+     "forMover": 225
+    }
+   ],
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g4d1",
+    "e5c6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/bA1iYPc8#37",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rd6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f1d1",
+    "b7b6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/HldR6J9y#27",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxe4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c2e4",
+    "f7f5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/BbfZHzJZ#13",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h2g3",
+    "h4h1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/AJBLaOKu#49",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "axb6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c6e8",
+    "c8e8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/0uZQ7fX5#23",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Qxd6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h5g6",
+    "h7g6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/0tjjAwYE#37",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxd4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e2d1",
+    "d4f3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/4TM6KQ8N#18",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Ne6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b6b2",
+    "e6g7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/PMg1XNJx#44",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Qxf7+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e7f7",
+    "e4d6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/3fg5wRBG#50",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxe5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c7c6",
+    "d5d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/sBtAwMCj#34",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Be3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e5d5",
+    "e3d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/hwWOSdJF#32",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxc6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b8c6",
+    "g4h5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/kldPHG4T#40",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxc4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d5c4",
+    "f7e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/iySDK3bs#29",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "bxc6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b5a6",
+    "c8b8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/GicjBjYq#56",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Re8+",
+   "loss": 1,
+   "lines": [
+    {
+     "reply": "Kh7",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rf8",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Kh7",
+     "forMover": 57
+    }
+   ],
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g8h7",
+    "e2c2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/vmXTEEqW#31",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nc3+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b2c3",
+    "a5f5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/CX3HuTQC#27",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Qxd4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c3d4",
+    "c6d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/epVWB33a#13",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxf2+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e1f2",
+    "d8d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/iyN84avL#35",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxd6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c7e6",
+    "d7e6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/igkQz6nM#27",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h4f5",
+    "g3f5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/H84Xa4oG#60",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rh7+",
+   "loss": null,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g7g8",
+    "h7f7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/y6tUU5bW#20",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d5b4",
+    "c2e2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/HEjBQakh#67",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxg2+",
+   "loss": null,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g1g2",
+    "h4g4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/etdlSj2o#33",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nd3+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d1d3",
+    "c7f4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/MWPEsNHg#41",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxg4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e5d4",
+    "g4e2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/xmOU22Zs#60",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxa7",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b8a7",
+    "b5a5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/eTtRMw5B#47",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxg5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g4f6",
+    "e8f6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/d6gmtMYm#37",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Na3+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b1a1",
+    "c7b6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/3zt0Ki8R#27",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxf6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g5f6",
+    "h8f8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/p6de7Jj8#61",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxf3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g2f3",
+    "e5g3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/Eo4av7Mh#14",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c6e5",
+    "e1e5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/JCyrp7je#37",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxg3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f3g3",
+    "a5b3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/puYtGHGI#13",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c2a4",
+    "g3h1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/JFBV06DE#7",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c3e4",
+    "d7d5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/FjXYvaCs#37",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxe3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a3e3",
+    "d5d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/ItmF8erq#6",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c6e5",
+    "d2d4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/dxQrD8gE#45",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Be7",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Qxe7",
+     "source": "engine",
+     "maia": 0,
+     "target": "Qxf2+",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Qxe7",
+     "forMover": -6
+    },
+    {
+     "reply": "Nxf7",
+     "forMover": 577
+    },
+    {
+     "reply": "Nxb6",
+     "forMover": 832
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c4b2",
+    "e7h4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/99wGloRl#49",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Qxg2+",
+   "loss": null,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f2g2",
+    "f5f1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/nriQwj53#83",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxa6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b6b3",
+    "a6c5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/BAJsPNl1#40",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nd5",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Nxd5",
+     "source": "engine",
+     "maia": 0,
+     "target": "Qxh6",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Nxd5",
+     "forMover": 172
+    }
+   ],
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b4c3",
+    "b2c3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/TgIna0iI#30",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bf4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h6f6",
+    "a1d1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/0JaHxdlT#40",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxg6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e8f8",
+    "g2h3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/hqTW4fbC#49",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nd7",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d3c3",
+    "b7b6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/xKZtQj3k#37",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f2g3",
+    "c7g3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/YE0KXEih#45",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxc3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e1e2",
+    "c3b2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/xPi7O3Si#75",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxg2+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g1g2",
+    "e2f1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/ciPMQyaG#51",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxc4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h2h4",
+    "d7d3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/vmMKNHzO#53",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxh6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h1e1",
+    "h6h2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/tRSLBxbR#29",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxb4+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c1d2",
+    "b4d2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/cdjfTK64#33",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Qxd6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e5d6",
+    "e8e3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/AibENwDp#42",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxe6+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g8h8",
+    "c2c3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/yIYgB8i2#64",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bd2",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e8e1",
+    "d2e1"
+   ]
+  },
+  {
+   "game": "https://lichess.org/niHB3vH8#104",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxb3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c3b3",
+    "g3g4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/s3HqW1Dd#28",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Ng5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d5h1",
+    "g1h1"
+   ]
+  }
+ ]
+}

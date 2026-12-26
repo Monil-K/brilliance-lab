@@ -1,0 +1,46 @@
+{
+ "cohort": "ordinary",
+ "sample": "benchmarks/runs/fresh/sample.json",
+ "modes": {
+  "engine": {
+   "roots": 200,
+   "errors": {},
+   "immediate": 0,
+   "setup": 0,
+   "noSuggestion": 200,
+   "maiaUnavailable": 0,
+   "unstable": 0,
+   "rejectedSetups": {
+    "no verified target": 241,
+    "setup score": 121
+   },
+   "audited": null,
+   "seconds": {
+    "median": 1.1,
+    "p95": 5.4,
+    "max": 472.6
+   }
+  },
+  "maia": {
+   "roots": 200,
+   "errors": {},
+   "immediate": 0,
+   "setup": 0,
+   "noSuggestion": 200,
+   "maiaUnavailable": 0,
+   "unstable": 1,
+   "rejectedSetups": {
+    "no verified target": 239,
+    "setup score": 121,
+    "safety or defense changed at depth 15": 1
+   },
+   "audited": null,
+   "seconds": {
+    "median": 1.2,
+    "p95": 6.8,
+    "max": 468.7
+   }
+  }
+ },
+ "differ": []
+}

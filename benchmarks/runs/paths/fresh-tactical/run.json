@@ -1,0 +1,28 @@
+{
+  "identity": "754e653ceccfe4464a8fee5d485f8a1e3cc54b7a4fa1a883f5226f0f4f6092af",
+  "sample": "benchmarks/runs/fresh/sample.json",
+  "cohort": "tactical",
+  "modes": [
+    "engine",
+    "maia"
+  ],
+  "coach": "/src/lib",
+  "creativity": 50,
+  "budget": 20,
+  "roots": 120,
+  "maia": {
+    "status": "ok",
+    "runtime": "ready",
+    "model_loaded": true,
+    "capacity": {
+      "active": 0,
+      "maximum": 8
+    },
+    "requests": {
+      "completed": 8,
+      "rejected": 0,
+      "failures": 0
+    }
+  },
+  "started": "2026-12-26T07:57:08.931Z"
+}

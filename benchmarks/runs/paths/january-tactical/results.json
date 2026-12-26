@@ -1,0 +1,126 @@
+{
+ "cohort": "tactical",
+ "sample": "benchmarks/runs/player-games/sample.json",
+ "modes": {
+  "engine": {
+   "roots": 80,
+   "errors": {},
+   "immediate": 3,
+   "setup": 1,
+   "noSuggestion": 76,
+   "maiaUnavailable": 0,
+   "unstable": 3,
+   "rejectedSetups": {
+    "no verified target": 80,
+    "setup score": 12,
+    "safety or defense changed at depth 15": 1,
+    "safety or defense changed at depth 18": 1
+   },
+   "audited": {
+    "survives best defense": 1,
+    "immediate": 3
+   },
+   "seconds": {
+    "median": 1.6,
+    "p95": 8.6,
+    "max": 18.4
+   }
+  },
+  "maia": {
+   "roots": 80,
+   "errors": {},
+   "immediate": 3,
+   "setup": 1,
+   "noSuggestion": 76,
+   "maiaUnavailable": 0,
+   "unstable": 3,
+   "rejectedSetups": {
+    "no verified target": 80,
+    "setup score": 12,
+    "safety or defense changed at depth 15": 1,
+    "safety or defense changed at depth 18": 1
+   },
+   "audited": {
+    "survives best defense": 1,
+    "immediate": 3
+   },
+   "seconds": {
+    "median": 1.6,
+    "p95": 13.1,
+    "max": 22.3
+   }
+  }
+ },
+ "differ": [],
+ "suggestions": [
+  {
+   "game": "https://lichess.org/iSjpt213#20",
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "setup",
+   "san": "dxe4",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "dxe4",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nxe4",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "dxe4",
+     "forMover": 240
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/mRQmqFJx#53",
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "immediate",
+   "san": "Nd5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e2g3",
+    "d5e3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/Q9ORFuFI#68",
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "immediate",
+   "san": "Nxf6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/1MIANHbT#16",
+   "modes": [
+    "engine",
+    "maia"
+   ],
+   "kind": "immediate",
+   "san": "Bxf7+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  }
+ ]
+}

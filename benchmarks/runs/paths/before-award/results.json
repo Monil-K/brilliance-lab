@@ -1,0 +1,1062 @@
+{
+ "cohort": "benchmarks/runs/paths/before-award-roots.json",
+ "sample": "benchmarks/runs/fresh/sample.json",
+ "modes": {
+  "engine": {
+   "roots": 172,
+   "errors": {
+    "Stockfish analysis timed out.": 1
+   },
+   "immediate": 15,
+   "setup": 25,
+   "noSuggestion": 131,
+   "maiaUnavailable": 0,
+   "unstable": 15,
+   "rejectedSetups": {
+    "no verified target": 135,
+    "setup score": 78,
+    "safety or defense changed at depth 18": 4,
+    "safety or defense changed at depth 15": 10
+   },
+   "audited": {
+    "immediate": 15,
+    "survives best defense": 24,
+    "conditional": 1
+   },
+   "seconds": {
+    "median": 1.7,
+    "p95": 11,
+    "max": 53.4
+   }
+  }
+ },
+ "differ": [],
+ "suggestions": [
+  {
+   "game": "https://lichess.org/lLHCNrRv#41",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxf3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/auLN1x8e#54",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxb6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/5TUi58In#54",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxe3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/msaqzEU7#34",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Ne5",
+   "loss": 19,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/QRLqndOd#78",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Kd5",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Nc7+",
+     "source": "engine",
+     "maia": 0,
+     "target": "Kc6",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Nc7+",
+     "forMover": -61
+    },
+    {
+     "reply": "Nf4+",
+     "forMover": 627
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e6c7",
+    "d5c6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/hubtJWAa#54",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Qxb8",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Rxb8",
+     "source": "engine",
+     "maia": 0,
+     "target": "Bxa6",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Rxb8",
+     "forMover": 38
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/JBW4Lrqe#93",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Rxg2",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Kxf5",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxg6",
+     "best": true,
+     "safe": true,
+     "loss": 19
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Kxf5",
+     "forMover": 0
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f4f5",
+    "g2g6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/B5zyKHe8#54",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxg6",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/mVxIVvjt#52",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Rd8+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Bf8",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxf8+",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Bf8",
+     "forMover": 516
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c5f8",
+    "d8f8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/AqLdddUp#24",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Bc7+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Ke8",
+     "source": "engine",
+     "maia": 0,
+     "target": "Bxb6",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Ke8",
+     "forMover": 370
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d8e8",
+    "c7b6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/dNSdY6CX#53",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Rbc8",
+   "loss": 5,
+   "lines": [
+    {
+     "reply": "Rxc8",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxc8",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Rxc8",
+     "forMover": -3
+    },
+    {
+     "reply": "Rcxf7",
+     "forMover": 746
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c7c8",
+    "f8c8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/hJhBQ2VJ#36",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "dxc5",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Qxc5",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nxf7",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Qxc5",
+     "forMover": 318
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c7c5",
+    "d6f7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/PL5T8qcW#14",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bb5+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Qd7",
+     "source": "engine",
+     "maia": 0,
+     "target": "Bxd7+",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Qd7",
+     "forMover": -97
+    }
+   ],
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/xfVzxdQw#37",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxc4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/Xo2a45p0#10",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Qh5+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "g6",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nxg6",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "g6",
+     "forMover": 541
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g7g6",
+    "h4g6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/2wZa1ixN#33",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nxe4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/0VDvrVZO#39",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nf3+",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/Gqg8Fgan#23",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nh5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/d5dkpifY#57",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Rd1+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Kg2",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rd2+",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Kg2",
+     "forMover": 0
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g1g2",
+    "d1d2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/plYg6UN1#16",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "dxc6",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Qa5+",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nc3",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Qa5+",
+     "forMover": -65
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d8a5",
+    "b1c3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/ZgPHfMam#24",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Kh1",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Nf2+",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxf2",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Nf2+",
+     "forMover": 557
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e4f2",
+    "f1f2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/LRTTsbQd#53",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Bxf5",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Qf7",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rhf8",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Qf7",
+     "forMover": 1
+    },
+    {
+     "reply": "Qg8+",
+     "forMover": 682
+    },
+    {
+     "reply": "Qxh8+",
+     "forMover": 480
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e8f7",
+    "h8f8"
+   ]
+  },
+  {
+   "game": "https://lichess.org/uqFuioQy#60",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Rxb7+",
+   "loss": 20,
+   "lines": [
+    {
+     "reply": "Kd6",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxe4",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Kd6",
+     "forMover": 399
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e7d6",
+    "e5e4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/e9A5CK23#45",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Nb3+",
+   "loss": null,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/eyXUoeT0#77",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Qe6",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Ra1",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxa5",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Ra1",
+     "forMover": 0
+    },
+    {
+     "reply": "Qxd4",
+     "forMover": 589
+    },
+    {
+     "reply": "Qxg6+",
+     "forMover": 825
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a2a1",
+    "a8a5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/bA1iYPc8#35",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Ng8",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Ba3+",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rd6",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Ba3+",
+     "forMover": 224
+    },
+    {
+     "reply": "Qxg7+",
+     "forMover": 732
+    },
+    {
+     "reply": "Qxg8+",
+     "forMover": 700
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "c1a3",
+    "f6d6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/RYanufof#38",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "bxc6",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "bxc6",
+     "source": "engine",
+     "maia": 0,
+     "target": "Qxc6",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "bxc6",
+     "forMover": 187
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "b7c6",
+    "c4c6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/BbfZHzJZ#11",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Qh4+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "g3",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nxg3",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "g3",
+     "forMover": 316
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "g2g3",
+    "e4g3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/PMg1XNJx#42",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Qh7+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Rf7",
+     "source": "engine",
+     "maia": 0,
+     "target": "Qxf7+",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Rf7",
+     "forMover": 372
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f8f7",
+    "h7f7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/y6tUU5bW#18",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "exd5",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Nxd5",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nxe5",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Nxd5",
+     "forMover": -31
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f6d5",
+    "f3e5"
+   ]
+  },
+  {
+   "game": "https://lichess.org/HEjBQakh#65",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Ka7",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Ra1",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxg2+",
+     "best": false,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Qb2",
+     "forMover": 502
+    },
+    {
+     "reply": "Ra1",
+     "forMover": 380
+    }
+   ],
+   "result": "conditional",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a2a3",
+    "g4g2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/eTtRMw5B#45",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Rxg5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/kldPHG4T#38",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Qf7+",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Kc6",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nxc4",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Kc6",
+     "forMover": 802
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "d7c6",
+    "d6c4"
+   ]
+  },
+  {
+   "game": "https://lichess.org/FjXYvaCs#35",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bxe3",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/hqTW4fbC#47",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "axb5",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "axb5",
+     "source": "engine",
+     "maia": 0,
+     "target": "Nd7",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "axb5",
+     "forMover": -3
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "a4b5",
+    "b8d7"
+   ]
+  },
+  {
+   "game": "https://lichess.org/YE0KXEih#43",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Kh8",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Be5",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxc3+",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Be5",
+     "forMover": 0
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "e6d5",
+    "g7c3"
+   ]
+  },
+  {
+   "game": "https://lichess.org/xPi7O3Si#73",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Ke6",
+   "loss": 0,
+   "lines": [
+    {
+     "reply": "Rg1",
+     "source": "engine",
+     "maia": 0,
+     "target": "Bxg2+",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Rg1",
+     "forMover": 0
+    },
+    {
+     "reply": "Qg8+",
+     "forMover": "#9"
+    },
+    {
+     "reply": "Qxg6",
+     "forMover": "#1"
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "f1g1",
+    "b7g2"
+   ]
+  },
+  {
+   "game": "https://lichess.org/vmMKNHzO#51",
+   "modes": [
+    "engine"
+   ],
+   "kind": "setup",
+   "san": "Rfh6",
+   "loss": 14,
+   "lines": [
+    {
+     "reply": "Rxh6",
+     "source": "engine",
+     "maia": 0,
+     "target": "Rxh6",
+     "best": true,
+     "safe": true,
+     "loss": 0
+    }
+   ],
+   "defenses": [
+    {
+     "reply": "Rxh6",
+     "forMover": -28
+    },
+    {
+     "reply": "Rxg5+",
+     "forMover": 659
+    }
+   ],
+   "result": "survives best defense",
+   "playerChoseIt": true,
+   "actualNext": [
+    "h5h6",
+    "h8h6"
+   ]
+  },
+  {
+   "game": "https://lichess.org/u0i9CV2i#49",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "Bg5",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  },
+  {
+   "game": "https://lichess.org/hilSKRQa#16",
+   "modes": [
+    "engine"
+   ],
+   "kind": "immediate",
+   "san": "hxg4",
+   "loss": 0,
+   "result": "immediate",
+   "playerChoseIt": false
+  }
+ ]
+}

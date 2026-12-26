@@ -1,6 +1,6 @@
 // Position-only coach runs on identical roots, engine-only and Maia-assisted.
 // The browser receives moves up to the decision point and nothing after it.
-// node scripts/validation/paths.mjs SAMPLE.json OUTPUT_DIR ordinary|tactical COUNT [IDS]
+// node scripts/validation/paths.mjs SAMPLE.json OUTPUT_DIR ordinary|tactical|ROOTS.json COUNT [IDS]
 // COACH=/src/lib (default) or /scripts/comparison/frozen selects the detector and planner.
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
@@ -8,13 +8,15 @@ import {createHash} from 'node:crypto'
 import {createServer} from 'vite'
 import {chromium} from '@playwright/test'
 const [sample,out,cohort,count,ids]=process.argv.slice(2)
-assert(['ordinary','tactical'].includes(cohort)&&out)
+// cohort may also be a JSON file of [{id,index}], for positions chosen some other way.
+const listed=cohort?.endsWith('.json')&&new Map(JSON.parse(fs.readFileSync(cohort)).map(r=>[r.id,r.index]))
+assert((listed||['ordinary','tactical'].includes(cohort))&&out)
 const modes=(process.env.MODES??'engine,maia').split(','), coach=process.env.COACH??'/src/lib'
 const roots=[]
 for(const g of JSON.parse(fs.readFileSync(sample)).games){
   if(ids&&!ids.split(',').includes(g.id)) continue
   // Tactical roots use only the opponent's previous error, as in the January run.
-  const index=cohort==='ordinary'?g.index:g.moves.findIndex((_,i)=>{
+  const index=listed?listed.get(g.id)??-1:cohort==='ordinary'?g.index:g.moves.findIndex((_,i)=>{
     if(i<12||i===g.index||i+2>=g.moves.length) return false
     const [a,b]=g.evaluation.slice(i-2,i).map(v=>v==null?NaN:Number(v))
     return Math.abs(a)<=2&&(b-a)*(i%2?-1:1)>=2
