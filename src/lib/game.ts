@@ -1,4 +1,4 @@
-import { Chess, type Move } from 'chess.js'
+import { Chess, type Move, type Square } from 'chess.js'
 
 export const MAX_PGN_LENGTH = 200_000
 export const MAX_FEN_LENGTH = 120
@@ -22,6 +22,8 @@ export function parsePgn(pgn: string): ReplayGame {
   while (game.undo()) {
     // Rewind to preserve games that start from a custom FEN.
   }
+  if (!moves.length && !headers.FEN) throw new Error('No moves found in this PGN.')
+  checkPosition(game)
 
   return { initialFen: game.fen(), moves, headers }
 }
@@ -30,7 +32,27 @@ export function validateFen(fen: string): string {
   const source = fen.trim()
   if (!source) throw new Error('Enter a FEN position first.')
   if (source.length > MAX_FEN_LENGTH) throw new Error('FEN is too long.')
-  return new Chess(source).fen()
+  const board = new Chess(source)
+  checkPosition(board)
+  return board.fen()
+}
+
+// chess.js checks the notation. These positions are well formed but cannot occur.
+function checkPosition(board: Chess) {
+  const mover = board.turn(), waiting = mover === 'w' ? 'b' : 'w'
+  if (board.findPiece({type:'k', color:waiting}).some(square => board.isAttacked(square, mover))) {
+    throw new Error('Impossible position. The side that just moved left its king in check.')
+  }
+  for (const color of ['w','b'] as const) {
+    const rank = color === 'w' ? 1 : 8, rights = board.getCastlingRights(color)
+    const stands = (square: Square, type: 'k' | 'r') => {
+      const piece = board.get(square)
+      return piece?.type === type && piece.color === color
+    }
+    if ((rights.k || rights.q) && !stands(`e${rank}`, 'k') || rights.k && !stands(`h${rank}`, 'r') || rights.q && !stands(`a${rank}`, 'r')) {
+      throw new Error('Impossible position. Castling needs the king and rook on their starting squares.')
+    }
+  }
 }
 
 export function positionAt(game: ReplayGame, ply: number): Chess {

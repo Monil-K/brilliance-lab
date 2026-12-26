@@ -153,7 +153,7 @@ function App() {
     setLiveAnalysisLoading(false)
     if ((!coaching && !playing) || reviewing || !ply || currentAnalysis) return
     const index = ply - 1
-    const engine = new StockfishClient()
+    const engine = new ReviewEngine()
     let active = true
     setLiveAnalysisLoading(true)
     void (async () => {
@@ -254,6 +254,8 @@ function App() {
       const before = new Chess(game.initialFen)
       for (let index = 0; index < game.moves.length; index += 1) {
         const playedMove = game.moves[index]
+        if (engineRef.current !== engine) return
+        if (index) await engine.startMove()
         if (engineRef.current !== engine) return
         const result = await analyzeMove(engine, before, playedMove)
         if (engineRef.current !== engine) return

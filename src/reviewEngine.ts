@@ -1,13 +1,14 @@
 import type { Engine } from './lib/analysis'
 import { StockfishClient } from './lib/stockfish'
 
-type WorkerClient = Engine & {destroy():void}
+type WorkerClient = Engine & {destroy():void, reset():Promise<void>}
 
 // A review may contain hundreds of searches. Give a timed-out search one
 // cold retry per game. Cancellation and startup failures never restart it.
 export class ReviewEngine implements Engine {
   private client: WorkerClient
   private closed = false
+  private recovering = false
   retries = 0
 
   // A second root line changes the search order when the original search stalls.
@@ -27,8 +28,18 @@ export class ReviewEngine implements Engine {
       this.retries++
       this.client.destroy()
       this.client = this.create(true)
+      this.recovering = true
       return this.client.analyze(...args)
     }
+  }
+
+  // Call before each move. The recovery search order applies only to the move that stalled.
+  async startMove() {
+    if (this.closed) throw new Error('Analysis cancelled.')
+    if (!this.recovering) return this.client.reset()
+    this.recovering = false
+    this.client.destroy()
+    this.client = this.create(false)
   }
 
   destroy() {

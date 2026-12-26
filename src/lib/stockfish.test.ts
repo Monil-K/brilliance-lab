@@ -67,3 +67,21 @@ it('uses the first line on a two-line retry even when the second score arrives l
   await expect(pending).resolves.toMatchObject({bestMove:'e2e4',depth:18,centipawns:34,pv:['e2e4','c7c5']})
   engine.destroy()
 })
+
+it('forgets earlier searches and waits for the engine before the next one', async () => {
+  const engine = new StockfishClient()
+  WorkerStub.latest.emit('readyok')
+  const reset = engine.reset()
+  await vi.advanceTimersByTimeAsync(0)
+  const posted = () => WorkerStub.latest.postMessage.mock.calls.map(call => call[0])
+  expect(posted().slice(-2)).toEqual(['ucinewgame','isready'])
+  const search = engine.analyze(new Chess(),12)
+  await vi.advanceTimersByTimeAsync(0)
+  expect(posted().some(line => line.startsWith('go'))).toBe(false)
+  WorkerStub.latest.emit('readyok')
+  await reset
+  await vi.advanceTimersByTimeAsync(0)
+  expect(posted().at(-1)).toMatch(/^go depth 12/)
+  engine.destroy()
+  await expect(search).rejects.toThrow('cancelled')
+})

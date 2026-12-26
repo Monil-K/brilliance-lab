@@ -1,0 +1,82 @@
+[
+ {
+  "id": "wZ9x3mcc",
+  "index": 55,
+  "san": "Rxd3",
+  "alone": "?!Inaccuracy",
+  "wholeGame": "!!Candidate",
+  "reviewSeconds": 7
+ },
+ {
+  "id": "LqKqfry6",
+  "index": 86,
+  "san": "Nxc3",
+  "alone": "!!Candidate",
+  "wholeGame": "✓Best",
+  "reviewSeconds": 11
+ },
+ {
+  "id": "eFdYjlig",
+  "index": 42,
+  "san": "Rd5",
+  "alone": "!!Candidate",
+  "wholeGame": "!!Candidate",
+  "reviewSeconds": 10
+ },
+ {
+  "id": "9y14NxUv",
+  "index": 55,
+  "san": "Nxa3+",
+  "alone": "•Good",
+  "wholeGame": "!!Candidate",
+  "reviewSeconds": 8
+ },
+ {
+  "id": "8ZwLaUqo",
+  "index": 132,
+  "san": "Rxe2",
+  "alone": "!!Candidate",
+  "wholeGame": "✓Best",
+  "reviewSeconds": 23
+ },
+ {
+  "id": "EhDXNqAy",
+  "index": 61,
+  "san": "Rd1+",
+  "alone": "!!Candidate",
+  "wholeGame": "?Mistake",
+  "reviewSeconds": 24
+ },
+ {
+  "id": "5q5K1tWL",
+  "index": 33,
+  "san": "Rxd4",
+  "alone": "✓Best",
+  "wholeGame": "!!Candidate",
+  "reviewSeconds": 6
+ },
+ {
+  "id": "zPLwa5Nn",
+  "index": 67,
+  "san": "Rxd3",
+  "alone": "!Great",
+  "wholeGame": "!!Candidate",
+  "reviewSeconds": 16
+ },
+ {
+  "id": "WuIivAMO",
+  "index": 110,
+  "san": "Qxe4",
+  "alone": "!!Candidate",
+  "wholeGame": "✓Best",
+  "reviewSeconds": 18
+ },
+ {
+  "id": "fR6gjxWV",
+  "index": 105,
+  "san": "Rxb7+",
+  "alone": "✓Best",
+  "wholeGame": "✓Best",
+  "reviewSeconds": 10
+ }
+]

@@ -109,6 +109,20 @@ export class StockfishClient {
     })
   }
 
+  // Forget earlier searches. Remembered results can change a close verdict, so
+  // a move must be graded the same way whatever was analyzed before it.
+  async reset() {
+    await this.readyPromise
+    if (this.failure) throw this.failure
+    if (this.pending) throw new Error('Stockfish is already analyzing a position.')
+    this.readyPromise = new Promise((resolve) => { this.readyResolve = resolve })
+    this.startupTimer = window.setTimeout(() => this.close(new Error('Stockfish startup timed out. Retry analysis.')), 9000)
+    this.worker.postMessage('ucinewgame')
+    this.worker.postMessage('isready')
+    await this.readyPromise
+    if (this.failure) throw this.failure
+  }
+
   destroy() {
     this.close(new Error('Analysis cancelled.'))
   }

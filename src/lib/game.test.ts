@@ -39,3 +39,17 @@ it('retains special moves through replay', () => {
     expect(positionAt(game, 1).get('a8')?.type).toBe(piece.toLowerCase())
   }
 })
+
+it('rejects positions that cannot occur in a game', () => {
+  expect(() => validateFen('8/8/8/8/8/8/4k3/4K3 w - - 0 1')).toThrow('in check')
+  expect(() => validateFen('4k3/8/8/8/8/8/4R3/4K3 w - - 0 1')).toThrow('in check')
+  expect(() => validateFen('4k3/8/8/8/8/8/8/4K3 w KQkq - 0 1')).toThrow('Castling')
+  expect(() => parsePgn('[SetUp "1"]\n[FEN "4k3/8/8/8/8/8/4R3/4K3 w - - 0 1"]\n\n1. Rd2')).toThrow('in check')
+  for (const fen of ['4k3/8/8/8/8/8/4R3/4K3 b - - 0 1','r3k2r/8/8/8/8/8/8/R3K2R w Kq - 0 1']) expect(validateFen(fen)).toBe(fen)
+})
+
+it('does not treat a PGN without moves as a game', () => {
+  expect(() => parsePgn('[Event "No moves"]')).toThrow('No moves found')
+  expect(() => parsePgn('{Only a comment}')).toThrow('No moves found')
+  expect(parsePgn('[SetUp "1"]\n[FEN "4k3/8/8/8/8/8/4R3/4K3 b - - 0 1"]\n\n*').moves).toEqual([])
+})

@@ -105,6 +105,7 @@ button { font: inherit; }
 .feedback-symbol.label-inaccuracy { color: #e5c567; }
 .feedback-symbol.label-mistake, .feedback-symbol.label-blunder { color: #ff7f76; }
 .analysis-feedback > div:nth-child(2) strong { color: #e5eee8; font-size: 13px; }
+.analysis-feedback > p { grid-column: 1 / -1; }
 .analysis-feedback ul { grid-column: 1 / -1; margin: 4px 0 0; padding: 8px 0 0 17px; border-top: 1px solid #27322d; color: #89968e; font-size: 10px; line-height: 1.6; }
 .analysis-feedback code, .plan-result code { color: #79cba2; font: 9px ui-monospace, monospace; background: #19231e; padding: 2px 4px; border-radius: 4px; }
 .analyze-button { margin-top: 13px; padding: 8px 12px; font-size: 11px; }

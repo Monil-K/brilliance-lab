@@ -2,8 +2,8 @@ import {expect,it,vi} from 'vitest'
 import {ReviewEngine} from './reviewEngine'
 
 it('retries a stalled search at the original depth only once per review',async()=>{
-  const stalled={analyze:vi.fn().mockRejectedValue(new Error('Stockfish analysis timed out.')),destroy:vi.fn()}
-  const replacement={analyze:vi.fn().mockResolvedValueOnce({depth:18}).mockRejectedValue(new Error('Stockfish analysis timed out.')),destroy:vi.fn()}
+  const stalled={analyze:vi.fn().mockRejectedValue(new Error('Stockfish analysis timed out.')),destroy:vi.fn(),reset:vi.fn()}
+  const replacement={analyze:vi.fn().mockResolvedValueOnce({depth:18}).mockRejectedValue(new Error('Stockfish analysis timed out.')),destroy:vi.fn(),reset:vi.fn()}
   const factory=vi.fn().mockReturnValueOnce(stalled).mockReturnValue(replacement)
   const engine=new ReviewEngine(factory)
   expect(await engine.analyze('position',18,'e2e4')).toEqual({depth:18})
@@ -15,10 +15,30 @@ it('retries a stalled search at the original depth only once per review',async()
 })
 
 it('never restarts a cancelled game review',async()=>{
-  const factory=vi.fn(()=>({analyze:vi.fn().mockRejectedValue(new Error('Stockfish analysis timed out.')),destroy:vi.fn()}))
+  const factory=vi.fn(()=>({analyze:vi.fn().mockRejectedValue(new Error('Stockfish analysis timed out.')),destroy:vi.fn(),reset:vi.fn()}))
   const engine=new ReviewEngine(factory)
   const pending=engine.analyze('position',12)
   engine.destroy()
   await expect(pending).rejects.toThrow()
   expect(factory).toHaveBeenCalledOnce()
+})
+
+it('clears earlier searches before each move and drops the recovery engine after its move',async()=>{
+  const client=()=>({analyze:vi.fn().mockResolvedValue({depth:12}),destroy:vi.fn(),reset:vi.fn().mockResolvedValue(undefined)})
+  const first=client(), recovery=client(), fresh=client()
+  first.analyze.mockResolvedValueOnce({depth:12}).mockRejectedValueOnce(new Error('Stockfish analysis timed out.'))
+  const factory=vi.fn().mockReturnValueOnce(first).mockReturnValueOnce(recovery).mockReturnValueOnce(fresh)
+  const engine=new ReviewEngine(factory)
+  await engine.analyze('position',12)
+  await engine.startMove()
+  expect(first.reset).toHaveBeenCalledOnce()
+  await engine.analyze('position',12)
+  await engine.startMove()
+  expect(recovery.reset).not.toHaveBeenCalled()
+  expect(recovery.destroy).toHaveBeenCalledOnce()
+  expect(factory.mock.calls).toEqual([[false],[true],[false]])
+  await engine.startMove()
+  expect(fresh.reset).toHaveBeenCalledOnce()
+  engine.destroy()
+  await expect(engine.startMove()).rejects.toThrow('cancelled')
 })
