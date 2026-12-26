@@ -1,0 +1,19 @@
+{
+  "identity": "8e114a97f8daabc9ff0ba2f9fd360da6e8242c64ce287ed2e6a85aea896f3f88",
+  "started": "2026-12-26T07:50:56.728Z",
+  "sample": "benchmarks/runs/thousand/sample.json",
+  "games": 83,
+  "variants": {
+    "both": {
+      "captures": true,
+      "delayed": true,
+      "confirm18": false
+    }
+  },
+  "engine": "Stockfish 18 lite single",
+  "depths": [
+    12,
+    15,
+    18
+  ]
+}

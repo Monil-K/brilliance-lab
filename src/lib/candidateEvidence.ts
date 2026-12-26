@@ -2,6 +2,7 @@ import { copyBoard } from './game.ts'
 import type { Engine } from './analysis'
 import type { Move } from 'chess.js'
 import { Chess, type PieceSymbol } from 'chess.js'
+import { offerCaptures } from './sacrifice.ts'
 import { principalVariationRealizesSacrifice } from './brilliance.ts'
 
 const values: Record<PieceSymbol, number> = {p:1,n:3,b:3,r:5,q:9,k:0}
@@ -45,19 +46,16 @@ export async function checkDeclinedOffer(engine: Engine, before: Chess, move: Mo
   if (move.promotion || move.piece === 'k') return null
   const after = copyBoard(before)
   after.move(move.lan)
-  const captures = after.moves({verbose:true}).filter(r => r.to === move.to && r.captured)
-  if (!captures.length || captures.length > 2) return null
-  const investment = values[move.piece] - (move.captured ? values[move.captured] : 0)
-  if (investment < 2) return null
-  for (const capture of captures) {
+  const captures = offerCaptures(after, move)
+  if (!captures.length || captures.length > 2 || captures[0].cost < 2) return null
+  for (const {move: capture, recapture, taker, cost} of captures) {
     const taken = copyBoard(after)
     taken.move(capture.lan)
     if (taken.isGameOver()) return null
-    const recapture = taken.moves({verbose:true}).some(r=>r.to===move.to && r.captured)
-    if (recapture && investment <= values[capture.promotion ?? capture.piece]) return null
+    if (recapture && cost <= taker) return null
   }
   const lines = []
-  for (const capture of captures) {
+  for (const {move: capture} of captures) {
     for (const depth of [15,18]) {
       // Scores here are from the defender's side of the board.
       const score = await engine.analyze(after,depth,capture.lan)

@@ -3,7 +3,8 @@
 **Reading this as another agent or reviewer?** This public repository is a read-only snapshot for everyone except its owner. Clone it, then follow [Development](#development) to run and test it. Current work:
 
 - [Why the detector rejected 43 sacrifices](benchmarks/runs/miss-audit/README.md) is finished.
-- A candidate detector fix is in [scripts/comparison/candidate](scripts/comparison/candidate). It is still being tested and **the app does not use it yet**. The [fresh-game plan](benchmarks/runs/fresh/PLAN.md) sets the rule for adopting it.
+- The fix that came out of it is now in the app ([src/lib/sacrifice.ts](src/lib/sacrifice.ts)). It was tested on [1,000 new games](benchmarks/runs/fresh/README.md) under a rule written beforehand. It added two awards and removed none, so treat it as a small, safe correction.
+- The Future Paths evaluation is still in progress.
 - Four `*.private.json` files are left out on purpose. They are the answer keys for the blinded human review. `HANDOFF_MANIFEST.sha256` still lists them, so a checksum run reports those four as missing. It also reports edited files, such as this one, as changed.
 - `.github/workflows/checks.yml` is not uploaded yet, because GitHub needs an extra permission for workflow files.
 - The Maia weights and installed packages are not included. See [Development](#development).

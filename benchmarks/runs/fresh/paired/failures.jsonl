@@ -1,0 +1,18 @@
+{"id":"5l7oLNkC","at":"2026-12-26T05:57:03.347Z","ms":970,"error":"page.evaluate: Error: Stockfish worker failed to load. Retry analysis."}
+{"id":"4Yye0xzr","at":"2026-12-26T06:22:35.174Z","ms":1536622,"error":"Game budget exceeded"}
+{"id":"o6JaC3uU","at":"2026-12-26T06:22:35.240Z","ms":1524484,"error":"Game budget exceeded"}
+{"id":"Rg6E3HMd","at":"2026-12-26T06:22:35.248Z","ms":1523975,"error":"Game budget exceeded"}
+{"id":"fL3fDAuT","at":"2026-12-26T06:22:35.395Z","ms":1523492,"error":"Game budget exceeded"}
+{"id":"MBHLmna1","at":"2026-12-26T06:22:35.537Z","ms":1517181,"error":"Game budget exceeded"}
+{"id":"BFpnNHqj","at":"2026-12-26T06:22:35.617Z","ms":1516542,"error":"Game budget exceeded"}
+{"id":"xRqgt2as","at":"2026-12-26T06:53:13.096Z","ms":1698466,"error":"Game budget exceeded"}
+{"id":"3HgHS5RC","at":"2026-12-26T06:53:13.155Z","ms":1523239,"error":"Game budget exceeded"}
+{"id":"mx2vV1cu","at":"2026-12-26T06:53:13.156Z","ms":1521251,"error":"Game budget exceeded"}
+{"id":"a3Jd3aag","at":"2026-12-26T06:53:13.158Z","ms":1519386,"error":"Game budget exceeded"}
+{"id":"XvLTPaW4","at":"2026-12-26T06:53:13.158Z","ms":1512914,"error":"Game budget exceeded"}
+{"id":"a1IlDzuN","at":"2026-12-26T06:53:13.159Z","ms":1512305,"error":"Game budget exceeded"}
+{"id":"xqlyRoG6","at":"2026-12-26T07:05:54.988Z","ms":165528,"error":"page.evaluate: Error: Stockfish analysis timed out."}
+{"id":"C0vPxSPn","at":"2026-12-26T07:06:21.384Z","ms":146588,"error":"page.evaluate: Error: Stockfish analysis timed out."}
+{"id":"Nvz16bTK","at":"2026-12-26T07:08:22.537Z","ms":146974,"error":"page.evaluate: Error: Stockfish analysis timed out."}
+{"id":"Nvz16bTK","at":"2026-12-26T07:47:28.408Z","ms":137676,"error":"page.evaluate: Error: Stockfish analysis timed out."}
+{"id":"xqlyRoG6","at":"2026-12-26T07:47:35.036Z","ms":149846,"error":"page.evaluate: Error: Stockfish analysis timed out."}
