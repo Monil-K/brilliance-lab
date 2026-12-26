@@ -1,0 +1,1 @@
+{"id":"UTLrM1Fz","index":0,"error":"page.evaluate: Error: Stockfish analysis timed out.\n    at http://127.0.0.1:4194/src/lib/stockfish.ts:82:16","ms":70431}

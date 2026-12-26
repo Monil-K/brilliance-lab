@@ -1,0 +1,83 @@
+
+> brilliance-lab@0.0.0 build
+> tsc -b && vite build
+
+vite v8.2.1 building client environment for production...
+
+transforming...✓ 33 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:   0.30 kB
+dist/assets/index-DKcXdRF3.css   14.19 kB │ gzip:   3.95 kB
+dist/assets/index-C3LL0gND.js   347.18 kB │ gzip: 108.70 kB
+
+✓ built in 153ms
+
+> brilliance-lab@0.0.0 lint
+> oxlint
+
+
+ RUN  v4.1.10 <project>
+
+
+ Test Files  14 passed (14)
+      Tests  106 passed (106)
+   Start at  09:24:12
+   Duration  67.32s (transform 203ms, setup 0ms, import 423ms, tests 95.28s, environment 1ms)
+
+
+> brilliance-lab@0.0.0 test:benchmark-schema
+> node scripts/validate-benchmark.mjs
+
+Benchmark manifest valid: 10 cases across 6 categories (1 locked positive, 9 locked negative).
+
+> brilliance-lab@0.0.0 test:corpus-pipeline
+> node --test tests/scripts/*.test.mjs
+
+✔ computes confusion, precision, recall, false-positive rate, F1, and calibration (2.178833ms)
+✔ measures prediction changes across depths (0.206041ms)
+✔ accepts only depth 15 or deeper as production-grade evidence (0.152042ms)
+✔ requires exactly one observation for every locked case (0.369125ms)
+✔ rejects invalid confidence and missing depth evidence (0.252959ms)
+✔ Wilson intervals remain bounded and expose tiny-sample uncertainty (0.410334ms)
+✔ rejects illegal moves, mismatched verdicts, wrong candidates and stale FEN (13.664834ms)
+✔ capability matrix answers all-kinds coverage and AI integration honestly (34.82525ms)
+✔ coverage benchmark measures category coverage without claiming human recall (24.820667ms)
+✔ evidence ledger consolidates canonical proof without overclaiming production accuracy (157.12075ms)
+✔ only the latest required commands at the matching revision qualify (18.043042ms)
+✔ builds a deterministic blinded review session with randomized blind ids and hidden system metadata (4.040167ms)
+✔ exports a blinded reviewer packet without provisional sides or detector outputs in reviewer files (2.479875ms)
+✔ splits multiple tagged games (0.698417ms)
+✔ extracts only decisive annotations with position and provenance (26.665417ms)
+✔ extracts question annotations as negative review candidates (1.998333ms)
+✔ supports standard NAG annotations (0.6215ms)
+✔ supports compact move numbers such as 1.e4 and 1...c5 (1.812875ms)
+✔ supports spaced black move numbers such as 1... c5 (1.844875ms)
+✔ records malformed games instead of silently accepting them (1.255ms)
+✔ rejects stale or duplicated observations on resume (2.347708ms)
+✔ analyzes reviewer agreement and confusion metrics from blinded consensus (18.601209ms)
+✔ keeps final metrics blocked when reviews are blank or incomplete (0.224708ms)
+✔ never substitutes selection labels for measured predictions (0.506667ms)
+✔ hardening report ties together all major automated evidence without claiming production readiness (46.211ms)
+✔ parses reviewer JSONL forms (2.404417ms)
+✔ promotes only cases with two independent agreeing qualified reviews (0.45925ms)
+✔ blocks self-review, motif disagreement, and missing promotion gates (0.199541ms)
+✔ promotes blinded session reviews while keeping manifest ids tied to internal records (0.138125ms)
+✔ preserves case-sensitive identities and rejects duplicate or unknown reviewer keys (0.57825ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 383.748041
+
+> brilliance-lab@0.0.0 test:maia-service
+> services/maia/.venv/bin/python -m unittest discover -s services/maia -p 'test_*.py'
+
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.193s
+
+OK

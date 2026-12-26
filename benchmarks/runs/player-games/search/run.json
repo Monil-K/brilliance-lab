@@ -1,0 +1,16 @@
+{
+  "mode": "sample",
+  "settings": {
+    "useMaia": true,
+    "creativity": 50
+  },
+  "fingerprint": "378e2f0767573cf2b9cf7c243be80794e86fe36d1ee7e1a2e91c3430160e5d80",
+  "count": 100,
+  "workers": 3,
+  "started": "2026-12-21T13:04:42.821Z",
+  "revision": "8018b6c0dcb6c40b556724b070d4c3d250e2aaef",
+  "browser": "151.0.7922.34",
+  "node": "v26.11.1",
+  "engine": "Stockfish 18 lite single",
+  "dirty": true
+}

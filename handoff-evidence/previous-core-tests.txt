@@ -1,0 +1,65 @@
+
+ RUN  v4.1.10 <project>
+
+
+ Test Files  14 passed (14)
+      Tests  106 passed (106)
+   Start at  12:02:54
+   Duration  73.20s (transform 229ms, setup 0ms, import 479ms, tests 103.26s, environment 1ms)
+
+
+> brilliance-lab@0.0.0 test:benchmark-schema
+> node scripts/validate-benchmark.mjs
+
+Benchmark manifest valid: 10 cases across 6 categories (1 locked positive, 9 locked negative).
+
+> brilliance-lab@0.0.0 test:corpus-pipeline
+> node --test tests/scripts/*.test.mjs
+
+✔ computes confusion, precision, recall, false-positive rate, F1, and calibration (3.246916ms)
+✔ measures prediction changes across depths (0.499792ms)
+✔ accepts only depth 15 or deeper as production-grade evidence (0.326166ms)
+✔ requires exactly one observation for every locked case (2.94825ms)
+✔ rejects invalid confidence and missing depth evidence (0.393042ms)
+✔ Wilson intervals remain bounded and expose tiny-sample uncertainty (0.121709ms)
+✔ rejects illegal moves, mismatched verdicts, wrong candidates and stale FEN (23.147667ms)
+✔ capability matrix answers all-kinds coverage and AI integration honestly (50.68775ms)
+✔ coverage benchmark measures category coverage without claiming human recall (53.124833ms)
+✔ evidence ledger consolidates canonical proof without overclaiming production accuracy (203.894375ms)
+✔ only the latest required commands at the matching revision qualify (20.090542ms)
+✔ builds a deterministic blinded review session with randomized blind ids and hidden system metadata (7.954625ms)
+✔ exports a blinded reviewer packet without provisional sides or detector outputs in reviewer files (2.069959ms)
+✔ splits multiple tagged games (3.353292ms)
+✔ extracts only decisive annotations with position and provenance (38.81ms)
+✔ extracts question annotations as negative review candidates (5.630958ms)
+✔ supports standard NAG annotations (0.89325ms)
+✔ supports compact move numbers such as 1.e4 and 1...c5 (1.69025ms)
+✔ supports spaced black move numbers such as 1... c5 (3.356416ms)
+✔ records malformed games instead of silently accepting them (3.635292ms)
+✔ rejects stale or duplicated observations on resume (3.678708ms)
+✔ analyzes reviewer agreement and confusion metrics from blinded consensus (24.685667ms)
+✔ keeps final metrics blocked when reviews are blank or incomplete (0.358459ms)
+✔ never substitutes selection labels for measured predictions (1.717917ms)
+✔ hardening report ties together all major automated evidence without claiming production readiness (61.824458ms)
+✔ parses reviewer JSONL forms (4.051583ms)
+✔ promotes only cases with two independent agreeing qualified reviews (0.969541ms)
+✔ blocks self-review, motif disagreement, and missing promotion gates (0.490167ms)
+✔ promotes blinded session reviews while keeping manifest ids tied to internal records (0.256084ms)
+✔ preserves case-sensitive identities and rejects duplicate or unknown reviewer keys (0.56475ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 498.413459
+
+> brilliance-lab@0.0.0 test:maia-service
+> services/maia/.venv/bin/python -m unittest discover -s services/maia -p 'test_*.py'
+
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.195s
+
+OK

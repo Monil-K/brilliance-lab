@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "generatedAt": "2026-08-25T07:27:02.560Z",
+  "provenance": {
+    "engine": "Stockfish 18 lite single-thread browser worker",
+    "verifier": "central verifyBrilliance",
+    "depths": [
+      15,
+      18
+    ],
+    "source": "locked benchmark manifest",
+    "baseUrl": "http://127.0.0.1:5173/"
+  },
+  "observations": [
+    {
+      "id": "evergreen-rxe7",
+      "predictedBrilliant": true,
+      "confidence": 0.67,
+      "predictedMove": "e1e7",
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": true,
+          "confidence": 0.67,
+          "move": "e1e7",
+          "score": 67,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": true,
+          "confidence": 0.67,
+          "move": "e1e7",
+          "score": 67,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "ordinary-start",
+      "predictedBrilliant": false,
+      "confidence": 0,
+      "predictedMove": "e2e4",
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2e4",
+          "score": 40,
+          "analyzedMoves": 20,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2e4",
+          "score": 40,
+          "analyzedMoves": 20,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "ordinary-open-game",
+      "predictedBrilliant": false,
+      "confidence": 0,
+      "predictedMove": "g1f3",
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g1f3",
+          "score": 47,
+          "analyzedMoves": 29,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g1f3",
+          "score": 47,
+          "analyzedMoves": 29,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "ordinary-pawn-endgame",
+      "predictedBrilliant": false,
+      "confidence": 0,
+      "predictedMove": "e1f1",
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e1f1",
+          "score": 40,
+          "analyzedMoves": 2,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e1f1",
+          "score": 40,
+          "analyzedMoves": 2,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "pinned-attacker-false-sacrifice",
+      "predictedBrilliant": false,
+      "confidence": 0,
+      "predictedMove": "c1c8",
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1c8",
+          "score": 14,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1c8",
+          "score": 14,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "bare-kings-draw",
+      "predictedBrilliant": false,
+      "confidence": 0,
+      "predictedMove": null,
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": null,
+          "score": 0,
+          "analyzedMoves": 0,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": null,
+          "score": 0,
+          "analyzedMoves": 0,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "rook-technique-ending",
+      "predictedBrilliant": false,
+      "confidence": 0,
+      "predictedMove": "a1d1",
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a1a3",
+          "score": 47,
+          "analyzedMoves": 13,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a1d1",
+          "score": 42,
+          "analyzedMoves": 13,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "queen-technique-ending",
+      "predictedBrilliant": false,
+      "confidence": 0,
+      "predictedMove": "a1e5",
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a1e5",
+          "score": 71,
+          "analyzedMoves": 19,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a1e5",
+          "score": 71,
+          "analyzedMoves": 19,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "symmetric-developed-position",
+      "predictedBrilliant": false,
+      "confidence": 0,
+      "predictedMove": "c1g5",
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1g5",
+          "score": 50,
+          "analyzedMoves": 31,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1g5",
+          "score": 51,
+          "analyzedMoves": 31,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "closed-pawn-structure",
+      "predictedBrilliant": false,
+      "confidence": 0,
+      "predictedMove": "d3d4",
+      "depths": [
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d3d4",
+          "score": 45,
+          "analyzedMoves": 33,
+          "failedMoves": 0
+        },
+        {
+          "depth": 18,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d3d4",
+          "score": 45,
+          "analyzedMoves": 33,
+          "failedMoves": 0
+        }
+      ]
+    }
+  ]
+}

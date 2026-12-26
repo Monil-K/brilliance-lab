@@ -1,0 +1,160 @@
+{
+  "status": "NOT_PRODUCTION_READY",
+  "generatedAt": "2026-12-26T03:53:59.103Z",
+  "lockedCases": 10,
+  "gates": [
+    {
+      "id": "current-engine-evidence",
+      "actual": false,
+      "required": true,
+      "pass": false
+    },
+    {
+      "id": "independent-review",
+      "actual": 0,
+      "required": 10,
+      "pass": false
+    },
+    {
+      "id": "public-challenge-corpus",
+      "actual": 1500,
+      "required": 1500,
+      "pass": true,
+      "scope": "structural-only"
+    },
+    {
+      "id": "positive-corpus",
+      "actual": 1,
+      "required": 100,
+      "pass": false
+    },
+    {
+      "id": "negative-corpus",
+      "actual": 9,
+      "required": 1000,
+      "pass": false
+    },
+    {
+      "id": "motif-coverage",
+      "actual": 6,
+      "required": 10,
+      "pass": false
+    },
+    {
+      "id": "sourced-positives",
+      "actual": 1,
+      "required": 100,
+      "pass": false
+    },
+    {
+      "id": "multi-depth-observations",
+      "actual": 10,
+      "required": 10,
+      "pass": true
+    },
+    {
+      "id": "statistical-quality",
+      "actual": false,
+      "required": true,
+      "pass": false
+    }
+  ],
+  "measurement": {
+    "sample": {
+      "total": 10,
+      "positives": 1,
+      "negatives": 9,
+      "evidenceSufficient": false,
+      "minimumDepth": 15,
+      "depthFloorSatisfied": true
+    },
+    "confusion": {
+      "truePositive": 1,
+      "trueNegative": 9,
+      "falsePositive": 0,
+      "falseNegative": 0
+    },
+    "metrics": {
+      "precision": 1,
+      "recall": 1,
+      "specificity": 1,
+      "falsePositiveRate": 0,
+      "f1": 1,
+      "depthStability": 1,
+      "precision95": {
+        "low": 0.20654329147389294,
+        "high": 1
+      },
+      "recall95": {
+        "low": 0.20654329147389294,
+        "high": 1
+      },
+      "falsePositiveRate95": {
+        "low": 0,
+        "high": 0.2991527535509594
+      },
+      "brier": 0.010889999999999997,
+      "expectedCalibrationError": 0.032999999999999995,
+      "bins": [
+        {
+          "count": 9,
+          "confidence": 0,
+          "positives": 0
+        },
+        {
+          "count": 0,
+          "confidence": 0,
+          "positives": 0
+        },
+        {
+          "count": 0,
+          "confidence": 0,
+          "positives": 0
+        },
+        {
+          "count": 0,
+          "confidence": 0,
+          "positives": 0
+        },
+        {
+          "count": 0,
+          "confidence": 0,
+          "positives": 0
+        },
+        {
+          "count": 0,
+          "confidence": 0,
+          "positives": 0
+        },
+        {
+          "count": 1,
+          "confidence": 0.67,
+          "positives": 1
+        },
+        {
+          "count": 0,
+          "confidence": 0,
+          "positives": 0
+        },
+        {
+          "count": 0,
+          "confidence": 0,
+          "positives": 0
+        },
+        {
+          "count": 0,
+          "confidence": 0,
+          "positives": 0
+        }
+      ]
+    },
+    "releaseAssessment": {
+      "evaluable": false,
+      "pass": false,
+      "reason": "Requires a separately scored detector sample with 100 reviewed positives and 1,000 reviewed negatives."
+    }
+  },
+  "measurementError": null,
+  "note": "Production requires both sufficient expert-reviewed samples and executable precision, recall, false-positive, calibration, confidence-interval, and depth-stability evidence.",
+  "challengeNote": "The public puzzle challenge corpus measures legal replay and structural sacrifice-proof coverage only. It is not expert brilliance ground truth and does not contribute to precision or recall."
+}

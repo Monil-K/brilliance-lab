@@ -1,0 +1,21 @@
+{
+  "browser": "151.0.7922.34",
+  "failures": 0,
+  "annotation": {
+    "total": 108,
+    "completed": 108,
+    "unstable": 2,
+    "degraded": 0,
+    "candidates": 1,
+    "immediate": 0,
+    "paths": 0,
+    "candidate-positive": {
+      "total": 8,
+      "detected": 1
+    },
+    "candidate-negative": {
+      "total": 100,
+      "detected": 0
+    }
+  }
+}

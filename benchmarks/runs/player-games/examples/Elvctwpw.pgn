@@ -1,0 +1,12 @@
+[Event "Rated Blitz game"]
+[Site "https://lichess.org/Elvctwpw"]
+[Date "2024.01.01"]
+[Round "?"]
+[White "White"]
+[Black "Black"]
+[Result "0-1"]
+[WhiteElo "1643"]
+[BlackElo "1672"]
+[TimeControl "300+0"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 e6 5. Nc3 Bc5 6. Nf3 Qb6 7. Qe2 Nf6 8. Bd2 O-O 9. Na4 Bxf2+ 10. Qxf2 Qxf2+ 11. Kxf2 Nxe4+ 12. Ke1 Nxd2 13. Kxd2 d5 14. Re1 f6 15. Nc5 Re8 16. Bb5 a6 17. Bxc6 bxc6 18. Nd4 e5 19. Nxc6 Bf5 20. Nb4 a5 21. Nbd3 e4 22. Nf2 Rac8 23. Nb7 {Try a variation here.} e3+ 24. Rxe3 Rxc2+ 25. Kd1 Rxe3 26. g4 Bg6 27. h4 Rxf2 0-1

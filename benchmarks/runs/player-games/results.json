@@ -1,0 +1,463 @@
+{
+  "audit": {
+    "engine": "Stockfish 18 full single",
+    "depth": 19,
+    "total": 99,
+    "sameBest": 76,
+    "withinBudget": 95,
+    "mates": 40,
+    "discrepancies": [
+      {
+        "id": "Vuyd7vIe",
+        "index": 13,
+        "move": "c6d4",
+        "san": "Nxd4",
+        "loss": 33,
+        "best": "d8e7",
+        "bestUnit": "cp",
+        "playedUnit": "cp"
+      },
+      {
+        "id": "UTLrM1Fz",
+        "index": 77,
+        "move": "g1g4",
+        "san": "Rxg4+",
+        "loss": null,
+        "best": "h1h2",
+        "bestUnit": "mate",
+        "playedUnit": "cp"
+      },
+      {
+        "id": "4yXNUMTL",
+        "index": 108,
+        "move": "e7d6",
+        "san": "Bxd6+",
+        "loss": null,
+        "best": "b5b6",
+        "bestUnit": "mate",
+        "playedUnit": "cp"
+      },
+      {
+        "id": "QogD86yQ",
+        "index": 99,
+        "move": "h4h3",
+        "san": "h3+",
+        "loss": null,
+        "best": "d4e3",
+        "bestUnit": "mate",
+        "playedUnit": "cp"
+      }
+    ]
+  },
+  "context": {
+    "mate": 50,
+    "aheadAtLeastThreePawns": 29,
+    "other": 20
+  },
+  "games": 100,
+  "failures": [],
+  "reviewed": 6824,
+  "labels": {
+    "Book": 487,
+    "Best": 2613,
+    "Great": 564,
+    "Excellent": 647,
+    "Brilliant": 99,
+    "Mistake": 418,
+    "Good": 960,
+    "Blunder": 371,
+    "Inaccuracy": 665
+  },
+  "alerts": 99,
+  "gamesWithAlerts": 41,
+  "withheld": 71,
+  "declined": 1,
+  "unstable": 94,
+  "archivedEval": {
+    "all": {
+      "all": 6229,
+      "within25": 3671,
+      "over100": 972,
+      "over200": 504,
+      "excluded": 595
+    },
+    "candidates": {
+      "all": 48,
+      "within25": 40,
+      "over100": 1,
+      "over200": 0,
+      "excluded": 51
+    },
+    "outliers": [
+      {
+        "id": "Vuyd7vIe",
+        "index": 13,
+        "move": "c6d4",
+        "loss": 30
+      },
+      {
+        "id": "Vuyd7vIe",
+        "index": 90,
+        "move": "g5g2",
+        "loss": 42
+      },
+      {
+        "id": "cPMRdRO3",
+        "index": 79,
+        "move": "c1e3",
+        "loss": 29
+      },
+      {
+        "id": "wFiun1pw",
+        "index": 73,
+        "move": "d2e1",
+        "loss": 97
+      },
+      {
+        "id": "Vqq2MWS1",
+        "index": 42,
+        "move": "c3e4",
+        "loss": 27
+      },
+      {
+        "id": "QogD86yQ",
+        "index": 68,
+        "move": "e3c1",
+        "loss": 117
+      },
+      {
+        "id": "vG58jKMf",
+        "index": 56,
+        "move": "b8c8",
+        "loss": 57
+      },
+      {
+        "id": "lLJP6Dsi",
+        "index": 44,
+        "move": "d1e1",
+        "loss": 33
+      }
+    ],
+    "over200LabeledMistakeOrBlunder": 413
+  },
+  "baseline": {
+    "total": 100,
+    "failed": 0,
+    "degraded": 0,
+    "unstable": 12,
+    "immediate": 5,
+    "setups": 1,
+    "extended": 0,
+    "noAlert": 94,
+    "actions": [
+      {
+        "id": "mRQmqFJx",
+        "index": 87,
+        "kind": "immediate",
+        "actual": [
+          "h2h1q",
+          "b7h1",
+          "d1h1"
+        ],
+        "recommended": [
+          "h2h1q"
+        ],
+        "sameMove": true,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "cPMRdRO3",
+        "index": 28,
+        "kind": "setup",
+        "actual": [
+          "h2h4",
+          "g6f7",
+          "c4f7"
+        ],
+        "recommended": [
+          "e3a7",
+          "d8d1",
+          "e1d1"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "wFiun1pw",
+        "index": 71,
+        "kind": "immediate",
+        "actual": [
+          "e2e1q",
+          "g2e1",
+          "d2e1"
+        ],
+        "recommended": [
+          "d2c1"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "NQQYI2fx",
+        "index": 38,
+        "kind": "immediate",
+        "actual": [
+          "c2d2",
+          "f8h8",
+          "f3e5"
+        ],
+        "recommended": [
+          "f3e5"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "Vqq2MWS1",
+        "index": 29,
+        "kind": "immediate",
+        "actual": [
+          "h7h6",
+          "g5h4",
+          "g6g5"
+        ],
+        "recommended": [
+          "f6e4"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "lLJP6Dsi",
+        "index": 81,
+        "kind": "immediate",
+        "actual": [
+          "a2a1q",
+          "g5g4",
+          "f1b1"
+        ],
+        "recommended": [
+          "a2a1q"
+        ],
+        "sameMove": true,
+        "sameReply": null,
+        "sameTarget": null
+      }
+    ],
+    "rootsPassed": 6,
+    "pathsPassed": 0
+  },
+  "revised": {
+    "total": 100,
+    "failed": 0,
+    "degraded": 0,
+    "unstable": 5,
+    "immediate": 3,
+    "setups": 0,
+    "extended": 0,
+    "noAlert": 97,
+    "actions": [
+      {
+        "id": "wFiun1pw",
+        "index": 71,
+        "kind": "immediate",
+        "actual": [
+          "e2e1q",
+          "g2e1",
+          "d2e1"
+        ],
+        "recommended": [
+          "d2c1"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "Vqq2MWS1",
+        "index": 29,
+        "kind": "immediate",
+        "actual": [
+          "h7h6",
+          "g5h4",
+          "g6g5"
+        ],
+        "recommended": [
+          "f6e4"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "lLJP6Dsi",
+        "index": 81,
+        "kind": "immediate",
+        "actual": [
+          "a2a1q",
+          "g5g4",
+          "f1b1"
+        ],
+        "recommended": [
+          "f1f6"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      }
+    ],
+    "rootsPassed": 3,
+    "pathsPassed": 0
+  },
+  "tactics": {
+    "total": 80,
+    "failed": 0,
+    "degraded": 0,
+    "unstable": 5,
+    "immediate": 3,
+    "setups": 4,
+    "extended": 0,
+    "noAlert": 73,
+    "actions": [
+      {
+        "id": "iSjpt213",
+        "index": 20,
+        "kind": "setup",
+        "actual": [
+          "f3d4",
+          "c6d4",
+          "e3d4"
+        ],
+        "recommended": [
+          "d3e4",
+          "d5e4",
+          "d2e4"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "FTXRGHsh",
+        "index": 12,
+        "kind": "immediate",
+        "actual": [
+          "g1f3",
+          "b4b2",
+          "f1c4"
+        ],
+        "recommended": [
+          "c3b5"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "NQQYI2fx",
+        "index": 44,
+        "kind": "setup",
+        "actual": [
+          "e3g3",
+          "g7f8",
+          "g3f4"
+        ],
+        "recommended": [
+          "e3g3",
+          "g7f8",
+          "e5g6"
+        ],
+        "sameMove": true,
+        "sameReply": true,
+        "sameTarget": false
+      },
+      {
+        "id": "Q9ORFuFI",
+        "index": 68,
+        "kind": "immediate",
+        "actual": [
+          "f4h5",
+          "c4f7",
+          "g4f6"
+        ],
+        "recommended": [
+          "g4f6"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "Elvctwpw",
+        "index": 45,
+        "kind": "setup",
+        "actual": [
+          "e4e3",
+          "e1e3",
+          "c8c2"
+        ],
+        "recommended": [
+          "e4e3",
+          "e1e3",
+          "c8c2"
+        ],
+        "sameMove": true,
+        "sameReply": true,
+        "sameTarget": true
+      },
+      {
+        "id": "1MIANHbT",
+        "index": 16,
+        "kind": "immediate",
+        "actual": [
+          "e1g1",
+          "b8d7",
+          "h2h3"
+        ],
+        "recommended": [
+          "c4f7"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      },
+      {
+        "id": "CHs01lK8",
+        "index": 26,
+        "kind": "setup",
+        "actual": [
+          "d4e5",
+          "f6d7",
+          "d3h7"
+        ],
+        "recommended": [
+          "d3h7",
+          "g8h8",
+          "f3e5"
+        ],
+        "sameMove": false,
+        "sameReply": null,
+        "sameTarget": null
+      }
+    ],
+    "rootsPassed": 6,
+    "pathsPassed": 4
+  },
+  "maia": {
+    "n": 100,
+    "top1": 48,
+    "top3": 64,
+    "top8": 89
+  },
+  "maiaChoice": {
+    "n": 98,
+    "top1": 46,
+    "top3": 62,
+    "top8": 87
+  }
+}

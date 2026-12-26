@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "generatedAt": "2026-09-01T16:18:19.779Z",
+  "researchBaselineCommit": "781bde4",
+  "blankPromotionSummary": {
+    "reviewedCases": 1100,
+    "promoted": 0,
+    "promotedPositives": 0,
+    "promotedNegatives": 0,
+    "rejected": 0,
+    "disputed": 0,
+    "incomplete": 1100,
+    "productionReadySample": false
+  },
+  "firstIncompleteReason": "blank-review",
+  "blankMetricsSummary": {
+    "finalMetricsReady": false,
+    "eligibleCases": 0,
+    "usableLabelPairs": 0
+  }
+}

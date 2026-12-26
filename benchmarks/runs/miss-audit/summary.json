@@ -1,0 +1,54 @@
+{
+  "assessments": {
+    "justified": 23,
+    "recover": 1,
+    "justified outcome, wrong reason": 2,
+    "justified outcome, weak reason": 15,
+    "known gap, not recovered": 1,
+    "recover, borderline": 1
+  },
+  "alreadyWinningSplit": {
+    "anotherMoveWins": {
+      "total": 43,
+      "flagged": 7
+    },
+    "onlyTheSacrificeWins": {
+      "total": 13,
+      "flagged": 11
+    }
+  },
+  "flaggedDespiteAnotherWin": [
+    "RDaSllkh/41 Qf1+ #2 vs 328",
+    "OIjIFYTb/30 Nxe6 498 vs 310",
+    "OXvvcmZ9/44 Bxg7 1078 vs 644",
+    "czfL4DTT/88 Bf7 1493 vs 1134",
+    "W7cyxQ3Y/68 Rxb6+ #6 vs 1308",
+    "fR6gjxWV/105 Rxb7+ 524 vs 502",
+    "dkMHDOr8/26 Rxe5+ 808 vs 662"
+  ],
+  "rivalStillWinsAt18": {
+    "checked": 22,
+    "wins": 22
+  },
+  "cases": 90,
+  "traced": 90,
+  "misses": 43,
+  "disagreements": [
+    "fR6gjxWV/105 Rxb7+ now Best"
+  ],
+  "stages": {
+    "winning: another winning move": 22,
+    "winning: sacrifice evidence at 15/18": 2,
+    "winning: depth-12 screen": 13,
+    "outside: sacrifice evidence at 15/18": 5,
+    "winning: soundness at 15/18": 1
+  },
+  "rivalWasSameSacrifice": [
+    "Kl1xag8n/36 Nxf7 yes, at +2",
+    "BlKSRxxG/50 Rxf5+ yes, same board at +4",
+    "mKekzdO2/109 Bxb6+ yes, at +2",
+    "kW9r55NR/39 Rxh4 yes, at +2",
+    "iPS8uIDP/32 Bxh6 yes, at +2",
+    "1xSwFR8z/48 Nf6+ yes, at +2"
+  ]
+}

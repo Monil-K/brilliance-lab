@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "evergreen-rxe7",
+      "split": "locked",
+      "category": "tactical-sacrifice",
+      "fen": "1r2k1r1/pbppnp1p/1bn2P2/8/Q7/B1PB1q2/P4PPP/3RR1K1 w - - 0 20",
+      "expectedOutcome": "brilliant-now",
+      "expectedMove": "e1e7",
+      "source": "Evergreen Game, Anderssen-Dufresne, 1852",
+      "evidence": ["stockfish-pv", "realized-sacrifice", "browser-acceptance"]
+    },
+    {
+      "id": "ordinary-start",
+      "split": "locked",
+      "category": "ordinary-opening",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "expectedOutcome": "no-brilliance",
+      "source": "Standard initial position",
+      "evidence": ["maia-browser-negative", "book-theory"]
+    },
+    {
+      "id": "ordinary-open-game",
+      "split": "locked",
+      "category": "ordinary-opening",
+      "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "expectedOutcome": "no-brilliance",
+      "source": "Normal position after 1.e4 e5",
+      "evidence": ["maia-browser-negative", "book-theory"]
+    },
+    {
+      "id": "ordinary-pawn-endgame",
+      "split": "locked",
+      "category": "endgame-negative",
+      "fen": "8/8/8/8/8/4k3/4P3/4K3 w - - 0 1",
+      "expectedOutcome": "no-brilliance",
+      "source": "Minimal regression fixture",
+      "evidence": ["maia-browser-negative"]
+    },
+    {
+      "id": "pinned-attacker-false-sacrifice",
+      "split": "locked",
+      "category": "adversarial-negative",
+      "fen": "4k3/4n3/8/8/8/8/8/K1R1R3 w - - 0 1",
+      "candidateMove": "c1c8",
+      "expectedOutcome": "not-brilliant",
+      "source": "Pinned-attacker regression discovered during development",
+      "evidence": ["legal-capture-gate", "unit-regression"]
+    },
+    {
+      "id": "bare-kings-draw",
+      "split": "locked",
+      "category": "endgame-negative",
+      "fen": "8/8/8/8/8/4k3/8/4K3 w - - 0 1",
+      "expectedOutcome": "no-brilliance",
+      "source": "Exact insufficient-material ending",
+      "evidence": ["maia-browser-negative", "game-over-boundary"]
+    },
+    {
+      "id": "rook-technique-ending",
+      "split": "locked",
+      "category": "endgame-negative",
+      "fen": "8/8/8/8/8/4k3/4P3/R3K3 w Q - 0 1",
+      "expectedOutcome": "no-brilliance",
+      "source": "Constructed rook conversion regression",
+      "evidence": ["maia-browser-negative", "non-sacrifice-technique"]
+    },
+    {
+      "id": "queen-technique-ending",
+      "split": "locked",
+      "category": "endgame-negative",
+      "fen": "8/8/8/8/8/4k3/4P3/Q3K3 w - - 0 1",
+      "expectedOutcome": "no-brilliance",
+      "source": "Constructed queen conversion regression",
+      "evidence": ["maia-browser-negative", "non-sacrifice-technique"]
+    },
+    {
+      "id": "symmetric-developed-position",
+      "split": "locked",
+      "category": "middlegame-negative",
+      "fen": "r1bq1rk1/ppp2ppp/2np1n2/4p3/4P3/2NP1N2/PPP2PPP/R1BQ1RK1 w - - 0 7",
+      "expectedOutcome": "no-brilliance",
+      "source": "Constructed symmetric development regression",
+      "evidence": ["maia-browser-negative", "ordinary-middlegame"]
+    },
+    {
+      "id": "closed-pawn-structure",
+      "split": "locked",
+      "category": "strategic-negative",
+      "fen": "r1bq1rk1/pp2bppp/2nppn2/2p5/2P1P3/2NP1N2/PP2BPPP/R1BQ1RK1 w - - 0 8",
+      "expectedOutcome": "no-brilliance",
+      "source": "Constructed closed strategic regression",
+      "evidence": ["maia-browser-negative", "ordinary-strategic-play"]
+    }
+  ]
+}

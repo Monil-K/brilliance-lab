@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "generatedAt": "2026-09-01T16:18:19.779Z",
+  "researchBaselineCommit": "781bde4",
+  "finalMetricsReady": false,
+  "note": "Human validation metrics compare blinded reviewer consensus against the frozen system-side candidate label. Incomplete or disputed reviews are excluded from final metrics and do not satisfy production readiness.",
+  "promotionSummary": {
+    "reviewedCases": 1100,
+    "promoted": 0,
+    "promotedPositives": 0,
+    "promotedNegatives": 0,
+    "rejected": 0,
+    "disputed": 0,
+    "incomplete": 1100,
+    "productionReadySample": false
+  },
+  "blocked": {
+    "incomplete": 1100,
+    "disputed": 0,
+    "rejected": 0
+  },
+  "reviewerAgreement": {
+    "pairedCases": 1100,
+    "usableLabelPairs": 0,
+    "usableBinaryPairs": 0,
+    "exactLabelAgreement": 0,
+    "exactMotifAgreement": 0,
+    "binaryAgreement": 0,
+    "cohenKappaBinary": null
+  },
+  "confusion": {
+    "eligibleCases": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "categoryResults": []
+  }
+}

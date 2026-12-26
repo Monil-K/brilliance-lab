@@ -1,0 +1,1700 @@
+{
+  "identity": "280d8a5c6edd1c5f2fb55528c23be3032de43744c2855488259431455a78fabe",
+  "results": [
+    {
+      "id": "004Ax",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "h6h7",
+        "bestScore": 376,
+        "playedScore": 376,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "h6h7",
+          "f7g6",
+          "h7a7",
+          "f6f2",
+          "h2h3",
+          "f2a2",
+          "a7a6",
+          "g6f7",
+          "h4h5",
+          "a5a4",
+          "h3h4",
+          "a4a3",
+          "g4g5"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Motif detected: forcing check"
+        ],
+        "brillianceScore": 45
+      }
+    },
+    {
+      "id": "004d8",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "a7f7",
+        "bestScore": -53,
+        "playedScore": -53,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "a7f7",
+          "f6f7",
+          "f3g4",
+          "f7f6",
+          "c2c4",
+          "b5c4",
+          "d3e2",
+          "e5e4",
+          "a2a4",
+          "f6e5"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Motif detected: forcing check",
+          "Motif detected: deflection or removing defender",
+          "Goal detected: win decisive material"
+        ],
+        "brillianceScore": 47
+      }
+    },
+    {
+      "id": "005HG",
+      "task": "path",
+      "result": {
+        "label": "Great",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "d8d5",
+        "bestScore": 326,
+        "playedScore": 326,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "d8d5",
+          "e1g1",
+          "d5e5",
+          "b1c3",
+          "a8d8",
+          "a1c1",
+          "e5h5",
+          "d2d3",
+          "c7c5",
+          "c3a4"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: fork or multi-threat"
+        ],
+        "brillianceScore": 52
+      }
+    },
+    {
+      "id": "005YM",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "c6d4",
+        "bestScore": 407,
+        "playedScore": 407,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "c6d4",
+          "a1b1",
+          "d4b3",
+          "f2e1",
+          "b6g1",
+          "d3f1",
+          "g6g2",
+          "a2b3",
+          "g1e3",
+          "e1d1"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Builds a stronger attack around the enemy king",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Motif detected: deflection or removing defender",
+          "Goal detected: convert material advantage"
+        ],
+        "brillianceScore": 43
+      }
+    },
+    {
+      "id": "005gP",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "d5e6",
+        "bestScore": 384,
+        "playedScore": 384,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "d5e6",
+          "a2a3",
+          "b4a3",
+          "d3c3",
+          "e6f6",
+          "c3b3",
+          "f6g6",
+          "b3a3",
+          "g6f5",
+          "a3b3",
+          "f5e4"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check"
+        ],
+        "brillianceScore": 40
+      }
+    },
+    {
+      "id": "005jR",
+      "task": "path",
+      "result": {
+        "label": "Brilliant",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "e5g4",
+        "bestScore": 570,
+        "playedScore": 570,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "e5g4",
+          "f2f3",
+          "c1h1",
+          "f3g4",
+          "h1d5",
+          "f4f5",
+          "h6h5",
+          "g4f4",
+          "d5d6",
+          "f4f3",
+          "g6g5",
+          "b1e4",
+          "d6b6",
+          "h2h4",
+          "g5h4",
+          "g3h4",
+          "b6d8"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": true
+          },
+          {
+            "depth": 15,
+            "candidate": true
+          },
+          {
+            "depth": 18,
+            "candidate": true
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Motif detected: forcing check",
+          "Motif detected: forcing check",
+          "Goal detected: win decisive material",
+          "Verified forcing-tactic brilliance: forcing tactical sequence",
+          "Goal achieved: force mate or win decisive material after best defense",
+          "Non-sacrifice proof survived exact-best, depth, and principal-variation verification gates"
+        ],
+        "brillianceScore": 60
+      }
+    },
+    {
+      "id": "005xu",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "a7e7",
+        "bestScore": 225,
+        "playedScore": 225,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "a7e7",
+          "e6f6",
+          "c5c6",
+          "g8c8",
+          "c6c7",
+          "f3g4",
+          "e7h7",
+          "f6g6"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Motif detected: forcing check"
+        ],
+        "brillianceScore": 47
+      }
+    },
+    {
+      "id": "0068D",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "g4g3",
+        "bestScore": 149,
+        "playedScore": 149,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "g4g3",
+          "e2e7",
+          "d7d6",
+          "g1f1"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check"
+        ],
+        "brillianceScore": 42
+      }
+    },
+    {
+      "id": "00008",
+      "task": "path",
+      "result": {
+        "label": "Great",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "b3c1",
+        "bestScore": 584,
+        "playedScore": 584,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "b3c1",
+          "b1c1",
+          "h6c1",
+          "g3d6",
+          "e7d7",
+          "d6f8",
+          "d7b7",
+          "f8g7",
+          "c1a1",
+          "a8e8",
+          "g2g3",
+          "h8g8",
+          "a1f1",
+          "f6f5",
+          "b7b1",
+          "g7c3",
+          "f1f5"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Offers a piece for tactical compensation"
+        ],
+        "brillianceScore": 59
+      }
+    },
+    {
+      "id": "006NL",
+      "task": "path",
+      "result": {
+        "label": "Brilliant",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "a3a2",
+        "bestScore": 130,
+        "playedScore": 130,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "a3a2",
+          "b1a1",
+          "c4e5",
+          "f4e5",
+          "g7e5",
+          "a1a2",
+          "b8b5",
+          "f2e1",
+          "b5a5",
+          "e1a5",
+          "c6a5",
+          "h1e1",
+          "a5c4",
+          "a2b1",
+          "d7b5",
+          "g5f7",
+          "c4a3",
+          "b1a2",
+          "e5c3",
+          "e1e6",
+          "a3c2",
+          "e6e7",
+          "a7b8",
+          "f3d5"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": true
+          },
+          {
+            "depth": 15,
+            "candidate": true
+          },
+          {
+            "depth": 18,
+            "candidate": true
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Motif detected: forcing check",
+          "Verified as a borderline brilliant sacrifice because the best line realizes the tactical investment"
+        ],
+        "brillianceScore": 60
+      }
+    },
+    {
+      "id": "006RM",
+      "task": "path",
+      "result": {
+        "label": "Great",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "d3d6",
+        "bestScore": 542,
+        "playedScore": 542,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "d3d6",
+          "d8e8",
+          "d1d2",
+          "g6g5",
+          "d6d5",
+          "e8e1",
+          "g1g2",
+          "e1a1",
+          "d5g5",
+          "a1a2",
+          "c2c3",
+          "b8b7",
+          "h2h4",
+          "b7b6",
+          "g5g6",
+          "b6a5"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          },
+          {
+            "depth": 15,
+            "candidate": false
+          },
+          {
+            "depth": 18,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Offers a rook for tactical compensation",
+          "Creates multiple threats or overloads an important defender",
+          "Goal detected: convert material advantage"
+        ],
+        "brillianceScore": 63
+      }
+    },
+    {
+      "id": "006XF",
+      "task": "path",
+      "result": {
+        "label": "Brilliant",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "f1f6",
+        "bestScore": 312,
+        "playedScore": 312,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "f1f6",
+          "e7f6",
+          "f7d7",
+          "h8d8",
+          "d7g4",
+          "f6e7",
+          "a1f1",
+          "e4g6",
+          "f1f3",
+          "d8g8",
+          "g4d7",
+          "g8e8",
+          "f3f2",
+          "a8b8",
+          "d7g4",
+          "b8d8",
+          "h2h4",
+          "h6h5",
+          "g4g3",
+          "e8f8"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": true
+          },
+          {
+            "depth": 15,
+            "candidate": true
+          },
+          {
+            "depth": 18,
+            "candidate": true
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Offers a rook for tactical compensation"
+        ],
+        "brillianceScore": 77
+      }
+    },
+    {
+      "id": "006fF",
+      "task": "path",
+      "result": {
+        "label": "Brilliant",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "g5d8",
+        "bestScore": 447,
+        "playedScore": 447,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "g5d8",
+          "h8d8",
+          "g4g6",
+          "c8d7",
+          "b5c6",
+          "b7c6",
+          "d1d4",
+          "d8f8",
+          "c2c4",
+          "d6c5",
+          "d4d2",
+          "c7b6",
+          "b2b4",
+          "c5b4",
+          "e1b1",
+          "b6c5",
+          "c4d5",
+          "b4d2",
+          "g6c2",
+          "c5d6",
+          "c2d2",
+          "c6d5",
+          "d2a5"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": true
+          },
+          {
+            "depth": 15,
+            "candidate": true
+          },
+          {
+            "depth": 18,
+            "candidate": true
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Offers a piece for tactical compensation",
+          "Creates a forcing check",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: forcing check",
+          "Motif detected: quiet tactical threat"
+        ],
+        "brillianceScore": 81
+      }
+    },
+    {
+      "id": "006i7",
+      "task": "path",
+      "result": {
+        "label": "Brilliant",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "f8a8",
+        "bestScore": 219,
+        "playedScore": 219,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "f8a8",
+          "c6e5",
+          "b4c3",
+          "d3c3",
+          "f6e4",
+          "c3c6",
+          "d6c6",
+          "e5c6",
+          "e4d6",
+          "f1c1",
+          "g8f8",
+          "c2d3",
+          "a8c8",
+          "d3a6",
+          "c8c7",
+          "b2b4",
+          "d6c4"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": true
+          },
+          {
+            "depth": 15,
+            "candidate": true
+          },
+          {
+            "depth": 18,
+            "candidate": true
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: win decisive material",
+          "Motif detected: forcing capture sequence",
+          "Goal detected: win decisive material",
+          "Verified strategic brilliance: defensive conversion resource",
+          "Goal achieved: convert the position after neutralizing the opponent’s best practical threats",
+          "Non-sacrifice proof survived exact-best, depth, and principal-variation verification gates"
+        ],
+        "brillianceScore": 60
+      }
+    },
+    {
+      "id": "006of",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "f4e2",
+        "bestScore": 228,
+        "playedScore": 228,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "f4e2",
+          "e1e2",
+          "d3e2",
+          "f7g6",
+          "b6f2",
+          "g1h2",
+          "a8d8",
+          "h3h4",
+          "e2d3",
+          "h4h5",
+          "f2e3"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Motif detected: forcing check",
+          "Motif detected: deflection or removing defender",
+          "Goal detected: convert material advantage"
+        ],
+        "brillianceScore": 45
+      }
+    },
+    {
+      "id": "006om",
+      "task": "path",
+      "result": {
+        "label": "Brilliant",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "c5d7",
+        "bestScore": 376,
+        "playedScore": 376,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "c5d7",
+          "f8g7",
+          "d7b8",
+          "a5a3",
+          "b8c6",
+          "e6e5",
+          "g3g2",
+          "g7h6",
+          "g2h1",
+          "h6h5",
+          "c2d2",
+          "d5f4",
+          "c6b4",
+          "a3a4"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": true
+          },
+          {
+            "depth": 15,
+            "candidate": true
+          },
+          {
+            "depth": 18,
+            "candidate": true
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: forcing check",
+          "Motif detected: quiet tactical threat",
+          "Motif detected: forcing check",
+          "Motif detected: quiet tactical threat",
+          "Goal detected: win decisive material",
+          "Verified forcing-tactic brilliance: forcing tactical sequence",
+          "Goal achieved: force mate or win decisive material after best defense",
+          "Non-sacrifice proof survived exact-best, depth, and principal-variation verification gates"
+        ],
+        "brillianceScore": 60
+      }
+    },
+    {
+      "id": "008EC",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "g8h7",
+        "bestScore": 374,
+        "playedScore": 374,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "g8h7",
+          "f2f7",
+          "a4d1",
+          "g1f2",
+          "d1f1",
+          "f2g3",
+          "f1f7",
+          "b8e5",
+          "f7a7",
+          "d4d5",
+          "a7c5",
+          "e5e6",
+          "a6a5",
+          "d5d6",
+          "c5g5",
+          "g3f2"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check"
+        ],
+        "brillianceScore": 40
+      }
+    },
+    {
+      "id": "008Sk",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "h4g3",
+        "bestScore": 493,
+        "playedScore": 493,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "h4g3",
+          "a2f2",
+          "g3f2",
+          "h6g7",
+          "d6c7",
+          "g7f8",
+          "c7a5",
+          "f8e7",
+          "f2e3",
+          "e7f7"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check"
+        ],
+        "brillianceScore": 40
+      }
+    },
+    {
+      "id": "008lc",
+      "task": "path",
+      "result": {
+        "label": "Great",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "e6e7",
+        "bestScore": 584,
+        "playedScore": 584,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "e6e7",
+          "d7e7",
+          "e1e7",
+          "g7f6",
+          "e7b7",
+          "h7g5",
+          "b7a7",
+          "g5f3",
+          "a7b7",
+          "f5f4",
+          "b7b6",
+          "f6g7",
+          "b6d6",
+          "f3e5"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          },
+          {
+            "depth": 15,
+            "candidate": false
+          },
+          {
+            "depth": 18,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Offers a rook for tactical compensation",
+          "Creates a forcing check",
+          "Creates multiple threats or overloads an important defender",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Motif detected: forcing check",
+          "Motif detected: deflection or removing defender",
+          "Goal detected: convert material advantage"
+        ],
+        "brillianceScore": 71
+      }
+    },
+    {
+      "id": "0091A",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "h3c8",
+        "bestScore": 95,
+        "playedScore": 95,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "h3c8",
+          "f7f8",
+          "c8e6",
+          "g8h8",
+          "e6d5",
+          "b2b1",
+          "f1b1",
+          "f6e5",
+          "d5e5",
+          "h7h6",
+          "h2h3",
+          "f8d8",
+          "b1b4",
+          "a6a5",
+          "b4c4",
+          "a7b6",
+          "g1h2",
+          "b6d6",
+          "e5d6",
+          "d8d6",
+          "c4c8",
+          "h8h7"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Motif detected: forcing check"
+        ],
+        "brillianceScore": 47
+      }
+    },
+    {
+      "id": "0092V",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "f3h5",
+        "bestScore": 351,
+        "playedScore": 351,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "f3h5",
+          "g7g6",
+          "h5e5",
+          "e8d7",
+          "d2b4",
+          "g8e7",
+          "b4e7",
+          "d8e7",
+          "e5e7",
+          "d7e7",
+          "b1c3"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Motif detected: forcing check"
+        ],
+        "brillianceScore": 47
+      }
+    },
+    {
+      "id": "006E1",
+      "task": "path",
+      "result": {
+        "label": "Great",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "g4h3",
+        "bestScore": 427,
+        "playedScore": 427,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "g4h3",
+          "d5g2",
+          "e8e1",
+          "f1e1",
+          "h3g2",
+          "b4b5",
+          "g2h1",
+          "e1e2",
+          "h1h5",
+          "e2f1",
+          "g8h7",
+          "f1g1",
+          "h5f5",
+          "g1g2",
+          "h6h5"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Builds a stronger attack around the enemy king",
+          "Motif detected: forcing check"
+        ],
+        "brillianceScore": 49
+      }
+    },
+    {
+      "id": "009hH",
+      "task": "path",
+      "result": {
+        "label": "Brilliant",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "f3d4",
+        "bestScore": 318,
+        "playedScore": 318,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "f3d4",
+          "c3d4",
+          "e8e7",
+          "f5g6",
+          "a8b8",
+          "a2a3",
+          "e7e1",
+          "b3c3",
+          "b8c7",
+          "c3b2",
+          "c7d6",
+          "b2c3",
+          "e1a1",
+          "c3b2",
+          "a1g1"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": true
+          },
+          {
+            "depth": 15,
+            "candidate": true
+          },
+          {
+            "depth": 18,
+            "candidate": true
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Builds a stronger attack around the enemy king",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Motif detected: forcing check",
+          "Motif detected: deflection or removing defender",
+          "Goal detected: win decisive material",
+          "Motif detected: forcing check",
+          "Motif detected: deflection or removing defender",
+          "Motif detected: forcing capture sequence",
+          "Goal detected: win decisive material",
+          "Verified forcing-tactic brilliance: forcing tactical sequence",
+          "Goal achieved: force mate or win decisive material after best defense",
+          "Non-sacrifice proof survived exact-best, depth, and principal-variation verification gates"
+        ],
+        "brillianceScore": 60
+      }
+    },
+    {
+      "id": "009zS",
+      "task": "path",
+      "result": {
+        "label": "Brilliant",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "e3c5",
+        "bestScore": 384,
+        "playedScore": 384,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "e3c5",
+          "e2f3",
+          "c5a3",
+          "b2a3",
+          "e8e5",
+          "h1d1",
+          "a8e8",
+          "d1d7",
+          "b7b5",
+          "f3g2",
+          "e5e7",
+          "d7d6",
+          "e7e6",
+          "d6d7",
+          "e8e7",
+          "d7d8",
+          "g8g7",
+          "d8a8",
+          "c6c5",
+          "a1d1",
+          "g7h6",
+          "d1d8",
+          "e6c6"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": true
+          },
+          {
+            "depth": 15,
+            "candidate": true
+          },
+          {
+            "depth": 18,
+            "candidate": true
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: forcing check",
+          "Motif detected: quiet tactical threat",
+          "Motif detected: forcing check",
+          "Motif detected: quiet tactical threat",
+          "Goal detected: win decisive material",
+          "Verified forcing-tactic brilliance: forcing tactical sequence",
+          "Goal achieved: force mate or win decisive material after best defense",
+          "Non-sacrifice proof survived exact-best, depth, and principal-variation verification gates"
+        ],
+        "brillianceScore": 60
+      }
+    },
+    {
+      "id": "00APl",
+      "task": "path",
+      "result": {
+        "label": "Great",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "c4d5",
+        "bestScore": 417,
+        "playedScore": 417,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "c4d5",
+          "b6f2",
+          "g1f2",
+          "e6d5",
+          "h6h8",
+          "g7g8",
+          "h8f6",
+          "f8e8",
+          "c1e1",
+          "e8d7",
+          "f6e7",
+          "d7c6",
+          "e7e6",
+          "d5e6",
+          "e1e6",
+          "c6d5",
+          "e6e2",
+          "g8f8",
+          "f2g2"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates multiple threats or overloads an important defender",
+          "Goal detected: convert material advantage"
+        ],
+        "brillianceScore": 51
+      }
+    },
+    {
+      "id": "00Ac7",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "e2e3",
+        "bestScore": 229,
+        "playedScore": 229,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "e2e3",
+          "a3a2",
+          "e3a3",
+          "d8a8",
+          "a3a2",
+          "f7e6",
+          "d1c2",
+          "e6d7",
+          "d2d4",
+          "d7c6",
+          "c2d3",
+          "c6b7",
+          "a2e2",
+          "a8a7",
+          "e2e7",
+          "a7a3",
+          "d3e4",
+          "a3c3",
+          "e7h7",
+          "c3c4",
+          "h2h4",
+          "c4c1",
+          "g3g4"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check"
+        ],
+        "brillianceScore": 42
+      }
+    },
+    {
+      "id": "00Ar2",
+      "task": "path",
+      "result": {
+        "label": "Great",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "d8g5",
+        "bestScore": 295,
+        "playedScore": 295,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "d8g5",
+          "d2d1",
+          "g5f4",
+          "c2c3",
+          "d4c6",
+          "a3a4",
+          "b5b4",
+          "g2g3",
+          "f4d6",
+          "e3c4",
+          "d6c7",
+          "d1h5"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check",
+          "Creates multiple threats or overloads an important defender"
+        ],
+        "brillianceScore": 50
+      }
+    },
+    {
+      "id": "00A8H",
+      "task": "path",
+      "result": {
+        "label": "Great",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "b1e1",
+        "bestScore": 414,
+        "playedScore": 414,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "b1e1",
+          "e2f3",
+          "e1e5",
+          "a6a5",
+          "b4a5",
+          "f3f6",
+          "e5d5",
+          "f6f1",
+          "d5d1",
+          "f1e2",
+          "d1e1",
+          "e2g4",
+          "a5a6",
+          "b7b5",
+          "a4b5",
+          "c6b5",
+          "d8d7",
+          "a7a8",
+          "d7d4",
+          "g4g3"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          },
+          {
+            "depth": 15,
+            "candidate": false
+          },
+          {
+            "depth": 18,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Offers a rook for tactical compensation",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: quiet tactical threat"
+        ],
+        "brillianceScore": 87
+      }
+    },
+    {
+      "id": "00BKa",
+      "task": "path",
+      "result": {
+        "label": "Brilliant",
+        "loss": 0,
+        "depth": 18,
+        "bestMove": "c1a2",
+        "bestScore": 244,
+        "playedScore": 244,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "c1a2",
+          "b1d1",
+          "e1d1",
+          "c6e5",
+          "a2b4",
+          "f6g4",
+          "d1e2",
+          "c8d7",
+          "h1a1",
+          "d7b5",
+          "e2e1",
+          "g4h2",
+          "a1a7",
+          "f7f6",
+          "f2f4",
+          "e5g4",
+          "b4c2",
+          "b5d3",
+          "c2d4",
+          "d3c4",
+          "a7c7",
+          "g4e3",
+          "g2c6",
+          "g8f8",
+          "c6e4",
+          "h2f1",
+          "d4c2"
+        ],
+        "confirmation": "stable",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": true
+          },
+          {
+            "depth": 15,
+            "candidate": true
+          },
+          {
+            "depth": 18,
+            "candidate": true
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Allows a queen to be taken as part of a deeper tactical idea",
+          "Goal detected: win decisive material"
+        ],
+        "brillianceScore": 84
+      }
+    },
+    {
+      "id": "french-defense-pgn-39-48",
+      "task": "annotation",
+      "result": {
+        "checks": [
+          {
+            "depth": 12,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          },
+          {
+            "depth": 15,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          },
+          {
+            "depth": 18,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "stonewall-black-pgn-69-34",
+      "task": "annotation",
+      "result": {
+        "checks": [
+          {
+            "depth": 12,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          },
+          {
+            "depth": 15,
+            "loss": 0,
+            "accepted": false,
+            "reason": "unrealized-sacrifice"
+          },
+          {
+            "depth": 18,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "stonewall-white-pgn-29-33",
+      "task": "annotation",
+      "result": {
+        "checks": [
+          {
+            "depth": 12,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          },
+          {
+            "depth": 15,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          },
+          {
+            "depth": 18,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "stonewall-white-pgn-34-19",
+      "task": "annotation",
+      "result": {
+        "checks": [
+          {
+            "depth": 12,
+            "loss": 0,
+            "accepted": false,
+            "reason": "classifier"
+          },
+          {
+            "depth": 15,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          },
+          {
+            "depth": 18,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "stonewall-white-pgn-37-64",
+      "task": "annotation",
+      "result": {
+        "checks": [
+          {
+            "depth": 12,
+            "loss": 15,
+            "accepted": false,
+            "reason": "classifier"
+          },
+          {
+            "depth": 15,
+            "loss": 73,
+            "accepted": false,
+            "reason": "classifier"
+          },
+          {
+            "depth": 18,
+            "loss": 173,
+            "accepted": false,
+            "reason": "classifier"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stonewall-white-pgn-37-74",
+      "task": "annotation",
+      "result": {
+        "checks": [
+          {
+            "depth": 12,
+            "loss": 558,
+            "accepted": false,
+            "reason": "classifier"
+          },
+          {
+            "depth": 15,
+            "loss": 752,
+            "accepted": false,
+            "reason": "classifier"
+          },
+          {
+            "depth": 18,
+            "loss": 796,
+            "accepted": false,
+            "reason": "classifier"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stonewall-white-pgn-48-15",
+      "task": "annotation",
+      "result": {
+        "checks": [
+          {
+            "depth": 12,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          },
+          {
+            "depth": 15,
+            "loss": 0,
+            "accepted": true,
+            "reason": null
+          },
+          {
+            "depth": 18,
+            "loss": 26,
+            "accepted": false,
+            "reason": "classifier"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stonewall-white-pgn-66-51",
+      "task": "annotation",
+      "result": {
+        "checks": [
+          {
+            "depth": 12,
+            "loss": 26,
+            "accepted": false,
+            "reason": "classifier"
+          },
+          {
+            "depth": 15,
+            "loss": 0,
+            "accepted": false,
+            "reason": "unrealized-sacrifice"
+          },
+          {
+            "depth": 18,
+            "loss": 0,
+            "accepted": false,
+            "reason": "unrealized-sacrifice"
+          }
+        ]
+      }
+    },
+    {
+      "id": "00Bpq",
+      "task": "path",
+      "result": {
+        "label": "Best",
+        "loss": 0,
+        "depth": 12,
+        "bestMove": "d7d1",
+        "bestScore": 347,
+        "playedScore": 347,
+        "mate": null,
+        "bestMate": null,
+        "line": [
+          "d7d1",
+          "b3d2",
+          "d1d2",
+          "e3d2",
+          "h1f3",
+          "f2g1",
+          "f3g3",
+          "f1g2",
+          "b7g2",
+          "d2e1",
+          "g3e1",
+          "e5e1",
+          "g2e4",
+          "a2a4",
+          "h8g8",
+          "a4a5",
+          "g8f7",
+          "e1a1",
+          "e4f5",
+          "a1f1"
+        ],
+        "confirmation": "screened",
+        "checks": [
+          {
+            "depth": 12,
+            "candidate": false
+          }
+        ],
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check"
+        ],
+        "brillianceScore": 42
+      }
+    }
+  ]
+}

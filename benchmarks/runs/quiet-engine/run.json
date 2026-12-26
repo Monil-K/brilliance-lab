@@ -1,0 +1,18 @@
+{
+  "head": "8018b6c0dcb6c40b556724b070d4c3d250e2aaef",
+  "fingerprint": "abfec36873c6ae1308eb04e0edc5438d518ce91704857dfcfca7f1cb7f0b3799",
+  "settings": {
+    "elo": 1500,
+    "creativity": 50,
+    "useMaia": false
+  },
+  "node": "v26.11.1",
+  "platform": "darwin",
+  "arch": "arm64",
+  "count": 40,
+  "engine": "Stockfish 18 lite single",
+  "model": "disabled",
+  "version": 1,
+  "started": "2026-12-21T12:44:02.127Z",
+  "note": "Development diagnostics. Puzzle solutions and annotations are not independent brilliance labels."
+}

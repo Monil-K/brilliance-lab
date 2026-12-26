@@ -1,0 +1,113 @@
+--- a/src/lib/stockfish.ts
++++ b/src/lib/stockfish.ts
+@@ -19,6 +19,7 @@
+ const SEARCH_TIMEOUT_MS = 20_000
+ 
+ export class StockfishClient {
++  private readonly multiPV: 1 | 2
+   private worker: Worker
+   private readyPromise: Promise<void>
+   private readyResolve!: () => void
+@@ -26,7 +27,8 @@
+   private failure?: Error
+   private pending: PendingSearch | null = null
+ 
+-  constructor() {
++  constructor(multiPV: 1 | 2 = 1) {
++    this.multiPV = multiPV
+     this.worker = new Worker(ENGINE_URL)
+     this.readyPromise = new Promise((resolve) => { this.readyResolve = resolve })
+     this.startupTimer = window.setTimeout(() => this.close(new Error('Stockfish startup timed out. Retry analysis.')), 9000)
+@@ -38,6 +40,7 @@
+   private handleLine(line: string) {
+     if (this.failure) return
+     if (line === 'uciok') {
++      if (this.multiPV === 2) this.worker.postMessage('setoption name MultiPV value 2')
+       this.worker.postMessage('isready')
+       return
+     }
+@@ -49,6 +52,8 @@
+     if (!this.pending) return
+ 
+     if (line.startsWith('info ') && line.includes(' score ')) {
++      // Recovery may search two lines. Only the principal score belongs to bestmove.
++      if (Number(line.match(/\bmultipv (\d+)/)?.[1] ?? 1) !== 1) return
+       const depth = Number(line.match(/\bdepth (\d+)/)?.[1] ?? 0)
+       const cp = line.match(/\bscore cp (-?\d+)/)
+       const mate = line.match(/\bscore mate (-?\d+)/)
+--- a/src/lib/analysis.ts
++++ b/src/lib/analysis.ts
+@@ -82,12 +82,16 @@
+   let gap: string | null = null
+   let accepted = false
+   let invested = false
+-  if (needsConfirmation(screen, exposed)) {
++  // A sole legal response cannot receive a brilliance label. Its depth-12
++  // score still supplies the ordinary evaluation for replay.
++  const shortlisted = needsConfirmation(screen, exposed)
++  const forced = shortlisted && board.moves().length === 1
++  if (shortlisted && !forced) {
+     const first = await checkMove(engine, board, move, 15)
+     result = await checkMove(engine, board, move, 18)
+     const pair = [first,result]
+     confirmedCost = Math.max(...pair.map(r=>r.analysis.loss))
+-    const sound = pair.every(eligible) && board.moves().length > 1 && !move.san.endsWith('#')
++    const sound = pair.every(eligible) && !move.san.endsWith('#')
+     const investments = pair.map(r=>investedOffer(board,move,r.proof.evidence.sacrifice.offered,r.analysis.line ?? []))
+     invested = sound && investments.every(Boolean)
+     const declined = pair.every(r=>r.analysis.line?.[1]) && pair.some(r=>r.analysis.line?.[1]?.slice(2,4) !== move.to)
+@@ -120,13 +124,14 @@
+   }
+   const {analysis,proof,book} = result
+   const reasons = book ? [`Opening theory: ${book.eco} · ${book.opening}`]
++    : forced ? ['This is the only legal reply.']
+     : gap ? [gap]
+     : acceptance ? ['Stockfish checked taking the offered piece at both depths and found compensation for the mover.']
+     : invested ? ['The offered piece costs material after recaptures at both depths.', ...proof.assessment.reasons]
+     : result.routine ? ['A forced move or routine conversion needs more evidence of creativity.']
+     : proof.assessment.reasons
+   const label = book ? 'Book' : accepted ? 'Brilliant'
+-    : !gap && !result.routine && proof.assessment.label && !analysis.mate ? 'Great' : analysis.label
++    : !forced && !gap && !result.routine && proof.assessment.label && !analysis.mate ? 'Great' : analysis.label
+   return { ...analysis, label, acceptance, evidenceGap:gap, confirmedCost, confirmation, checks, reasons,
+     brillianceScore: accepted ? Math.max(defaultBrillianceConfig.brilliantThreshold,proof.assessment.score) : proof.assessment.score } satisfies MoveAnalysis
+ }
+--- a/src/reviewEngine.ts
++++ b/src/reviewEngine.ts
+@@ -10,11 +10,13 @@
+   private closed = false
+   retries = 0
+ 
+-  constructor(privateFactory: () => WorkerClient = () => new StockfishClient()) {
++  // A second root line changes the search order when the original search stalls.
++  // Keep the same position, allowed moves and depth on this one cold retry.
++  constructor(privateFactory: (retry: boolean) => WorkerClient = retry => new StockfishClient(retry ? 2 : 1)) {
+     this.create = privateFactory
+-    this.client = this.create()
++    this.client = this.create(false)
+   }
+-  private readonly create: () => WorkerClient
++  private readonly create: (retry: boolean) => WorkerClient
+ 
+   async analyze(...args: Parameters<Engine['analyze']>) {
+     if (this.closed) throw new Error('Analysis cancelled.')
+@@ -24,7 +26,7 @@
+       if (this.closed || this.retries || !(error instanceof Error) || error.message !== 'Stockfish analysis timed out.') throw error
+       this.retries++
+       this.client.destroy()
+-      this.client = this.create()
++      this.client = this.create(true)
+       return this.client.analyze(...args)
+     }
+   }
+--- a/scripts/comparison/pilot.ts
++++ b/scripts/comparison/pilot.ts
+@@ -23,7 +23,7 @@
+   let confirmation: MoveAnalysis['confirmation'] = 'screened'
+   // Only confirmed moves can become candidates. Never promote an unstable line.
+   let confirmedCost = result.analysis.loss
+-  if (needsConfirmation(result)) {
++  if (needsConfirmation(result) && board.moves().length > 1) {
+     const first = await checkMove(engine, board, move, 15)
+     result = await checkMove(engine, board, move, 18)
+     confirmedCost = Math.max(first.analysis.loss, result.analysis.loss)

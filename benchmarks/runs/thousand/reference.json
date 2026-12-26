@@ -1,0 +1,1035 @@
+{
+  "taken": 632,
+  "examples": [
+    {
+      "id": "qF30vrZ7",
+      "index": 85,
+      "uci": "e8e2",
+      "san": "Re2",
+      "reply": "Rxe2",
+      "prior": "#-6",
+      "after": "#-11",
+      "winning": true
+    },
+    {
+      "id": "LqKqfry6",
+      "index": 86,
+      "uci": "d5c3",
+      "san": "Nxc3",
+      "reply": "Kxc3",
+      "prior": "#10",
+      "after": "#9",
+      "winning": true
+    },
+    {
+      "id": "DzOLOAXa",
+      "index": 82,
+      "uci": "d2c4",
+      "san": "Nxc4",
+      "reply": "Kxc4",
+      "prior": "#11",
+      "after": "#10",
+      "winning": true
+    },
+    {
+      "id": "UV0325pL",
+      "index": 45,
+      "uci": "c2c3",
+      "san": "Rxc3",
+      "reply": "bxc3",
+      "prior": "-0.91",
+      "after": "-0.92",
+      "winning": false
+    },
+    {
+      "id": "XvyRFSuZ",
+      "index": 49,
+      "uci": "e2g3",
+      "san": "Ng3+",
+      "reply": "hxg3",
+      "prior": "-2.62",
+      "after": "-2.66",
+      "winning": false
+    },
+    {
+      "id": "RDaSllkh",
+      "index": 41,
+      "uci": "f2f1",
+      "san": "Qf1+",
+      "reply": "Rxf1",
+      "prior": "#-2",
+      "after": "#-1",
+      "winning": true
+    },
+    {
+      "id": "N3tHdoym",
+      "index": 43,
+      "uci": "c2d4",
+      "san": "Nxd4",
+      "reply": "exd4",
+      "prior": "-3.78",
+      "after": "-3.62",
+      "winning": true
+    },
+    {
+      "id": "N3tHdoym",
+      "index": 91,
+      "uci": "h1h7",
+      "san": "Rxh7",
+      "reply": "Kxh7",
+      "prior": "#-15",
+      "after": "#-12",
+      "winning": true
+    },
+    {
+      "id": "6EYShAX5",
+      "index": 65,
+      "uci": "b6d5",
+      "san": "Nxd5",
+      "reply": "cxd5",
+      "prior": "-4.48",
+      "after": "-4.83",
+      "winning": true
+    },
+    {
+      "id": "xnQUUnGr",
+      "index": 48,
+      "uci": "c4a5",
+      "san": "Na5+",
+      "reply": "Nxa5",
+      "prior": "5.5",
+      "after": "5.58",
+      "winning": true
+    },
+    {
+      "id": "Kl1xag8n",
+      "index": 36,
+      "uci": "e5f7",
+      "san": "Nxf7",
+      "reply": "Kxf7",
+      "prior": "6.04",
+      "after": "5.87",
+      "winning": true
+    },
+    {
+      "id": "eFdYjlig",
+      "index": 33,
+      "uci": "c4c3",
+      "san": "Rxc3",
+      "reply": "bxc3",
+      "prior": "0.4",
+      "after": "0.61",
+      "winning": false
+    },
+    {
+      "id": "eFdYjlig",
+      "index": 42,
+      "uci": "d3d5",
+      "san": "Rd5",
+      "reply": "Nxd5",
+      "prior": "3.09",
+      "after": "3.06",
+      "winning": true
+    },
+    {
+      "id": "BlKSRxxG",
+      "index": 50,
+      "uci": "f1f5",
+      "san": "Rxf5+",
+      "reply": "Bxf5",
+      "prior": "#7",
+      "after": "#6",
+      "winning": true
+    },
+    {
+      "id": "2I5avyWJ",
+      "index": 36,
+      "uci": "f1f6",
+      "san": "Rxf6+",
+      "reply": "gxf6",
+      "prior": "6.22",
+      "after": "6.07",
+      "winning": true
+    },
+    {
+      "id": "HpeQOGJQ",
+      "index": 37,
+      "uci": "d3c3",
+      "san": "Rxc3",
+      "reply": "Rxc3",
+      "prior": "0.49",
+      "after": "0.5",
+      "winning": false
+    },
+    {
+      "id": "dMweHbVa",
+      "index": 57,
+      "uci": "h2e2",
+      "san": "Rxe2",
+      "reply": "Kxe2",
+      "prior": "-5.48",
+      "after": "-5.48",
+      "winning": true
+    },
+    {
+      "id": "tWLEOEVq",
+      "index": 24,
+      "uci": "d3h7",
+      "san": "Bh7+",
+      "reply": "Kxh7",
+      "prior": "0.94",
+      "after": "0.87",
+      "winning": false
+    },
+    {
+      "id": "T86eZsFj",
+      "index": 7,
+      "uci": "f6e4",
+      "san": "Nxe4",
+      "reply": "Nxe4",
+      "prior": "0.0",
+      "after": "0.0",
+      "winning": false
+    },
+    {
+      "id": "gsii8l7I",
+      "index": 40,
+      "uci": "c5b5",
+      "san": "Rxb5",
+      "reply": "axb5",
+      "prior": "#5",
+      "after": "#5",
+      "winning": true
+    },
+    {
+      "id": "UYEmyoOW",
+      "index": 48,
+      "uci": "f1f2",
+      "san": "Rxf2",
+      "reply": "Bxf2",
+      "prior": "2.46",
+      "after": "2.29",
+      "winning": false
+    },
+    {
+      "id": "KFBM1nhX",
+      "index": 40,
+      "uci": "d1d7",
+      "san": "Rxd7",
+      "reply": "Rxd7",
+      "prior": "5.79",
+      "after": "5.82",
+      "winning": true
+    },
+    {
+      "id": "G3ranI5k",
+      "index": 23,
+      "uci": "b6d4",
+      "san": "Qxd4",
+      "reply": "Qxd4",
+      "prior": "-0.13",
+      "after": "-0.12",
+      "winning": false
+    },
+    {
+      "id": "G3ranI5k",
+      "index": 25,
+      "uci": "f6g4",
+      "san": "Ng4+",
+      "reply": "hxg4",
+      "prior": "-0.13",
+      "after": "-0.05",
+      "winning": false
+    },
+    {
+      "id": "OpfUcYfc",
+      "index": 63,
+      "uci": "c4c3",
+      "san": "Rxc3",
+      "reply": "bxc3",
+      "prior": "-5.33",
+      "after": "-5.28",
+      "winning": true
+    },
+    {
+      "id": "EhDXNqAy",
+      "index": 61,
+      "uci": "g1d1",
+      "san": "Rd1+",
+      "reply": "Kxd1",
+      "prior": "#-11",
+      "after": "#-9",
+      "winning": true
+    },
+    {
+      "id": "LvD0Ni7u",
+      "index": 20,
+      "uci": "d3g6",
+      "san": "Bxg6",
+      "reply": "hxg6",
+      "prior": "4.38",
+      "after": "4.19",
+      "winning": true
+    },
+    {
+      "id": "vbd8QXxA",
+      "index": 80,
+      "uci": "f2g2",
+      "san": "Rxg2+",
+      "reply": "Bxg2",
+      "prior": "5.67",
+      "after": "5.54",
+      "winning": true
+    },
+    {
+      "id": "mxxFo9yd",
+      "index": 48,
+      "uci": "f1f6",
+      "san": "Rxf6",
+      "reply": "gxf6",
+      "prior": "1.25",
+      "after": "1.43",
+      "winning": false
+    },
+    {
+      "id": "aCzyHWMI",
+      "index": 36,
+      "uci": "e5g7",
+      "san": "Bxg7",
+      "reply": "Kxg7",
+      "prior": "1.82",
+      "after": "1.58",
+      "winning": false
+    },
+    {
+      "id": "OJGNb7SF",
+      "index": 57,
+      "uci": "c8d7",
+      "san": "Bxd7",
+      "reply": "Rxd7",
+      "prior": "-5.64",
+      "after": "-5.5",
+      "winning": true
+    },
+    {
+      "id": "EW3VP5lR",
+      "index": 69,
+      "uci": "c4e2",
+      "san": "Qxe2+",
+      "reply": "Kxe2",
+      "prior": "#-17",
+      "after": "#-17",
+      "winning": true
+    },
+    {
+      "id": "ZRK5lwoQ",
+      "index": 48,
+      "uci": "d1d7",
+      "san": "Rxd7+",
+      "reply": "Kxd7",
+      "prior": "11.78",
+      "after": "37.32",
+      "winning": true
+    },
+    {
+      "id": "hqCQgmp1",
+      "index": 89,
+      "uci": "a4d4",
+      "san": "Rxd4",
+      "reply": "exd4",
+      "prior": "-7.6",
+      "after": "-7.35",
+      "winning": true
+    },
+    {
+      "id": "TSzhUsqa",
+      "index": 59,
+      "uci": "d7g4",
+      "san": "Bg4",
+      "reply": "fxg4",
+      "prior": "-1.17",
+      "after": "-1.28",
+      "winning": false
+    },
+    {
+      "id": "yK4b5olV",
+      "index": 31,
+      "uci": "c8c1",
+      "san": "Rxc1",
+      "reply": "Qxc1",
+      "prior": "-2.83",
+      "after": "-2.88",
+      "winning": false
+    },
+    {
+      "id": "zhmJ5PWc",
+      "index": 50,
+      "uci": "f1f4",
+      "san": "Rxf4",
+      "reply": "gxf4",
+      "prior": "3.86",
+      "after": "4.0",
+      "winning": true
+    },
+    {
+      "id": "ENpVZtfg",
+      "index": 31,
+      "uci": "d6h2",
+      "san": "Bxh2+",
+      "reply": "Kxh2",
+      "prior": "0.0",
+      "after": "0.0",
+      "winning": false
+    },
+    {
+      "id": "TvM9uGuL",
+      "index": 30,
+      "uci": "h6g5",
+      "san": "Bg5+",
+      "reply": "Rxg5",
+      "prior": "#6",
+      "after": "#7",
+      "winning": true
+    },
+    {
+      "id": "TvM9uGuL",
+      "index": 58,
+      "uci": "d1d7",
+      "san": "Rd7+",
+      "reply": "Bxd7",
+      "prior": "#10",
+      "after": "#8",
+      "winning": true
+    },
+    {
+      "id": "oV2rhCLd",
+      "index": 20,
+      "uci": "f3g5",
+      "san": "Nxg5",
+      "reply": "fxg5",
+      "prior": "1.59",
+      "after": "1.53",
+      "winning": false
+    },
+    {
+      "id": "z8pIOaMR",
+      "index": 77,
+      "uci": "e3e8",
+      "san": "Qe8",
+      "reply": "Rxe8+",
+      "prior": "-6.05",
+      "after": "-5.92",
+      "winning": true
+    },
+    {
+      "id": "yVKZqSN9",
+      "index": 38,
+      "uci": "f5h6",
+      "san": "Nh6+",
+      "reply": "gxh6",
+      "prior": "6.78",
+      "after": "6.65",
+      "winning": true
+    },
+    {
+      "id": "8ZwLaUqo",
+      "index": 132,
+      "uci": "a2e2",
+      "san": "Rxe2",
+      "reply": "Kxe2",
+      "prior": "0.0",
+      "after": "0.0",
+      "winning": false
+    },
+    {
+      "id": "q8GaysJw",
+      "index": 78,
+      "uci": "d6f5",
+      "san": "Nf5+",
+      "reply": "gxf5",
+      "prior": "5.5",
+      "after": "5.31",
+      "winning": true
+    },
+    {
+      "id": "9y14NxUv",
+      "index": 55,
+      "uci": "c2a3",
+      "san": "Nxa3+",
+      "reply": "bxa3",
+      "prior": "-0.11",
+      "after": "0.0",
+      "winning": false
+    },
+    {
+      "id": "C5tShPli",
+      "index": 65,
+      "uci": "a3e3",
+      "san": "Rxe3",
+      "reply": "Kxe3",
+      "prior": "-6.59",
+      "after": "-6.59",
+      "winning": true
+    },
+    {
+      "id": "yDhWyutB",
+      "index": 14,
+      "uci": "e5g6",
+      "san": "Nxg6",
+      "reply": "hxg6",
+      "prior": "2.58",
+      "after": "2.49",
+      "winning": false
+    },
+    {
+      "id": "TdZjAMD2",
+      "index": 37,
+      "uci": "e4g3",
+      "san": "Ng3",
+      "reply": "hxg3",
+      "prior": "-4.55",
+      "after": "-4.68",
+      "winning": true
+    },
+    {
+      "id": "t1RSK3Os",
+      "index": 74,
+      "uci": "g7f5",
+      "san": "Nxf5+",
+      "reply": "gxf5",
+      "prior": "#8",
+      "after": "#7",
+      "winning": true
+    },
+    {
+      "id": "YTi334lb",
+      "index": 63,
+      "uci": "b5b4",
+      "san": "Rxb4+",
+      "reply": "Nxb4",
+      "prior": "-6.24",
+      "after": "-6.32",
+      "winning": true
+    },
+    {
+      "id": "OIjIFYTb",
+      "index": 30,
+      "uci": "g5e6",
+      "san": "Nxe6",
+      "reply": "Kxe6",
+      "prior": "6.0",
+      "after": "6.2",
+      "winning": true
+    },
+    {
+      "id": "yr4fPAxT",
+      "index": 45,
+      "uci": "c5e3",
+      "san": "Be3+",
+      "reply": "Kxe3",
+      "prior": "-10.57",
+      "after": "-10.51",
+      "winning": true
+    },
+    {
+      "id": "WuIivAMO",
+      "index": 110,
+      "uci": "e3e4",
+      "san": "Qxe4",
+      "reply": "dxe4",
+      "prior": "#14",
+      "after": "#13",
+      "winning": true
+    },
+    {
+      "id": "xYbX3MLy",
+      "index": 30,
+      "uci": "b5a7",
+      "san": "Nxa7",
+      "reply": "Nxa7",
+      "prior": "0.09",
+      "after": "0.15",
+      "winning": false
+    },
+    {
+      "id": "jmK9aH8J",
+      "index": 16,
+      "uci": "f1a6",
+      "san": "Bxa6",
+      "reply": "bxa6",
+      "prior": "0.5",
+      "after": "0.55",
+      "winning": false
+    },
+    {
+      "id": "WFacnxNK",
+      "index": 81,
+      "uci": "f3g4",
+      "san": "Bxg4+",
+      "reply": "Kxg4",
+      "prior": "#-6",
+      "after": "#-8",
+      "winning": true
+    },
+    {
+      "id": "Ep3RFRNy",
+      "index": 40,
+      "uci": "c2c8",
+      "san": "Qxc8",
+      "reply": "Rxc8",
+      "prior": "0.59",
+      "after": "0.71",
+      "winning": false
+    },
+    {
+      "id": "Ep3RFRNy",
+      "index": 89,
+      "uci": "b8b7",
+      "san": "Rxb7+",
+      "reply": "Kxb7",
+      "prior": "#-14",
+      "after": "#-13",
+      "winning": true
+    },
+    {
+      "id": "zPLwa5Nn",
+      "index": 67,
+      "uci": "d8d3",
+      "san": "Rxd3",
+      "reply": "Qxd3",
+      "prior": "0.09",
+      "after": "0.21",
+      "winning": false
+    },
+    {
+      "id": "5q5K1tWL",
+      "index": 33,
+      "uci": "d8d4",
+      "san": "Rxd4",
+      "reply": "Bxd4",
+      "prior": "-2.5",
+      "after": "-2.67",
+      "winning": false
+    },
+    {
+      "id": "p5HUXsnR",
+      "index": 88,
+      "uci": "e5c7",
+      "san": "Qxc7+",
+      "reply": "Kxc7",
+      "prior": "#3",
+      "after": "#20",
+      "winning": true
+    },
+    {
+      "id": "p5HUXsnR",
+      "index": 102,
+      "uci": "h5f5",
+      "san": "Rxf5",
+      "reply": "Kxf5",
+      "prior": "#19",
+      "after": "#19",
+      "winning": true
+    },
+    {
+      "id": "8ATR7Nna",
+      "index": 48,
+      "uci": "h7g6",
+      "san": "Bxg6",
+      "reply": "Kxg6",
+      "prior": "0.0",
+      "after": "0.0",
+      "winning": false
+    },
+    {
+      "id": "3DPlKn8j",
+      "index": 38,
+      "uci": "g7e6",
+      "san": "Ne6+",
+      "reply": "Qxe6",
+      "prior": "4.0",
+      "after": "4.26",
+      "winning": true
+    },
+    {
+      "id": "GpNKpJRj",
+      "index": 41,
+      "uci": "e5f3",
+      "san": "Nxf3+",
+      "reply": "Nxf3",
+      "prior": "-6.0",
+      "after": "-5.8",
+      "winning": true
+    },
+    {
+      "id": "GpNKpJRj",
+      "index": 59,
+      "uci": "e8e7",
+      "san": "Rxe7",
+      "reply": "Rxe7",
+      "prior": "-6.05",
+      "after": "-6.09",
+      "winning": true
+    },
+    {
+      "id": "wZ9x3mcc",
+      "index": 45,
+      "uci": "g7e5",
+      "san": "Bxe5",
+      "reply": "Nxe5",
+      "prior": "0.03",
+      "after": "0.13",
+      "winning": false
+    },
+    {
+      "id": "wZ9x3mcc",
+      "index": 55,
+      "uci": "d8d3",
+      "san": "Rxd3",
+      "reply": "cxd3",
+      "prior": "-2.52",
+      "after": "-2.49",
+      "winning": false
+    },
+    {
+      "id": "i3IDCOvI",
+      "index": 50,
+      "uci": "c1c6",
+      "san": "Rxc6",
+      "reply": "bxc6",
+      "prior": "0.38",
+      "after": "0.17",
+      "winning": false
+    },
+    {
+      "id": "ws4trwpx",
+      "index": 28,
+      "uci": "e5c4",
+      "san": "Nxc4",
+      "reply": "Nxc4",
+      "prior": "-0.5",
+      "after": "-0.46",
+      "winning": false
+    },
+    {
+      "id": "ws4trwpx",
+      "index": 46,
+      "uci": "c7c3",
+      "san": "Rxc3",
+      "reply": "Bxc3",
+      "prior": "-0.45",
+      "after": "-0.44",
+      "winning": false
+    },
+    {
+      "id": "xgUwQYoa",
+      "index": 8,
+      "uci": "f3e5",
+      "san": "Nxe5",
+      "reply": "Nxe5",
+      "prior": "0.25",
+      "after": "0.16",
+      "winning": false
+    },
+    {
+      "id": "DnhuT3tO",
+      "index": 78,
+      "uci": "d6f6",
+      "san": "Rxf6+",
+      "reply": "gxf6",
+      "prior": "#16",
+      "after": "#18",
+      "winning": true
+    },
+    {
+      "id": "qOabREMa",
+      "index": 119,
+      "uci": "f6d5",
+      "san": "Nd5",
+      "reply": "Kxd5",
+      "prior": "#-8",
+      "after": "#-12",
+      "winning": true
+    },
+    {
+      "id": "8kMbrKsL",
+      "index": 42,
+      "uci": "b7b6",
+      "san": "Rxb6",
+      "reply": "axb6",
+      "prior": "5.56",
+      "after": "5.59",
+      "winning": true
+    },
+    {
+      "id": "IXND6gEC",
+      "index": 58,
+      "uci": "g2g7",
+      "san": "Rxg7+",
+      "reply": "Nxg7",
+      "prior": "#15",
+      "after": "#24",
+      "winning": true
+    },
+    {
+      "id": "hw3Dh32b",
+      "index": 20,
+      "uci": "e5f7",
+      "san": "Nxf7",
+      "reply": "Kxf7",
+      "prior": "5.42",
+      "after": "5.39",
+      "winning": true
+    },
+    {
+      "id": "OXvvcmZ9",
+      "index": 44,
+      "uci": "h6g7",
+      "san": "Bxg7",
+      "reply": "Kxg7",
+      "prior": "#10",
+      "after": "#9",
+      "winning": true
+    },
+    {
+      "id": "QA6Juupt",
+      "index": 59,
+      "uci": "e3e2",
+      "san": "Qxe2+",
+      "reply": "Nxe2",
+      "prior": "-6.47",
+      "after": "-6.38",
+      "winning": true
+    },
+    {
+      "id": "uJKs6CDi",
+      "index": 24,
+      "uci": "f1f2",
+      "san": "Rxf2",
+      "reply": "Qxf2",
+      "prior": "3.35",
+      "after": "3.2",
+      "winning": true
+    },
+    {
+      "id": "03XsF2LY",
+      "index": 22,
+      "uci": "b5d6",
+      "san": "Nxd6",
+      "reply": "Bxd6",
+      "prior": "0.1",
+      "after": "0.1",
+      "winning": false
+    },
+    {
+      "id": "mKekzdO2",
+      "index": 109,
+      "uci": "d8b6",
+      "san": "Bxb6+",
+      "reply": "Rxb6",
+      "prior": "#-4",
+      "after": "#-3",
+      "winning": true
+    },
+    {
+      "id": "moIPF40O",
+      "index": 48,
+      "uci": "a7b6",
+      "san": "Bxb6",
+      "reply": "Kxb6",
+      "prior": "5.91",
+      "after": "5.99",
+      "winning": true
+    },
+    {
+      "id": "kW9r55NR",
+      "index": 39,
+      "uci": "h8h4",
+      "san": "Rxh4",
+      "reply": "gxh4",
+      "prior": "-4.09",
+      "after": "-3.95",
+      "winning": true
+    },
+    {
+      "id": "czfL4DTT",
+      "index": 88,
+      "uci": "g8f7",
+      "san": "Bf7",
+      "reply": "Rxf7",
+      "prior": "#6",
+      "after": "#5",
+      "winning": true
+    },
+    {
+      "id": "CiVEeipK",
+      "index": 27,
+      "uci": "b6d4",
+      "san": "Qxd4",
+      "reply": "cxd4",
+      "prior": "-4.48",
+      "after": "-4.51",
+      "winning": true
+    },
+    {
+      "id": "iPS8uIDP",
+      "index": 32,
+      "uci": "c1h6",
+      "san": "Bxh6",
+      "reply": "gxh6",
+      "prior": "7.13",
+      "after": "7.3",
+      "winning": true
+    },
+    {
+      "id": "3t4Z7uif",
+      "index": 60,
+      "uci": "h3g3",
+      "san": "Rg3+",
+      "reply": "Bxg3",
+      "prior": "#6",
+      "after": "#15",
+      "winning": true
+    },
+    {
+      "id": "o8N8D1EO",
+      "index": 56,
+      "uci": "c4f7",
+      "san": "Bxf7+",
+      "reply": "Kxf7",
+      "prior": "#3",
+      "after": "#3",
+      "winning": true
+    },
+    {
+      "id": "ILxNjK39",
+      "index": 39,
+      "uci": "d6h2",
+      "san": "Bxh2+",
+      "reply": "Kxh2",
+      "prior": "0.0",
+      "after": "0.0",
+      "winning": false
+    },
+    {
+      "id": "W7cyxQ3Y",
+      "index": 68,
+      "uci": "b1b6",
+      "san": "Rxb6+",
+      "reply": "axb6",
+      "prior": "#6",
+      "after": "#5",
+      "winning": true
+    },
+    {
+      "id": "p8onPIMq",
+      "index": 48,
+      "uci": "e3b6",
+      "san": "Bb6+",
+      "reply": "Kxb6",
+      "prior": "5.53",
+      "after": "5.51",
+      "winning": true
+    },
+    {
+      "id": "1xSwFR8z",
+      "index": 48,
+      "uci": "d7f6",
+      "san": "Nf6+",
+      "reply": "gxf6",
+      "prior": "5.95",
+      "after": "6.04",
+      "winning": true
+    },
+    {
+      "id": "v7WJDJRv",
+      "index": 38,
+      "uci": "e4h7",
+      "san": "Bxh7+",
+      "reply": "Kxh7",
+      "prior": "5.38",
+      "after": "5.46",
+      "winning": true
+    },
+    {
+      "id": "v7WJDJRv",
+      "index": 46,
+      "uci": "f8h8",
+      "san": "Rh8+",
+      "reply": "Kxh8",
+      "prior": "#9",
+      "after": "#8",
+      "winning": true
+    },
+    {
+      "id": "zcnHih3g",
+      "index": 40,
+      "uci": "e1e3",
+      "san": "Rxe3",
+      "reply": "Rxe3",
+      "prior": "-0.1",
+      "after": "-0.2",
+      "winning": false
+    },
+    {
+      "id": "fR6gjxWV",
+      "index": 93,
+      "uci": "c1c7",
+      "san": "Qxc7+",
+      "reply": "Kxc7",
+      "prior": "#-3",
+      "after": "#-14",
+      "winning": true
+    },
+    {
+      "id": "fR6gjxWV",
+      "index": 105,
+      "uci": "a7b7",
+      "san": "Rxb7+",
+      "reply": "Kxb7",
+      "prior": "#-9",
+      "after": "#-8",
+      "winning": true
+    },
+    {
+      "id": "dkMHDOr8",
+      "index": 26,
+      "uci": "e1e5",
+      "san": "Rxe5+",
+      "reply": "fxe5",
+      "prior": "9.84",
+      "after": "9.79",
+      "winning": true
+    },
+    {
+      "id": "vUQz5vu6",
+      "index": 11,
+      "uci": "f6e4",
+      "san": "Nxe4",
+      "reply": "Nxe4",
+      "prior": "0.13",
+      "after": "0.24",
+      "winning": false
+    },
+    {
+      "id": "60X5PaAJ",
+      "index": 26,
+      "uci": "a8b6",
+      "san": "Nb6+",
+      "reply": "axb6",
+      "prior": "6.08",
+      "after": "6.14",
+      "winning": true
+    },
+    {
+      "id": "IjFrmGKE",
+      "index": 14,
+      "uci": "h1h5",
+      "san": "Rxh5",
+      "reply": "gxh5",
+      "prior": "-0.82",
+      "after": "-0.78",
+      "winning": false
+    }
+  ]
+}

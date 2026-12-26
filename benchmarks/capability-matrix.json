@@ -1,0 +1,162 @@
+{
+  "generatedAt": "2026-08-27T11:44:40.193Z",
+  "answer": {
+    "canFindAllKinds": false,
+    "currentBestAt": "sound realized tactical sacrifices and conservative future-opportunity suggestions",
+    "mainWeakness": "quiet, defensive, forcing non-sacrifice, purely strategic, and endgame brilliancies remain under-covered by current proof modeling"
+  },
+  "aiIntegration": {
+    "stockfish": {
+      "immediateDetection": true,
+      "futureOpportunityFinder": true,
+      "role": "objective truth, move safety, centipawn loss, best defense, PV proof, and final verification"
+    },
+    "maia": {
+      "immediateDetection": false,
+      "futureOpportunityFinder": true,
+      "role": "human-response modeling for likely opponent replies and practical future-opportunity probability"
+    },
+    "verifierRequiresRealizedSacrifice": true,
+    "nonSacrificeProofGates": true,
+    "humanDifficultyEvidence": true,
+    "motifGoalEvidence": true,
+    "auditableEvidenceObject": true
+  },
+  "benchmarkEvidence": {
+    "reviewSample": {
+      "observed": 108,
+      "negatives": 100,
+      "negativeFalsePositives": 0,
+      "provisionalPositives": 8,
+      "provisionalPositiveDetected": 4,
+      "provisionalRecall": 50
+    },
+    "sacrificeChallenge": {
+      "observed": 500,
+      "verified": 308,
+      "rejected": 192,
+      "failed": 0,
+      "stable": 476,
+      "stabilityRate": 95.2,
+      "themes": 57
+    },
+    "nonSacrificeChallenge": {
+      "observed": 1000,
+      "verified": 480,
+      "rejected": 520,
+      "failed": 0,
+      "stable": 853,
+      "stabilityRate": 85.3,
+      "themes": 59
+    },
+    "coverageBenchmark": {
+      "candidates": 300,
+      "detected": 132,
+      "coverageRate": 44,
+      "depthStabilityRate": 88.7,
+      "failureReasons": {
+        "defensive-resource-proof-not-modeled": 32,
+        "depth-unstable": 9,
+        "endgame-proof-not-modeled": 24,
+        "forcing-non-sacrifice-proof-missing": 24,
+        "quiet-pv-proof-missing": 32,
+        "sacrifice-proof-or-score-gate-not-met": 21,
+        "strategic-proof-not-modeled": 26
+      },
+      "categories": {
+        "quiet": 34,
+        "strategic": 44,
+        "endgame": 50,
+        "defensive": 30,
+        "sacrifice": 56,
+        "forcing": 50
+      }
+    },
+    "productionReviewPack": {
+      "positives": 100,
+      "negatives": 1000
+    }
+  },
+  "matrix": [
+    {
+      "area": "Immediate realized tactical sacrifices",
+      "status": "strong",
+      "evidence": "Central verifier requires soundness and principal-variation realization. 500 sacrifice challenge cases observed.",
+      "result": {
+        "observed": 500,
+        "verified": 308,
+        "rejected": 192,
+        "failed": 0,
+        "stable": 476,
+        "stabilityRate": 95.2,
+        "themes": 57
+      }
+    },
+    {
+      "area": "False-positive resistance on ordinary and negative positions",
+      "status": "strong",
+      "evidence": "100 provisional negatives had zero false positives; stress tests challenge 9,725 legal moves and browser ordinary-position workflows.",
+      "result": {
+        "negatives": 100,
+        "falsePositives": 0,
+        "falsePositiveRate": 0
+      }
+    },
+    {
+      "area": "Opening book and normal best-move separation",
+      "status": "covered",
+      "evidence": "Browser workflow labels recognized theory as Book and Rxd5/Qe4 regression separates sacrifice from ordinary follow-up."
+    },
+    {
+      "area": "Future brilliance opportunity finder",
+      "status": "partial",
+      "evidence": "Uses Stockfish for candidate safety and verified continuation, Maia for human response probabilities, human-response pressure, and gates out ordinary future paths. Lacks expert-reviewed future-opportunity truth corpus."
+    },
+    {
+      "area": "Human discovery difficulty",
+      "status": "supporting-evidence-ready",
+      "evidence": "Maia probabilities are converted into non-authoritative human-difficulty evidence. They support ranking and explanation, but cannot override Stockfish correctness or proof gates."
+    },
+    {
+      "area": "Motif and goal explanations",
+      "status": "foundation-ready",
+      "evidence": "Motif/goal primitives identify quiet tactical threats, multi-threats, deflection/removing-defender patterns, forcing sequences, material goals, mate goals, and king-pressure goals for explanation and future verification expansion."
+    },
+    {
+      "area": "Auditable evidence object",
+      "status": "foundation-ready",
+      "evidence": "Verifier output now carries structured objective, human, motif, goal, proof, sacrifice, and verdict evidence so errors can be traced to the responsible subsystem instead of a single opaque score."
+    },
+    {
+      "area": "Quiet non-sacrifice brilliancies",
+      "status": "partial-with-strict-proof-gates",
+      "evidence": "The verifier can now promote quiet tactics only when an exact-best, deep principal variation proves a decisive hidden gain. It still needs real expert positives for broad recall claims."
+    },
+    {
+      "area": "Positional or long-term strategic sacrifices",
+      "status": "partial",
+      "evidence": "Works when material is offered and the principal variation realizes compensation. It does not yet model long-horizon strategic compensation deeply enough for all cases."
+    },
+    {
+      "area": "Pure strategic/non-tactical brilliant moves",
+      "status": "proof-api-ready-but-not-automatic",
+      "evidence": "External proof objects can promote strategic ideas only after depth-stable, best-defense, counterfactual-gain gates pass. Automatic motif detection for prophylaxis, domination, fortress, and zugzwang remains future work."
+    },
+    {
+      "area": "Endgame brilliancies",
+      "status": "weak-positive-coverage",
+      "evidence": "Endgame negatives are tested, but the benchmark lacks expert-approved positive endgame brilliancies."
+    },
+    {
+      "area": "Coverage benchmark and recall blind-spot measurement",
+      "status": "baseline-ready",
+      "evidence": "300 provisional candidates across quiet, strategic, endgame, defensive, sacrifice, and forcing categories now report benchmark coverage and subsystem failure reasons without claiming human-ground-truth recall. Current category coverage: quiet 34%, strategic 44%, endgame 50%, defensive 30%, sacrifice 56%, forcing 50%."
+    }
+  ],
+  "nextAlgorithmicTargets": [
+    "Extend quiet and forcing non-sacrifice proof so sourced quiet candidates are not rejected only because current PV proof is too narrow.",
+    "Add automatic strategic, defensive, and endgame proof modeling so current coverage blind spots can improve without weakening precision gates.",
+    "Add positive expert examples for quiet, positional, endgame, and future-opportunity categories.",
+    "Keep current conservative gates until each new category has hard negative tests."
+  ]
+}

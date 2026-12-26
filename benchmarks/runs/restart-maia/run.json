@@ -1,0 +1,18 @@
+{
+  "head": "8018b6c0dcb6c40b556724b070d4c3d250e2aaef",
+  "fingerprint": "6746ad5ccb71db98d8d11b71b6af28c52380dda44474422ed3ca56952112e08a",
+  "settings": {
+    "elo": 1500,
+    "creativity": 50,
+    "useMaia": true
+  },
+  "node": "v26.11.1",
+  "platform": "darwin",
+  "arch": "arm64",
+  "count": 208,
+  "engine": "Stockfish 18 lite single",
+  "model": "Maia-2 rapid",
+  "version": 1,
+  "started": "2026-12-21T06:26:48.584Z",
+  "note": "Development diagnostics. Puzzle solutions and annotations are not independent brilliance labels."
+}

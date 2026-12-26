@@ -1,0 +1,1 @@
+Stopped by hand after 45 games. It showed the first candidate awarding 25.Rxe7 in hcEaKZk8, a two-move tactic that regains the material at once. The candidate was tightened and the run restarted in ../wide.

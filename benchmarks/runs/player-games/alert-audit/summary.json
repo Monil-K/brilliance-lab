@@ -1,0 +1,50 @@
+{
+  "engine": "Stockfish 18 full single",
+  "depth": 19,
+  "total": 99,
+  "sameBest": 76,
+  "withinBudget": 95,
+  "mates": 40,
+  "discrepancies": [
+    {
+      "id": "Vuyd7vIe",
+      "index": 13,
+      "move": "c6d4",
+      "san": "Nxd4",
+      "loss": 33,
+      "best": "d8e7",
+      "bestUnit": "cp",
+      "playedUnit": "cp"
+    },
+    {
+      "id": "UTLrM1Fz",
+      "index": 77,
+      "move": "g1g4",
+      "san": "Rxg4+",
+      "loss": null,
+      "best": "h1h2",
+      "bestUnit": "mate",
+      "playedUnit": "cp"
+    },
+    {
+      "id": "4yXNUMTL",
+      "index": 108,
+      "move": "e7d6",
+      "san": "Bxd6+",
+      "loss": null,
+      "best": "b5b6",
+      "bestUnit": "mate",
+      "playedUnit": "cp"
+    },
+    {
+      "id": "QogD86yQ",
+      "index": 99,
+      "move": "h4h3",
+      "san": "h3+",
+      "loss": null,
+      "best": "d4e3",
+      "bestUnit": "mate",
+      "playedUnit": "cp"
+    }
+  ]
+}

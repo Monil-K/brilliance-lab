@@ -1,0 +1,15 @@
+{
+  "browser": "151.0.7922.34",
+  "failures": 0,
+  "path": {
+    "total": 30,
+    "completed": 30,
+    "unstable": 3,
+    "degraded": 0,
+    "candidates": 0,
+    "immediate": 9,
+    "paths": 3,
+    "setupMatch": 3,
+    "lineMatch": 3
+  }
+}

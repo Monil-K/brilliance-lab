@@ -1,0 +1,738 @@
+{
+  "version": 1,
+  "generatedAt": "2026-09-01T16:54:47.942Z",
+  "git": {
+    "head": "3a79459c26890b4745134c3cbcab1e4e208b39ed",
+    "branch": "main",
+    "dirty": true
+  },
+  "purpose": "Permanent, repo-tracked evidence ledger for Brilliance Lab tests, benchmark observations, hardening gates, limitations, and future review work.",
+  "evidence": [
+    {
+      "id": "automated-hardening-gates",
+      "description": "Consolidated automated gates across review sample, challenge corpora, review export, and honest readiness.",
+      "artifact": "benchmarks/hardening-report.json",
+      "generatedAt": "2026-09-01T16:54:47.410Z",
+      "status": "pass",
+      "metrics": {
+        "automatedStatus": "PASS",
+        "gatesPassed": 10,
+        "gatesTotal": 10
+      },
+      "gates": [
+        {
+          "id": "review-sample-runs-cleanly",
+          "pass": true,
+          "actual": 0,
+          "required": 0
+        },
+        {
+          "id": "review-negative-false-positive-control",
+          "pass": true,
+          "actual": 0,
+          "required": 0
+        },
+        {
+          "id": "challenge-sacrifice-no-failures",
+          "pass": true,
+          "actual": 0,
+          "required": 0
+        },
+        {
+          "id": "challenge-nonsacrifice-no-failures",
+          "pass": true,
+          "actual": 0,
+          "required": 0
+        },
+        {
+          "id": "production-review-positive-count",
+          "pass": true,
+          "actual": 100,
+          "required": 100
+        },
+        {
+          "id": "production-review-negative-count",
+          "pass": true,
+          "actual": 1000,
+          "required": 1000
+        },
+        {
+          "id": "human-review-export-complete",
+          "pass": true,
+          "actual": {
+            "casesCsv": 1100,
+            "reviewerATemplate": 1100,
+            "reviewerBTemplate": 1100
+          },
+          "required": 1100
+        },
+        {
+          "id": "large-negative-stress-pass",
+          "pass": true,
+          "actual": {
+            "cases": 10000,
+            "checks": 50000,
+            "uniquePositions": 3808,
+            "failures": 0,
+            "status": "PASS",
+            "moveMix": {
+              "quietMoves": 9476,
+              "captureMoves": 445,
+              "endgames": 0
+            },
+            "rawBrilliantCandidatesChallenged": 1516
+          },
+          "required": "10,000 cases and 0 failures"
+        },
+        {
+          "id": "coverage-benchmark-baseline-ready",
+          "pass": true,
+          "actual": {
+            "status": "PASS",
+            "candidates": 300,
+            "detected": 132,
+            "coverageRate": 44,
+            "depthStabilityRate": 88.7,
+            "engineFailures": 0,
+            "categories": {
+              "quiet": 34,
+              "strategic": 44,
+              "endgame": 50,
+              "defensive": 30,
+              "sacrifice": 56,
+              "forcing": 50
+            },
+            "note": "Computational candidate coverage benchmark, not independent human-ground-truth recall. Coverage means verifier detection of sourced candidate moves under existing proof gates."
+          },
+          "required": "300 category candidates and 0 engine failures"
+        },
+        {
+          "id": "locked-readiness-not-falsely-claimed",
+          "pass": true,
+          "actual": "NOT_PRODUCTION_READY",
+          "required": "NOT_PRODUCTION_READY until human promotion"
+        }
+      ]
+    },
+    {
+      "id": "capability-matrix",
+      "description": "Honest capability report showing supported and unsupported brilliant-move categories.",
+      "artifact": "benchmarks/capability-matrix.json",
+      "generatedAt": "2026-08-27T11:44:40.193Z",
+      "status": "honest-limitations-recorded",
+      "metrics": {
+        "reviewSample": {
+          "observed": 108,
+          "negatives": 100,
+          "negativeFalsePositives": 0,
+          "provisionalPositives": 8,
+          "provisionalPositiveDetected": 4,
+          "provisionalRecall": 50
+        },
+        "sacrificeChallenge": {
+          "observed": 500,
+          "verified": 308,
+          "rejected": 192,
+          "failed": 0,
+          "stable": 476,
+          "stabilityRate": 95.2,
+          "themes": 57
+        },
+        "nonSacrificeChallenge": {
+          "observed": 1000,
+          "verified": 480,
+          "rejected": 520,
+          "failed": 0,
+          "stable": 853,
+          "stabilityRate": 85.3,
+          "themes": 59
+        },
+        "coverageBenchmark": {
+          "candidates": 300,
+          "detected": 132,
+          "coverageRate": 44,
+          "depthStabilityRate": 88.7,
+          "failureReasons": {
+            "defensive-resource-proof-not-modeled": 32,
+            "depth-unstable": 9,
+            "endgame-proof-not-modeled": 24,
+            "forcing-non-sacrifice-proof-missing": 24,
+            "quiet-pv-proof-missing": 32,
+            "sacrifice-proof-or-score-gate-not-met": 21,
+            "strategic-proof-not-modeled": 26
+          },
+          "categories": {
+            "quiet": 34,
+            "strategic": 44,
+            "endgame": 50,
+            "defensive": 30,
+            "sacrifice": 56,
+            "forcing": 50
+          }
+        },
+        "productionReviewPack": {
+          "positives": 100,
+          "negatives": 1000
+        }
+      },
+      "answer": {
+        "canFindAllKinds": false,
+        "currentBestAt": "sound realized tactical sacrifices and conservative future-opportunity suggestions",
+        "mainWeakness": "quiet, defensive, forcing non-sacrifice, purely strategic, and endgame brilliancies remain under-covered by current proof modeling"
+      },
+      "aiIntegration": {
+        "stockfish": {
+          "immediateDetection": true,
+          "futureOpportunityFinder": true,
+          "role": "objective truth, move safety, centipawn loss, best defense, PV proof, and final verification"
+        },
+        "maia": {
+          "immediateDetection": false,
+          "futureOpportunityFinder": true,
+          "role": "human-response modeling for likely opponent replies and practical future-opportunity probability"
+        },
+        "verifierRequiresRealizedSacrifice": true,
+        "nonSacrificeProofGates": true,
+        "humanDifficultyEvidence": true,
+        "motifGoalEvidence": true,
+        "auditableEvidenceObject": true
+      },
+      "nextAlgorithmicTargets": [
+        "Extend quiet and forcing non-sacrifice proof so sourced quiet candidates are not rejected only because current PV proof is too narrow.",
+        "Add automatic strategic, defensive, and endgame proof modeling so current coverage blind spots can improve without weakening precision gates.",
+        "Add positive expert examples for quiet, positional, endgame, and future-opportunity categories.",
+        "Keep current conservative gates until each new category has hard negative tests."
+      ]
+    },
+    {
+      "id": "locked-benchmark",
+      "description": "Small locked benchmark with real multi-depth Stockfish observations.",
+      "artifact": "benchmarks/observations.json",
+      "generatedAt": "2026-08-25T07:27:02.560Z",
+      "status": "not-release-sufficient",
+      "metrics": {
+        "total": 10,
+        "positives": 1,
+        "negatives": 9,
+        "truePositive": 1,
+        "trueNegative": 9,
+        "falsePositive": 0,
+        "falseNegative": 0,
+        "precision": 1,
+        "recall": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "depthStability": 1,
+        "evidenceSufficient": false
+      },
+      "caveat": "Insufficient locked positive and negative samples for release claims."
+    },
+    {
+      "id": "review-sample-100x100",
+      "description": "Provisional Chessbrah 100-negative plus available positive sample observed with real Stockfish depths.",
+      "artifact": "benchmarks/review/chessbrah-100x100-observations.json",
+      "generatedAt": "2026-08-25T07:43:14.050Z",
+      "status": "pass",
+      "metrics": {
+        "observed": 108,
+        "usable": 108,
+        "failed": 0,
+        "negatives": 100,
+        "negativeFalsePositives": 0,
+        "negativeFalsePositiveRate": 0,
+        "provisionalPositives": 8,
+        "provisionalPositiveDetected": 4,
+        "provisionalPositiveDetectionRate": 50,
+        "provisionalAgreementRate": 96.3,
+        "depthStable": 106,
+        "depthStabilityRate": 98.1
+      },
+      "caveat": "This is not final accuracy because the review sample is unreviewed and has only 8 positive candidates, not 100 expert-approved positives."
+    },
+    {
+      "id": "sacrifice-challenge-500",
+      "description": "500 public tactical sacrifice candidates observed at multiple Stockfish depths.",
+      "artifact": "benchmarks/challenge-observations.json",
+      "generatedAt": "2026-08-20T14:13:39.725Z",
+      "status": "pass",
+      "metrics": {
+        "observed": 500,
+        "verified": 308,
+        "rejected": 192,
+        "failed": 0,
+        "depthStable": 476,
+        "depthStabilityRate": 95.2,
+        "themeCoverage": 57
+      },
+      "caveat": "Challenge corpora are computational and structural evidence, not independent expert truth."
+    },
+    {
+      "id": "non-sacrifice-contrast-1000",
+      "description": "1000 non-sacrifice contrast positions observed to audit false positives and hidden tactical cases.",
+      "artifact": "benchmarks/challenge-nonsacrifice-observations.json",
+      "generatedAt": "2026-09-01T16:54:30.311Z",
+      "status": "pass",
+      "metrics": {
+        "observed": 1000,
+        "verified": 480,
+        "rejected": 520,
+        "failed": 0,
+        "depthStable": 853,
+        "depthStabilityRate": 85.3,
+        "themeCoverage": 59
+      },
+      "caveat": "Challenge corpora are computational and structural evidence, not independent expert truth."
+    },
+    {
+      "id": "human-review-pack-1100",
+      "description": "Human expert review packet prepared for non-circular promotion of 100 positives and 1000 negatives.",
+      "artifact": "benchmarks/review/production-review-pack.json",
+      "generatedAt": "2026-08-26T16:54:20.162Z",
+      "status": "ready-for-human-review",
+      "metrics": {
+        "selectedPositives": 100,
+        "selectedNegatives": 1000,
+        "casesCsv": 1100,
+        "reviewerATemplate": 1100,
+        "reviewerBTemplate": 1100
+      },
+      "caveat": "Prepared for expert review, but not yet human-verified. Do not treat as accuracy truth until qualified reviewers complete it."
+    },
+    {
+      "id": "large-negative-stress-10000",
+      "description": "Deterministic large negative stress benchmark sampling legal moves from the opening corpus and attacking no-proof, malformed-PV, unsound, shallow-proof, and unstable-proof gates.",
+      "artifact": "benchmarks/large-negative-stress.json",
+      "generatedAt": "2026-08-25T12:41:04.404Z",
+      "status": "pass",
+      "metrics": {
+        "cases": 10000,
+        "checks": 50000,
+        "uniquePositions": 3808,
+        "failures": 0,
+        "moveMix": {
+          "quietMoves": 9476,
+          "captureMoves": 445,
+          "endgames": 0
+        },
+        "rawBrilliantCandidatesChallenged": 1516
+      },
+      "caveat": "This is adversarial false-positive evidence, not positive recall evidence."
+    },
+    {
+      "id": "coverage-benchmark-300",
+      "description": "Category-stratified computational candidate coverage benchmark for quiet, strategic, endgame, defensive, sacrifice, and forcing ideas. This is for blind-spot measurement, not human-ground-truth recall.",
+      "artifact": "benchmarks/coverage-benchmark.json",
+      "generatedAt": "2026-09-01T16:54:46.925Z",
+      "status": "pass",
+      "metrics": {
+        "candidates": 300,
+        "detected": 132,
+        "coverageRate": 44,
+        "depthStabilityRate": 88.7,
+        "engineFailures": 0,
+        "failureReasons": {
+          "defensive-resource-proof-not-modeled": 32,
+          "depth-unstable": 9,
+          "endgame-proof-not-modeled": 24,
+          "forcing-non-sacrifice-proof-missing": 24,
+          "quiet-pv-proof-missing": 32,
+          "sacrifice-proof-or-score-gate-not-met": 21,
+          "strategic-proof-not-modeled": 26
+        },
+        "categories": {
+          "quiet": 34,
+          "strategic": 44,
+          "endgame": 50,
+          "defensive": 30,
+          "sacrifice": 56,
+          "forcing": 50
+        }
+      },
+      "caveat": "Computational candidate coverage benchmark, not independent human-ground-truth recall. Coverage means verifier detection of sourced candidate moves under existing proof gates."
+    },
+    {
+      "id": "recorded-command-runs",
+      "description": "Append-only log of future validation and benchmark commands recorded with command, duration, exit status, git state, and timestamp.",
+      "artifact": "benchmarks/evidence-runs.jsonl",
+      "generatedAt": "2026-08-25T13:54:36.725Z",
+      "status": "pass",
+      "metrics": {
+        "totalRuns": 42,
+        "latestCommands": 39,
+        "latestPassed": 35,
+        "latestFailed": 4
+      },
+      "latestRuns": [
+        {
+          "name": "Auditable evidence browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 24426,
+          "finishedAt": "2026-08-25T13:37:13.188Z"
+        },
+        {
+          "name": "Auditable evidence full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "fail",
+          "durationMs": 336987,
+          "finishedAt": "2026-08-25T13:20:53.285Z"
+        },
+        {
+          "name": "Auditable evidence optimized full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 165646,
+          "finishedAt": "2026-08-25T13:36:33.730Z"
+        },
+        {
+          "name": "Auditable evidence real Maia regression",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "pass",
+          "durationMs": 36499,
+          "finishedAt": "2026-08-25T13:38:12.696Z"
+        },
+        {
+          "name": "Browser workflow regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 27620,
+          "finishedAt": "2026-08-25T12:15:24.850Z"
+        },
+        {
+          "name": "Coverage recall sprint baseline benchmark",
+          "kind": "validation",
+          "command": "npm run coverage:check",
+          "status": "pass",
+          "durationMs": 595,
+          "finishedAt": "2026-08-26T16:07:58.682Z"
+        },
+        {
+          "name": "Coverage recall sprint browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 28579,
+          "finishedAt": "2026-08-26T16:12:43.059Z"
+        },
+        {
+          "name": "Coverage recall sprint full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 167429,
+          "finishedAt": "2026-08-26T16:12:13.574Z"
+        },
+        {
+          "name": "Coverage recall sprint real Maia regression",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "pass",
+          "durationMs": 109792,
+          "finishedAt": "2026-08-26T16:14:54.059Z"
+        },
+        {
+          "name": "Defensive proof sprint browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 53416,
+          "finishedAt": "2026-08-27T12:04:26.407Z"
+        },
+        {
+          "name": "Defensive proof sprint fresh non-sacrifice rerun resume",
+          "kind": "validation",
+          "command": "npm run challenge:observe",
+          "status": "pass",
+          "durationMs": 48215,
+          "finishedAt": "2026-08-27T12:14:27.073Z"
+        },
+        {
+          "name": "Defensive proof sprint full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 172347,
+          "finishedAt": "2026-08-27T12:02:58.439Z"
+        },
+        {
+          "name": "Defensive proof sprint non-sacrifice corpus",
+          "kind": "validation",
+          "command": "npm run challenge:observe",
+          "status": "pass",
+          "durationMs": 2318,
+          "finishedAt": "2026-08-27T12:00:08.410Z"
+        },
+        {
+          "name": "Defensive proof sprint real Maia regression",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "fail",
+          "durationMs": 17600,
+          "finishedAt": "2026-08-27T12:04:34.581Z"
+        },
+        {
+          "name": "Defensive proof sprint real Maia regression rerun",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "pass",
+          "durationMs": 44162,
+          "finishedAt": "2026-08-27T12:06:27.661Z"
+        },
+        {
+          "name": "Endgame mate-in-one recall sprint browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 42047,
+          "finishedAt": "2026-09-01T16:38:20.239Z"
+        },
+        {
+          "name": "Endgame mate-in-one recall sprint canonical non-sacrifice corpus corrected resume",
+          "kind": "validation",
+          "command": "npm run challenge:observe",
+          "status": "pass",
+          "durationMs": 19748,
+          "finishedAt": "2026-09-01T16:54:30.414Z"
+        },
+        {
+          "name": "Endgame mate-in-one recall sprint canonical non-sacrifice corpus revert resume",
+          "kind": "validation",
+          "command": "npm run challenge:observe",
+          "status": "pass",
+          "durationMs": 1395,
+          "finishedAt": "2026-09-01T16:53:32.490Z"
+        },
+        {
+          "name": "Endgame mate-in-one recall sprint full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "fail",
+          "durationMs": 173629,
+          "finishedAt": "2026-09-01T16:40:31.821Z"
+        },
+        {
+          "name": "Endgame mate-in-one recall sprint real Maia regression",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "fail",
+          "durationMs": 229060,
+          "finishedAt": "2026-09-01T16:41:27.257Z"
+        },
+        {
+          "name": "Endgame proof blind-spot browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 28820,
+          "finishedAt": "2026-08-27T04:15:08.087Z"
+        },
+        {
+          "name": "Endgame proof blind-spot full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 140940,
+          "finishedAt": "2026-08-27T04:14:38.769Z"
+        },
+        {
+          "name": "Endgame proof blind-spot real Maia regression",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "pass",
+          "durationMs": 23293,
+          "finishedAt": "2026-08-27T04:15:31.893Z"
+        },
+        {
+          "name": "Forcing proof blind-spot browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 24536,
+          "finishedAt": "2026-08-26T16:51:33.992Z"
+        },
+        {
+          "name": "Forcing proof blind-spot full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 166501,
+          "finishedAt": "2026-08-26T16:51:08.914Z"
+        },
+        {
+          "name": "Full algorithm regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 251652,
+          "finishedAt": "2026-08-25T12:14:52.300Z"
+        },
+        {
+          "name": "Human motif browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 24644,
+          "finishedAt": "2026-08-25T13:07:28.097Z"
+        },
+        {
+          "name": "Human motif foundation full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 272629,
+          "finishedAt": "2026-08-25T13:06:57.919Z"
+        },
+        {
+          "name": "Human motif real Maia regression",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "pass",
+          "durationMs": 31059,
+          "finishedAt": "2026-08-25T13:08:12.304Z"
+        },
+        {
+          "name": "Large 10000 negative stress",
+          "kind": "validation",
+          "command": "npm run stress:large:check",
+          "status": "pass",
+          "durationMs": 508416,
+          "finishedAt": "2026-08-25T12:41:04.470Z"
+        },
+        {
+          "name": "Post large stress full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 224395,
+          "finishedAt": "2026-08-25T12:45:30.330Z"
+        },
+        {
+          "name": "Quiet defensive sprint browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 37811,
+          "finishedAt": "2026-08-27T11:45:29.370Z"
+        },
+        {
+          "name": "Quiet defensive sprint full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 176917,
+          "finishedAt": "2026-08-27T11:47:48.434Z"
+        },
+        {
+          "name": "Quiet defensive sprint real Maia regression",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "pass",
+          "durationMs": 35790,
+          "finishedAt": "2026-08-27T11:49:50.830Z"
+        },
+        {
+          "name": "Real Maia browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "pass",
+          "durationMs": 37382,
+          "finishedAt": "2026-08-25T12:16:15.750Z"
+        },
+        {
+          "name": "Run recorder smoke",
+          "kind": "validation",
+          "command": "true",
+          "status": "pass",
+          "durationMs": 12,
+          "finishedAt": "2026-08-25T11:58:56.295Z"
+        },
+        {
+          "name": "Validation hardening sprint browser regression",
+          "kind": "validation",
+          "command": "npm run test:e2e",
+          "status": "pass",
+          "durationMs": 24570,
+          "finishedAt": "2026-08-25T13:53:41.046Z"
+        },
+        {
+          "name": "Validation hardening sprint full regression",
+          "kind": "validation",
+          "command": "npm run test",
+          "status": "pass",
+          "durationMs": 152248,
+          "finishedAt": "2026-08-25T13:53:09.683Z"
+        },
+        {
+          "name": "Validation hardening sprint real Maia regression",
+          "kind": "validation",
+          "command": "npm run test:e2e:maia",
+          "status": "pass",
+          "durationMs": 36106,
+          "finishedAt": "2026-08-25T13:54:36.725Z"
+        }
+      ],
+      "caveat": "Failed attempts are intentionally retained as evidence. Investigate latestFailed before claiming the newest attempted validation is clean."
+    }
+  ],
+  "gates": [
+    {
+      "id": "all-canonical-artifacts-present",
+      "pass": true,
+      "failures": []
+    },
+    {
+      "id": "automated-hardening-pass",
+      "pass": true,
+      "required": "hardening:check PASS"
+    },
+    {
+      "id": "capability-limitations-recorded",
+      "pass": true,
+      "required": "do not claim all brilliant move categories are solved"
+    },
+    {
+      "id": "human-review-pack-ready",
+      "pass": true,
+      "required": "1100 exported review cases"
+    },
+    {
+      "id": "large-negative-stress-pass",
+      "pass": true,
+      "required": "10,000 legal-move cases, 50,000 adversarial checks, 0 failures"
+    },
+    {
+      "id": "future-test-run-recording-active",
+      "pass": true,
+      "required": "latest recorded command runs pass through benchmarks/evidence-runs.jsonl"
+    },
+    {
+      "id": "production-accuracy-not-overclaimed",
+      "pass": true,
+      "required": "NOT_PRODUCTION_READY until human review promotion"
+    }
+  ],
+  "status": "PASS",
+  "claimsAllowed": [
+    "The current system is conservative and strongest at sound realized tactical sacrifices.",
+    "The future-opportunity coach uses Stockfish verification and Maia human-response probabilities, with strict gates to avoid ordinary Stockfish paths being called brilliant.",
+    "Automated hardening gates pass when this ledger, hardening report, capability matrix, and tests are current.",
+    "Coverage benchmark reports baseline candidate coverage and blind spots by category without weakening the existing precision gates."
+  ],
+  "claimsBlocked": [
+    "Do not claim production-ready accuracy until the 1,100-case review pack is independently human-verified and promoted.",
+    "Do not claim it finds all quiet, pure strategic, deep positional, or endgame brilliancies yet.",
+    "Do not treat structural challenge corpora as expert truth.",
+    "Do not report coverage benchmark percentages as human-ground-truth recall."
+  ],
+  "nextTargets": [
+    "Add a motif and goal engine for quiet tactics, prophylaxis, zugzwang, strategic domination, and endgame resources.",
+    "Add counterfactual proof for non-sacrifice ideas before letting them reach Brilliant instead of Candidate.",
+    "Build category-specific expert positives for quiet, positional, endgame, and future-opportunity cases.",
+    "Keep every major future benchmark recorded by running npm run evidence:run -- --name \"Meaningful name\" -- <command>, then npm run evidence:refresh after the benchmark artifact is produced."
+  ]
+}

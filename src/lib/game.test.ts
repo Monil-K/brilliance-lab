@@ -1,0 +1,41 @@
+import { describe, expect, it } from 'vitest'
+import { moveNumber, parsePgn, positionAt, validateFen } from './game'
+
+describe('game replay utilities', () => {
+  it('parses and reconstructs a PGN at any ply', () => {
+    const game = parsePgn('[White "Ada"]\n[Black "Turing"]\n\n1. e4 e5 2. Nf3 Nc6')
+    expect(game.moves.map((move) => move.san)).toEqual(['e4', 'e5', 'Nf3', 'Nc6'])
+    expect(game.headers.White).toBe('Ada')
+    expect(positionAt(game, 2).fen()).toContain(' w ')
+    expect(positionAt(game, 4).history()).toEqual(['e4', 'e5', 'Nf3', 'Nc6'])
+  })
+
+  it('normalizes valid FEN and rejects invalid input', () => {
+    const start = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'
+    expect(validateFen(start)).toBe(start)
+    expect(() => validateFen('not a position')).toThrow()
+    expect(() => validateFen('')).toThrow('Enter a FEN')
+  })
+
+  it('formats white and black move numbers', () => {
+    expect(moveNumber(0)).toBe('1.')
+    expect(moveNumber(1)).toBe('1...')
+    expect(moveNumber(4)).toBe('3.')
+  })
+})
+
+it('respects the initial side, fullmove number and repetition history', () => {
+  const fen = '8/4k3/8/8/8/8/4P3/4K3 b - - 0 34'
+  expect(moveNumber(0, fen)).toBe('34...')
+  expect(moveNumber(1, fen)).toBe('35.')
+  const repeated = parsePgn('1. Nf3 Nf6 2. Ng1 Ng8 3. Nf3 Nf6 4. Ng1 Ng8')
+  expect(positionAt(repeated, 8).isThreefoldRepetition()).toBe(true)
+})
+it('retains special moves through replay', () => {
+  expect(positionAt(parsePgn('1. e4 a6 2. e5 d5 3. exd6'), 5).get('d5')).toBeUndefined()
+  expect(positionAt(parsePgn('1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O'),7).get('g1')?.type).toBe('k')
+  for (const piece of ['R','Q','B','N']) {
+    const game = parsePgn(`[SetUp "1"]\n[FEN "8/P7/8/8/8/4k3/8/4K3 w - - 0 34"]\n\n34. a8=${piece}`)
+    expect(positionAt(game, 1).get('a8')?.type).toBe(piece.toLowerCase())
+  }
+})

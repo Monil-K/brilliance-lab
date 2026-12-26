@@ -1,0 +1,69 @@
+## main
+ M README.md
+ M package.json
+ M playwright.config.ts
+ M scripts/benchmark-metrics.mjs
+ M scripts/build-production-review-pack.mjs
+ M scripts/capability-matrix.mjs
+ M scripts/coverage-benchmark.mjs
+ M scripts/evidence-ledger.mjs
+ M scripts/generate-benchmark-observations.mjs
+ M scripts/observe-challenge-corpus.mjs
+ M scripts/observe-review-sample.mjs
+ M scripts/production-readiness.mjs
+ M scripts/record-evidence-run.mjs
+ M scripts/report-challenge-observations.mjs
+ M scripts/review-metrics.mjs
+ M scripts/system-hardening-report.mjs
+ M scripts/validate-review-promotions.mjs
+ M services/maia/README.md
+ M services/maia/app.py
+ M services/maia/test_app.py
+ M src/App.css
+ M src/App.tsx
+ M src/lib/benchmarkObserver.ts
+ M src/lib/brilliance.test.ts
+ M src/lib/brilliance.ts
+ M src/lib/game.test.ts
+ M src/lib/game.ts
+ M src/lib/labels.ts
+ M src/lib/maia.test.ts
+ M src/lib/maia.ts
+ M src/lib/planner.test.ts
+ M src/lib/planner.ts
+ M src/lib/stockfish.ts
+ M src/lib/validationHardening.test.ts
+ M tests/e2e/workflows.spec.ts
+ M tests/scripts/benchmark-metrics.test.mjs
+ M tests/scripts/evidence-ledger.test.mjs
+ M tests/scripts/review-metrics.test.mjs
+ M tests/scripts/validate-review-promotions.test.mjs
+ M vite.config.ts
+?? .github/
+?? ACCURACY_PROTOCOL.md
+?? RESTART_PLAN.md
+?? benchmarks/runs/
+?? scripts/audit-player-alerts.mjs
+?? scripts/audit-player-plans.mjs
+?? scripts/comparison/
+?? scripts/diagnose-targets.mjs
+?? scripts/full-engine-judge.mjs
+?? scripts/measure-app.mjs
+?? scripts/measure-player-games.mjs
+?? scripts/measure-replies.mjs
+?? scripts/observation-identity.mjs
+?? scripts/player-review-pack.mjs
+?? scripts/recheck-player-disagreements.mjs
+?? scripts/report-player-games.mjs
+?? scripts/retry-player-review.mjs
+?? scripts/sample-player-games.mjs
+?? src/lib/analysis.test.ts
+?? src/lib/analysis.ts
+?? src/lib/candidateEvidence.ts
+?? src/lib/coach.ts
+?? src/lib/sacrifice.ts
+?? src/lib/stockfish.test.ts
+?? src/reviewEngine.test.ts
+?? src/reviewEngine.ts
+?? tests/e2e/recovery.spec.ts
+?? tests/scripts/observation-identity.test.mjs

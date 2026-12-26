@@ -1,0 +1,205 @@
+{
+  "games": 1000,
+  "blitz": 646,
+  "rapid": 354,
+  "plies": 67822,
+  "retries": 7,
+  "pilotOnlyQueries": 3,
+  "auditSize": 1178,
+  "standardOnly": {
+    "old": {
+      "alerts": 1084,
+      "games": 532,
+      "mate": 485,
+      "ahead": 391,
+      "winning": 876,
+      "winningPercent": 80.81,
+      "missing": 0,
+      "best": 850,
+      "bestPercent": 78.41,
+      "supported": 1057,
+      "supportedPercent": 97.51
+    },
+    "revised": {
+      "alerts": 158,
+      "games": 133,
+      "mate": 12,
+      "ahead": 41,
+      "winning": 53,
+      "winningPercent": 33.54,
+      "missing": 0,
+      "best": 137,
+      "bestPercent": 86.71,
+      "supported": 156,
+      "supportedPercent": 98.73
+    }
+  },
+  "old": {
+    "alerts": 1087,
+    "games": 533,
+    "mate": 485,
+    "ahead": 393,
+    "winning": 878,
+    "winningPercent": 80.77,
+    "missing": 0,
+    "best": 853,
+    "bestPercent": 78.47,
+    "supported": 1060,
+    "supportedPercent": 97.52
+  },
+  "revised": {
+    "alerts": 158,
+    "games": 133,
+    "mate": 12,
+    "ahead": 41,
+    "winning": 53,
+    "winningPercent": 33.54,
+    "missing": 0,
+    "best": 137,
+    "bestPercent": 86.71,
+    "supported": 156,
+    "supportedPercent": 98.73
+  },
+  "kept": {
+    "alerts": 103,
+    "games": 89,
+    "mate": 11,
+    "ahead": 20,
+    "winning": 31,
+    "winningPercent": 30.1,
+    "missing": 0,
+    "best": 92,
+    "bestPercent": 89.32,
+    "supported": 102,
+    "supportedPercent": 99.03
+  },
+  "removed": {
+    "alerts": 984,
+    "games": 483,
+    "mate": 474,
+    "ahead": 373,
+    "winning": 847,
+    "winningPercent": 86.08,
+    "missing": 0,
+    "best": 761,
+    "bestPercent": 77.34,
+    "supported": 958,
+    "supportedPercent": 97.36
+  },
+  "added": {
+    "alerts": 55,
+    "games": 53,
+    "mate": 1,
+    "ahead": 21,
+    "winning": 22,
+    "winningPercent": 40,
+    "missing": 0,
+    "best": 45,
+    "bestPercent": 81.82,
+    "supported": 54,
+    "supportedPercent": 98.18
+  },
+  "declined": 45,
+  "investments": {
+    "taken": 632,
+    "archive": {
+      "total": 103,
+      "old": 44,
+      "revised": 48,
+      "oldPercent": 42.72,
+      "revisedPercent": 46.6,
+      "both": 25
+    },
+    "confirmed": {
+      "total": 90,
+      "old": 43,
+      "revised": 47,
+      "oldPercent": 47.78,
+      "revisedPercent": 52.22,
+      "both": 25
+    },
+    "outsideWinningPositions": {
+      "total": 34,
+      "old": 15,
+      "revised": 29,
+      "oldPercent": 44.12,
+      "revisedPercent": 85.29,
+      "both": 14
+    },
+    "winning": {
+      "total": 56,
+      "old": 28,
+      "revised": 18,
+      "oldPercent": 50,
+      "revisedPercent": 32.14,
+      "both": 11
+    }
+  },
+  "changeIntervals95pp": {
+    "draws": 5000,
+    "engineSupport": [
+      -0.68,
+      2.77
+    ],
+    "winningShare": [
+      -54.27,
+      -39.83
+    ],
+    "investmentCoverage": [
+      -9.3,
+      18.75
+    ],
+    "outsideWinningCoverage": [
+      21.62,
+      61.11
+    ]
+  },
+  "auditFailures": [
+    "N3tHdoym/91",
+    "w2FWfsdG/27"
+  ],
+  "recovered": [
+    "UV0325pL/45",
+    "UYEmyoOW/48",
+    "LvD0Ni7u/20",
+    "mxxFo9yd/48",
+    "aCzyHWMI/36",
+    "TSzhUsqa/59",
+    "zhmJ5PWc/50",
+    "oV2rhCLd/20",
+    "9y14NxUv/55",
+    "OIjIFYTb/30",
+    "zPLwa5Nn/67",
+    "5q5K1tWL/33",
+    "8ATR7Nna/48",
+    "i3IDCOvI/50",
+    "ws4trwpx/28",
+    "ws4trwpx/46",
+    "hw3Dh32b/20",
+    "uJKs6CDi/24",
+    "CiVEeipK/27",
+    "zcnHih3g/40",
+    "dkMHDOr8/26",
+    "IjFrmGKE/14"
+  ],
+  "lost": [
+    "6EYShAX5/65",
+    "xnQUUnGr/48",
+    "Kl1xag8n/36",
+    "BlKSRxxG/50",
+    "KFBM1nhX/40",
+    "ZRK5lwoQ/48",
+    "TdZjAMD2/37",
+    "WuIivAMO/110",
+    "GpNKpJRj/41",
+    "8kMbrKsL/42",
+    "mKekzdO2/109",
+    "moIPF40O/48",
+    "kW9r55NR/39",
+    "o8N8D1EO/56",
+    "p8onPIMq/48",
+    "1xSwFR8z/48",
+    "v7WJDJRv/46",
+    "vUQz5vu6/11"
+  ]
+}

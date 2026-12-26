@@ -1,0 +1,38 @@
+{
+ "eFdYjlig/42": [
+  "recover",
+  "No other move keeps the advantage (about level at depth 19). The offer was missed because one capture, Qxd5, loses the queen to exd5 and cancelled the real offer to the knight."
+ ],
+ "kW9r55NR/39": [
+  "recover, borderline",
+  "The competing move Nh3+ only wins by playing Rxh4 next. Without either move the full engine gives +1.91 against +3.21, close to the +3.00 line."
+ ],
+ "BlKSRxxG/50": [
+  "justified outcome, wrong reason",
+  "The recorded rival Qe8+ repeats the position and plays the same Rxf5+. Independent wins exist too: Nxc8 in the app's search and Rd3 (+8.01) at depth 19."
+ ],
+ "1xSwFR8z/48": [
+  "justified outcome, wrong reason",
+  "The recorded rival c4 leads to the same knight sacrifice. b3 also wins (+5.07) without it."
+ ],
+ "8ZwLaUqo/132": [
+  "known gap, not recovered",
+  "The only move that holds the draw: the rook takes a pawn about to promote. Acceptance leads to a draw, so the rule requiring compensation of 1.5 pawns fails. A natural capture, and one case is too little evidence for a new defensive rule."
+ ],
+ "Ep3RFRNy/40": [
+  "justified",
+  "A queen trade. Qxc8 Rxc8 fxg5 wins the queen back on a different square, so nothing is invested."
+ ],
+ "jmK9aH8J/16": [
+  "justified",
+  "The bishop is regained at once because the capture leaves the knight on c6 loose. Nxc6 is just as good (+0.64 against +0.60)."
+ ],
+ "wZ9x3mcc/45": [
+  "justified",
+  "An exchange sequence that leaves the player slightly worse (-0.46). No material is given up in the main line."
+ ],
+ "vUQz5vu6/11": [
+  "justified",
+  "The familiar fork trick Nxe4 followed by d5. It regains the piece immediately and the position is about level."
+ ]
+}

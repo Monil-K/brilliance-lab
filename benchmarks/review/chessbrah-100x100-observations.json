@@ -1,0 +1,4250 @@
+{
+  "version": 1,
+  "generatedAt": "2026-08-25T07:43:14.050Z",
+  "source": "benchmarks/review/chessbrah-100x100-sample.json",
+  "requested": {
+    "positives": 100,
+    "negatives": 100
+  },
+  "selected": {
+    "positives": 8,
+    "negatives": 100
+  },
+  "shortage": {
+    "positives": 92,
+    "negatives": 0
+  },
+  "depths": [
+    12,
+    15
+  ],
+  "engine": "Stockfish 18 lite browser worker",
+  "note": "Unreviewed 100x100 intake measurement. Negative false-positive rate is useful evidence. Positive detection is provisional until expert review promotes 100 true positives.",
+  "observations": [
+    {
+      "id": "french-defense-pgn-39-48",
+      "status": "unreviewed",
+      "verdict": "candidate-positive",
+      "annotation": "!!",
+      "fen": "7r/pp1k1pp1/4p3/3pP3/N2b1P2/P1B3pP/1Pr3P1/R6K b - - 6 24",
+      "move": "h8h3",
+      "san": "Rxh3+",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 39,
+        "event": "(2. f4) santonegger - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.19",
+        "round": "-",
+        "white": "santonegger",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": true,
+          "confidence": 0.79,
+          "move": "h8h3",
+          "score": 79,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": true,
+          "confidence": 0.79,
+          "move": "h8h3",
+          "score": 79,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-69-34",
+      "status": "unreviewed",
+      "verdict": "candidate-positive",
+      "annotation": "!!",
+      "fen": "r5k1/pp1n3p/2pbq1pB/3pNr2/3PpPQP/8/PPP3P1/4RRK1 b - - 2 17",
+      "move": "f5e5",
+      "san": "Rxe5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 69,
+        "event": "[e4] 3. Nf3 — Grecchi (1601)",
+        "site": "Chess.com",
+        "date": "2023.04.13",
+        "round": "-",
+        "white": "Grecchi",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": true,
+          "confidence": 0.89,
+          "move": "f5e5",
+          "score": 89,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f5e5",
+          "score": 89,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-29-33",
+      "status": "unreviewed",
+      "verdict": "candidate-positive",
+      "annotation": "!!",
+      "fen": "r2q1k1r/pppbb3/7p/4P1pQ/3P1p2/2PB4/PP4PP/R1B2RK1 w - - 2 17",
+      "move": "c1f4",
+      "san": "Bxf4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 29,
+        "event": "Ne4 blunders pawn, opponent doesn't castle — AlexTurnbull (825)",
+        "site": "Chess.com",
+        "date": "2023.03.20",
+        "round": "-",
+        "white": "wonestall",
+        "black": "AlexTurnbull"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": true,
+          "confidence": 0.6,
+          "move": "c1f4",
+          "score": 60,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": true,
+          "confidence": 0.6,
+          "move": "c1f4",
+          "score": 60,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-34-19",
+      "status": "unreviewed",
+      "verdict": "candidate-positive",
+      "annotation": "!!",
+      "fen": "r1bqr1k1/ppp1p1bp/2n2pp1/3pN2n/3P1P2/2PBP3/PP1N2PP/R1BQ1RK1 w - - 0 10",
+      "move": "e5g6",
+      "san": "Nxg6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 34,
+        "event": "vs d5... Nd6... Nf6... g6 trapping a knight — nyazzayn (958)",
+        "site": "Chess.com",
+        "date": "2023.03.22",
+        "round": "-",
+        "white": "wonestall",
+        "black": "nyazzayn"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e5g6",
+          "score": 57,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": true,
+          "confidence": 0.6,
+          "move": "e5g6",
+          "score": 60,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-37-74",
+      "status": "unreviewed",
+      "verdict": "candidate-positive",
+      "annotation": "!!",
+      "fen": "5r2/p4p1R/1p2pNk1/4P3/3r2PP/5K2/P7/8 b - - 1 37",
+      "move": "f8g8",
+      "san": "Rg8",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 37,
+        "event": "early LSB exchange, e4 push — krapp70 (973)",
+        "site": "Chess.com",
+        "date": "2023.03.22",
+        "round": "-",
+        "white": "wonestall",
+        "black": "krapp70"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f8g8",
+          "score": 40,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f8g8",
+          "score": 40,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-48-15",
+      "status": "unreviewed",
+      "verdict": "candidate-positive",
+      "annotation": "!!",
+      "fen": "rnbq1rk1/ppp2ppp/4p3/b2p4/3P1Pn1/2PBPN2/PP1N2PP/R1BQK2R w KQ - 5 8",
+      "move": "d3h7",
+      "san": "Bxh7+",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 48,
+        "event": "Bxh7... Ng5+... Qxg4 winning knight — ICANTWINATHING (1101)",
+        "site": "Chess.com",
+        "date": "2023.03.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "ICANTWINATHING"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": true,
+          "confidence": 0.61,
+          "move": "d3h7",
+          "score": 61,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": true,
+          "confidence": 0.61,
+          "move": "d3h7",
+          "score": 61,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-37-64",
+      "status": "unreviewed",
+      "verdict": "candidate-positive",
+      "annotation": "!!",
+      "fen": "5r1k/p4pp1/1p2pN1p/4P3/3P1KPQ/7R/Pr5P/8 b - - 1 32",
+      "move": "b2b4",
+      "san": "Rb4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 37,
+        "event": "early LSB exchange, e4 push — krapp70 (973)",
+        "site": "Chess.com",
+        "date": "2023.03.22",
+        "round": "-",
+        "white": "wonestall",
+        "black": "krapp70"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b2b4",
+          "score": 19,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b2b4",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-66-51",
+      "status": "unreviewed",
+      "verdict": "candidate-positive",
+      "annotation": "!!",
+      "fen": "2qrk2r/p3p3/2pnNp2/2N1n3/2P4p/BP4p1/P3Q1PP/3R1RK1 w k - 0 26",
+      "move": "e2e5",
+      "san": "Qxe5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 66,
+        "event": "opponent tries to force e4. e4 and d5 pawn pushes vs voxowl — voxowl (1438)",
+        "site": "Chess.com",
+        "date": "2023.04.01",
+        "round": "-",
+        "white": "wonestall",
+        "black": "voxowl"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2e5",
+          "score": 44,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2e5",
+          "score": 79,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-120-16",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bq1rk1/2pp1ppp/p1n2n2/1pb1p1B1/4P3/1BNP1N2/PPP2PPP/R2Q1RK1 b - - 1 8",
+      "move": "d7d6",
+      "san": "d6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 120,
+        "event": "Four Knights Game: Italian Variation",
+        "site": "Chess.com",
+        "date": "2021.02.14",
+        "round": "-",
+        "white": "VBKN",
+        "black": "McLagFace"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d7d6",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d7d6",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "erics-e4-speedrun-pgn-18-12",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bqkbnr/ppp2p1p/2np4/6p1/2BPPp2/5N2/PPP3PP/RNBQ1RK1 b kq - 1 6",
+      "move": "g8f6",
+      "san": "Nf6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/erics-e4-speedrun.pgn",
+        "gameIndex": 18,
+        "event": "King's Gambit Accepted: Blachly Gambit",
+        "site": "Chess.com",
+        "date": "2023.10.31",
+        "round": "-",
+        "white": "ebenetzebeth",
+        "black": "beefyjoe5"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g8f6",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g8f6",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-11-13",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnb1k1nr/pp2q1pp/2p1p3/3p1p2/2PP4/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 7",
+      "move": "e2e4",
+      "san": "e4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 11,
+        "event": "[d4] Bd7 in response to Bg6 itzJcovington (545)",
+        "site": "Chess.com",
+        "date": "2023.03.12",
+        "round": "-",
+        "white": "itzJcovington",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2e4",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2e4",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-11-34",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "2k4r/ppp1n2p/3r1pn1/1P1p1q2/P2P2p1/4B3/2PQ1PPP/R3NRK1 b - - 1 17",
+      "move": "g6h4",
+      "san": "Nh4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 11,
+        "event": "(exchange aggressive O-O-O could have forced a SW) 1992marko - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.12",
+        "round": "-",
+        "white": "1992marko",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g6h4",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g6h4",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-1-28",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r2qk2r/ppp2pb1/4pn2/3pPp1p/3P3B/2P1P2P/PP4P1/RN1Q1RK1 b kq - 0 14",
+      "move": "f6e4",
+      "san": "Ne4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 1,
+        "event": "pawn structure first, dsb maneuver — fitm-a (407)",
+        "site": "Chess.com",
+        "date": "2023.03.11",
+        "round": "-",
+        "white": "wonestall",
+        "black": "fitm-a"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6e4",
+          "score": 52,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6e4",
+          "score": 52,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "erics-e4-speedrun-pgn-18-14",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bqkb1r/ppp2p1p/2np1n2/6N1/2BPPp2/8/PPP3PP/RNBQ1RK1 b kq - 0 7",
+      "move": "f8h6",
+      "san": "Bh6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/erics-e4-speedrun.pgn",
+        "gameIndex": 18,
+        "event": "King's Gambit Accepted: Blachly Gambit",
+        "site": "Chess.com",
+        "date": "2023.10.31",
+        "round": "-",
+        "white": "ebenetzebeth",
+        "black": "beefyjoe5"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f8h6",
+          "score": 16,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f8h6",
+          "score": 16,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-120-18",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bq1rk1/2p2ppp/p1np1n2/1pbNp1B1/4P3/1B1P1N2/PPP2PPP/R2Q1RK1 b - - 1 9",
+      "move": "c6d4",
+      "san": "Nd4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 120,
+        "event": "Four Knights Game: Italian Variation",
+        "site": "Chess.com",
+        "date": "2021.02.14",
+        "round": "-",
+        "white": "VBKN",
+        "black": "McLagFace"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6d4",
+          "score": 36,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6d4",
+          "score": 36,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-11-35",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "2k4r/ppp1n2p/3r1p2/1P1p1q2/P2P2pn/4B3/2PQ1PPP/R3NRK1 w - - 2 18",
+      "move": "g2g3",
+      "san": "g3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 11,
+        "event": "(exchange aggressive O-O-O could have forced a SW) 1992marko - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.12",
+        "round": "-",
+        "white": "1992marko",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g2g3",
+          "score": 11,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g2g3",
+          "score": 11,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-12-23",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b2rk1/pp1nq1pp/2pb4/3pNp2/3PnB2/3BP2P/PPPN1P2/R2QK2R w KQ - 0 12",
+      "move": "h1g1",
+      "san": "Rg1",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 12,
+        "event": "[d4] allow Ne5 bubblebuddy (614)",
+        "site": "Chess.com",
+        "date": "2023.03.14",
+        "round": "-",
+        "white": "bubblebuddy",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h1g1",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h1g1",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-100-22",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bq1r1k/ppp3bp/2np2p1/4pp2/3P1Pn1/1QPBPN1P/PP1N2P1/R1B1R1K1 b - - 0 11",
+      "move": "g4e3",
+      "san": "Nxe3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 100,
+        "event": "vs KID— SchizoidChessPlayer (1963)",
+        "site": "Chess.com",
+        "date": "2023.04.25",
+        "round": "-",
+        "white": "wonestall",
+        "black": "SchizoidChessPlayer"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g4e3",
+          "score": 20,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g4e3",
+          "score": 20,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-120-26",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bq1rk1/2p2p1p/p2p1p1B/1p2p3/4P3/1B1P4/PbP2PPP/1R1Q1RK1 b - - 1 13",
+      "move": "c8e6",
+      "san": "Be6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 120,
+        "event": "Four Knights Game: Italian Variation",
+        "site": "Chess.com",
+        "date": "2021.02.14",
+        "round": "-",
+        "white": "VBKN",
+        "black": "McLagFace"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c8e6",
+          "score": 35,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c8e6",
+          "score": 35,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-12-51",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "4rr2/pp3bkp/2p5/3p1p2/8/3B3P/PPP2P2/1K6 w - - 0 26",
+      "move": "d3f5",
+      "san": "Bxf5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 12,
+        "event": "[d4] allow Ne5 bubblebuddy (614)",
+        "site": "Chess.com",
+        "date": "2023.03.14",
+        "round": "-",
+        "white": "bubblebuddy",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d3f5",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d3f5",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-14-17",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r2qk2r/ppp1nppp/8/3p4/1b1n2b1/P1N2N2/1PPBQPPP/R3KB1R w KQkq - 0 9",
+      "move": "e2e5",
+      "san": "Qe5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 14,
+        "event": "(Winawer exchange) Olliert - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.12",
+        "round": "-",
+        "white": "Olliert",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2e5",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2e5",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "erics-e4-speedrun-pgn-3-10",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "rnbqkb1r/ppp2ppp/5n2/3pP3/5p2/1B6/PPPP2PP/RNBQK1NR b KQkq - 1 5",
+      "move": "f4f3",
+      "san": "f3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/erics-e4-speedrun.pgn",
+        "gameIndex": 3,
+        "event": "King's Gambit Accepted: Bishop's Gambit, Cozio Defense",
+        "site": "Chess.com",
+        "date": "2023.10.20",
+        "round": "-",
+        "white": "ebenetzebeth",
+        "black": "japo0522"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f4f3",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f4f3",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-102-29",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b2rk1/p1q3pp/2nbp3/1p1nNp2/2pPNP2/2P2R2/PPB1Q1PP/R1B3K1 w - - 0 15",
+      "move": "f3h3",
+      "san": "Rh3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 102,
+        "event": "(Ne5 before castling, g4 push) — eugeniogonzalezrd (2001)",
+        "site": "Chess.com",
+        "date": "2023.04.25",
+        "round": "-",
+        "white": "wonestall",
+        "black": "eugeniogonzalezrd"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f3h3",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f3h3",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-16-21",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b1r1k1/ppqn1ppp/2pb1n2/3pN3/3P1B2/2NB4/PPP2PPP/R2QR1K1 w - - 6 11",
+      "move": "e5g4",
+      "san": "Ng4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 16,
+        "event": "(exchange conservative O-O) nelson2127 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.13",
+        "round": "-",
+        "white": "nelson2127",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e5g4",
+          "score": 52,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e5g4",
+          "score": 52,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-181-21",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r1bqr1k1/1pp2ppp/pbp2n2/8/3PP3/5N2/PP3PPP/RNBQR1K1 w - - 1 11",
+      "move": "c1g5",
+      "san": "Bg5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 181,
+        "event": "Ruy Lopez: Morphy Defense, Neo-Arkhangelsk Variation",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "NegoTigas",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1g5",
+          "score": 16,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1g5",
+          "score": 16,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-13-49",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "1rb2q1k/7p/2pbpp2/3p1p1P/p1pP1P1N/P3P2P/1PPQB3/2K3R1 w - - 1 25",
+      "move": "d2e1",
+      "san": "Qe1",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 13,
+        "event": "[d4] allows Ne5, symmetrical stonewall vs O-O-O QS play MilesPepper (635)",
+        "site": "Chess.com",
+        "date": "2023.03.14",
+        "round": "-",
+        "white": "MilesPepper",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d2e1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d2e1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-181-23",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bqr1k1/1pp2pp1/pbp2n1p/6B1/3PP3/5N2/PP3PPP/RN1QR1K1 w - - 0 12",
+      "move": "e4e5",
+      "san": "e5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 181,
+        "event": "Ruy Lopez: Morphy Defense, Neo-Arkhangelsk Variation",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "NegoTigas",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e4e5",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e4e5",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-102-32",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b2rk1/p1q3pp/2nbp3/1p1nN3/2pPQP2/2P4R/PPB3PP/R1B3K1 b - - 0 16",
+      "move": "f8f5",
+      "san": "Rf5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 102,
+        "event": "(Ne5 before castling, g4 push) — eugeniogonzalezrd (2001)",
+        "site": "Chess.com",
+        "date": "2023.04.25",
+        "round": "-",
+        "white": "wonestall",
+        "black": "eugeniogonzalezrd"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f8f5",
+          "score": 40,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f8f5",
+          "score": 40,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-16-37",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "4r1k1/pp3ppp/2pbqn2/3p4/3P3Q/3B2Pb/PPP1NP1P/R5K1 w - - 9 19",
+      "move": "h4h7",
+      "san": "Qxh7+",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 16,
+        "event": "(exchange conservative O-O) nelson2127 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.13",
+        "round": "-",
+        "white": "nelson2127",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h4h7",
+          "score": 56,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h4h7",
+          "score": 56,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-103-36",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b2nk1/1p2r1bp/1q2pnp1/3pNp2/B1pP1P1B/P1P1P2P/1P1N2PK/1R1Q1R2 b - - 2 18",
+      "move": "f6e4",
+      "san": "Ne4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 103,
+        "event": "Early f4, symmetrical SW DSB maneuver Deivijhon (2011)",
+        "site": "Chess.com",
+        "date": "2023.04.25",
+        "round": "-",
+        "white": "wonestall",
+        "black": "Deivijhon"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6e4",
+          "score": 52,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6e4",
+          "score": 52,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-17-39",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "3rbr1k/pp2q1pp/3bpn2/3pN3/2PPpPBB/1P6/P5PP/R2Q1RK1 w - - 3 20",
+      "move": "f4f5",
+      "san": "f5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 17,
+        "event": "[d4] Allowing Ne5, symmetrical stonewall, LSB maneuver  Luemro (702)",
+        "site": "Chess.com",
+        "date": "2023.03.18",
+        "round": "-",
+        "white": "Luemro",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f4f5",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f4f5",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-16-41",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "4r3/pp3ppk/2pbq3/3p4/3P4/6Pb/PPP1NP1P/R5K1 w - - 0 21",
+      "move": "e2f4",
+      "san": "Nf4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 16,
+        "event": "(exchange conservative O-O) nelson2127 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.13",
+        "round": "-",
+        "white": "nelson2127",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2f4",
+          "score": 36,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2f4",
+          "score": 36,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-17-41",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "3rbr1k/pp2q1pp/3b1n2/3pNp2/2PPp1BB/1P6/P5PP/R2Q1RK1 w - - 0 21",
+      "move": "g4f5",
+      "san": "Bxf5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 17,
+        "event": "[d4] Allowing Ne5, symmetrical stonewall, LSB maneuver  Luemro (702)",
+        "site": "Chess.com",
+        "date": "2023.03.18",
+        "round": "-",
+        "white": "Luemro",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g4f5",
+          "score": 21,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g4f5",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-11-14",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bqk2r/ppp3pp/2nbpn2/3pNp2/3P1P2/3BP3/PPP3PP/RNBQ1RK1 b kq - 5 7",
+      "move": "c6e5",
+      "san": "Nxe5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 11,
+        "event": "Symmetrical stonewall — DustinDreams (625)",
+        "site": "Chess.com",
+        "date": "2023.03.12",
+        "round": "-",
+        "white": "wonestall",
+        "black": "DustinDreams"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6e5",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6e5",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-181-31",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b1Q3/1pp2ppk/pbp2q2/6p1/3P4/5N2/PP3PPP/RN4K1 w - - 2 16",
+      "move": "b1c3",
+      "san": "Nc3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 181,
+        "event": "Ruy Lopez: Morphy Defense, Neo-Arkhangelsk Variation",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "NegoTigas",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b1c3",
+          "score": 45,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b1c3",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-181-28",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bq2k1/1pp2pp1/pbp2P2/6p1/3P4/5N2/PP3PPP/RN2Q1K1 b - - 0 14",
+      "move": "d8f6",
+      "san": "Qxf6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 181,
+        "event": "Ruy Lopez: Morphy Defense, Neo-Arkhangelsk Variation",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "NegoTigas",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d8f6",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d8f6",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-18-13",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnbqkb1r/pp3ppp/4pn2/4N1B1/3pp3/2N5/PPP2PPP/R2QKB1R w KQkq - 0 7",
+      "move": "c3e4",
+      "san": "Nxe4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 18,
+        "event": "(2 knights French) Dessolator9 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.13",
+        "round": "",
+        "white": "Dessolator9",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3e4",
+          "score": 20,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3e4",
+          "score": 20,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-11-18",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bqk2r/ppp3pp/3Pp3/3p1p2/3P2n1/3BP3/PPP3PP/RNBQ1RK1 b kq - 0 9",
+      "move": "g4e3",
+      "san": "Nxe3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 11,
+        "event": "Symmetrical stonewall — DustinDreams (625)",
+        "site": "Chess.com",
+        "date": "2023.03.12",
+        "round": "-",
+        "white": "wonestall",
+        "black": "DustinDreams"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g4e3",
+          "score": 32,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g4e3",
+          "score": 32,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-2-18",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnb1kb1r/pp4pp/2p1pn2/3p4/3PP1q1/2N2N2/PPPK3P/R1BQ1BR1 b kq - 1 9",
+      "move": "f6e4",
+      "san": "Nxe4+",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 2,
+        "event": "[d4] allowing early e4 kocurek0 (420)",
+        "site": "Chess.com",
+        "date": "2023.03.11",
+        "round": "-",
+        "white": "kocurek0",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6e4",
+          "score": 34,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6e4",
+          "score": 34,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-18-17",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnb1kb1r/pp3ppp/4pn2/4q1B1/3pN3/2P5/PP3PPP/R2QKB1R w KQkq - 0 9",
+      "move": "c3d4",
+      "san": "cxd4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 18,
+        "event": "(2 knights French) Dessolator9 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.13",
+        "round": "",
+        "white": "Dessolator9",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3d4",
+          "score": 16,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3d4",
+          "score": 16,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-181-32",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b1Q3/1pp2ppk/pbp2q2/6p1/3P4/2N2N2/PP3PPP/R5K1 b - - 3 16",
+      "move": "g5g4",
+      "san": "g4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 181,
+        "event": "Ruy Lopez: Morphy Defense, Neo-Arkhangelsk Variation",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "NegoTigas",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g5g4",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g5g4",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-2-27",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b1kb1r/pp4pp/n1p1p3/2Pp4/7N/2NK4/PPP2q1P/R1BQ1BR1 w kq - 1 14",
+      "move": "h4g2",
+      "san": "Ng2",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 2,
+        "event": "[d4] allowing early e4 kocurek0 (420)",
+        "site": "Chess.com",
+        "date": "2023.03.11",
+        "round": "-",
+        "white": "kocurek0",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h4g2",
+          "score": 24,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h4g2",
+          "score": 24,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-181-40",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r1b4Q/1pp2pp1/pbp3k1/6N1/3P2p1/8/PP3PPP/R5K1 b - - 0 20",
+      "move": "g6g5",
+      "san": "Kxg5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 181,
+        "event": "Ruy Lopez: Morphy Defense, Neo-Arkhangelsk Variation",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "NegoTigas",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g6g5",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g6g5",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-23",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r2q1rk1/p3ppbp/2n2np1/1p1p1b2/2pP1P2/2P1PN1P/PPB3P1/RN1QBRK1 w - - 1 12",
+      "move": "f3e5",
+      "san": "Ne5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f3e5",
+          "score": 36,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f3e5",
+          "score": 36,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-18-23",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnb1k2r/pp3ppp/4p3/3n4/1b1Pq3/4B3/PP2KPPP/R2Q1B1R w kq - 4 12",
+      "move": "f2f3",
+      "san": "f3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 18,
+        "event": "(2 knights French) Dessolator9 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.13",
+        "round": "",
+        "white": "Dessolator9",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f2f3",
+          "score": 20,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f2f3",
+          "score": 20,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-20-17",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnbqk2r/pp5p/2pb1np1/3p1p2/7N/3B1Q2/PPPP1PPP/RNB1K2R w KQkq - 2 9",
+      "move": "h4f5",
+      "san": "Nxf5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 20,
+        "event": "[e4] ... Bc4 — muppetpumper (841)",
+        "site": "Chess.com",
+        "date": "2023.03.20",
+        "round": "-",
+        "white": "muppetpumper",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h4f5",
+          "score": 24,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h4f5",
+          "score": 24,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-181-43",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r1b5/1pp2pQ1/pbp5/5k2/3P2p1/8/PP3PPP/R5K1 w - - 1 22",
+      "move": "g7e5",
+      "san": "Qe5+",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 181,
+        "event": "Ruy Lopez: Morphy Defense, Neo-Arkhangelsk Variation",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "NegoTigas",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g7e5",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g7e5",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-34",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r4rk1/2q2pbp/2n1pnp1/p2pN3/1ppPPPPB/2P4P/PPQN4/R4RK1 b - - 0 17",
+      "move": "a5a4",
+      "san": "a4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a5a4",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a5a4",
+          "score": 11,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-18-7",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 2 4",
+      "move": "d2d4",
+      "san": "d4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 18,
+        "event": "(2 knights French) Dessolator9 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.13",
+        "round": "",
+        "white": "Dessolator9",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d2d4",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d2d4",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-35",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r4rk1/2q2pbp/2n1pnp1/3pN3/pppPPPPB/2P4P/PPQN4/R4RK1 w - - 0 18",
+      "move": "a2a3",
+      "san": "a3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a2a3",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a2a3",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-20-27",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rn3rk1/pp2q2p/2pb4/3p1Q2/4n3/8/PPPP1PPP/RNBKR3 w - - 5 14",
+      "move": "d2d3",
+      "san": "d3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 20,
+        "event": "[e4] ... Bc4 — muppetpumper (841)",
+        "site": "Chess.com",
+        "date": "2023.03.20",
+        "round": "-",
+        "white": "muppetpumper",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d2d3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d2d3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-182-12",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bqkb1r/pppp1ppp/2n5/3nP3/2Bp4/2P2N2/PP3PPP/RNBQK2R b KQkq - 2 6",
+      "move": "d5e7",
+      "san": "Nde7",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 182,
+        "event": "Ponziani Opening: Jaenisch Counterattack",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "lehormahd",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d5e7",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d5e7",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-19-37",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "2kr2r1/p1pq1Q2/1p2pB2/n2pPn2/P2P4/2P5/2P2PPP/R4RK1 w - - 1 19",
+      "move": "f6d8",
+      "san": "Bxd8",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 19,
+        "event": "(Winawer advanced) martinlop64 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.13",
+        "round": "-",
+        "white": "martinlop64",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6d8",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6d8",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-23-19",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnb2rk1/pp2q1pp/2p2n2/3p1p2/3P4/2NBPN2/PP3PPP/R2QK2R w KQ - 3 10",
+      "move": "d3f5",
+      "san": "Bxf5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 23,
+        "event": "[d4] QGD, exchanging LSB to keep knight idea — Jessekoi (855)",
+        "site": "Chess.com",
+        "date": "2023.03.20",
+        "round": "-",
+        "white": "Jessekoi",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d3f5",
+          "score": 28,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d3f5",
+          "score": 28,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-38",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r4rk1/2q2pbp/2n1pnp1/3pN3/p1pPPPPB/P1P4P/2QN4/R4RK1 b - - 0 19",
+      "move": "f8b8",
+      "san": "Rfb8",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f8b8",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f8b8",
+          "score": 19,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-182-13",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bqkb1r/ppppnppp/2n5/4P3/2Bp4/2P2N2/PP3PPP/RNBQK2R w KQkq - 3 7",
+      "move": "c3d4",
+      "san": "cxd4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 182,
+        "event": "Ponziani Opening: Jaenisch Counterattack",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "lehormahd",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3d4",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3d4",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-2-17",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r3kbnr/pp1b1ppp/2n1p3/2ppP3/3P4/2qBBN2/P2N1PPP/R2QK2R w KQkq - 0 9",
+      "move": "e1g1",
+      "san": "O-O",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 2,
+        "event": "(advanced) hyio - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.12",
+        "round": "-",
+        "white": "hyio",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e1g1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e1g1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-28-17",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnbq1rk1/ppp3pp/3b4/3p1p2/3Pn3/3B1N2/PPPN1PPP/R1BQR1K1 w - - 8 9",
+      "move": "d2e4",
+      "san": "Nxe4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 28,
+        "event": "[e4] French exchange — GFST (999)",
+        "site": "Chess.com",
+        "date": "2023.03.22",
+        "round": "-",
+        "white": "GFST",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d2e4",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d2e4",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-182-16",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bqkb1r/ppp1nppp/2np4/4P1N1/2BP4/8/PP3PPP/RNBQK2R b KQkq - 1 8",
+      "move": "c6b8",
+      "san": "Nb8",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 182,
+        "event": "Ponziani Opening: Jaenisch Counterattack",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "lehormahd",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6b8",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6b8",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-22-23",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r3k2r/pp1b1ppp/1qn1p3/3pP3/1b1n4/1PN2N2/PB1QBPPP/R3K2R w KQkq - 0 12",
+      "move": "a2a3",
+      "san": "a3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 22,
+        "event": "(advanced) micoponj - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.15",
+        "round": "-",
+        "white": "micoponj",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a2a3",
+          "score": 14,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a2a3",
+          "score": 14,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-42",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "rr4k1/5pbp/2q1pnp1/3pP3/p1pP1PPB/P1P4P/2QN4/R4RK1 b - - 0 21",
+      "move": "f6d7",
+      "san": "Nd7",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6d7",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6d7",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-182-69",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "k2r4/pp2N3/2n5/4Q3/8/8/PP3PPP/6K1 w - - 3 35",
+      "move": "e7c6",
+      "san": "Nxc6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 182,
+        "event": "Ponziani Opening: Jaenisch Counterattack",
+        "site": "Chess.com",
+        "date": "2021.02.20",
+        "round": "-",
+        "white": "lehormahd",
+        "black": "VBKN"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e7c6",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e7c6",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-50",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r5k1/3n1p1p/2q1p1p1/3pPP2/pPpP2P1/1rP4P/2QN4/R4RK1 b - - 0 25",
+      "move": "d7b6",
+      "san": "Nb6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d7b6",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d7b6",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-36-25",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b2rk1/pp1n2pp/2pq4/3p1p2/3Pn2N/2N3P1/PPP1QPBP/2KR3R w - - 2 13",
+      "move": "f2f3",
+      "san": "f3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 36,
+        "event": "[e4] exchange, early Qe2+ — Eg_alex (1178)",
+        "site": "Chess.com",
+        "date": "2023.03.27",
+        "round": "-",
+        "white": "Eg_alex",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f2f3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f2f3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-24-19",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnb2rk1/pp3p1p/1qpb1p2/3pN3/3P1P2/2N5/PPP3PP/R2QKB1R w KQ - 0 10",
+      "move": "e5d3",
+      "san": "Nd3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 24,
+        "event": "(exchange conservative O-O) Mohamadkorosh - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.15",
+        "round": "-",
+        "white": "Mohamadkorosh",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e5d3",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e5d3",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-37-49",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "2r2rk1/p5pp/1pQ2n2/3p1b2/3P1p1q/3NbP1P/PP2B3/1K1R3R w - - 2 25",
+      "move": "c6d5",
+      "san": "Qxd5+",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 37,
+        "event": "[c3] — getting the perfect set up 5aad10 (1174)",
+        "site": "Chess.com",
+        "date": "2023.03.27",
+        "round": "-",
+        "white": "5aad10",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6d5",
+          "score": 54,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6d5",
+          "score": 54,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-55",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r6k/5p1p/1nq1p3/3pPP2/pPpP3P/1rP5/2QN4/R4RK1 w - - 1 28",
+      "move": "g1h2",
+      "san": "Kh2",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g1h2",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g1h2",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-18",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r1bqk1nr/pp2pp1p/3p2p1/3Pb3/4P3/2NB4/PP3PPP/R1BQK2R b KQkq - 1 9",
+      "move": "e7e6",
+      "san": "e6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e7e6",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e7e6",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-24-27",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rn2r1k1/pp3p1p/2pb1p2/3p4/3q1P2/2Nb4/PPPQB1PP/2KR3R w - - 0 14",
+      "move": "e2d3",
+      "san": "Bxd3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 24,
+        "event": "(exchange conservative O-O) Mohamadkorosh - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.15",
+        "round": "-",
+        "white": "Mohamadkorosh",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2d3",
+          "score": 6,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2d3",
+          "score": 6,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-38-21",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r1b2rk1/pp1nq1pp/2pb1n2/3ppp2/8/1PN1PN1P/PBPPBPP1/R2QK2R w KQ - 0 11",
+      "move": "f3g5",
+      "san": "Ng5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 38,
+        "event": "[e3] —Nd7 to stop Ne5. e5. VladOlen (1153)",
+        "site": "Chess.com",
+        "date": "2023.03.27",
+        "round": "-",
+        "white": "VladOlen",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f3g5",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f3g5",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-25-17",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnbq1rk1/ppp2pp1/3b1n1p/8/2BP4/2N2N2/PP3PPP/R1BQ1RK1 w - - 0 9",
+      "move": "c3d5",
+      "san": "Nd5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 25,
+        "event": "(exchange O-O opposite bishop end game) Jeremchess76 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.15",
+        "round": "-",
+        "white": "Jeremchess76",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3d5",
+          "score": 30,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3d5",
+          "score": 30,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-56",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r6k/5p1p/1nq1p3/3pPP2/pPpP3P/1rP5/2QN3K/R4R2 b - - 2 28",
+      "move": "a8g8",
+      "san": "Rg8",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a8g8",
+          "score": 11,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a8g8",
+          "score": 11,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-27",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r1bqr1k1/pp2npbp/3pp1p1/3P2B1/4P3/2NB4/PP1Q1PPP/2R2RK1 w - - 8 14",
+      "move": "f1e1",
+      "san": "Rfe1",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f1e1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f1e1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-28",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1bqr1k1/pp2npbp/3pp1p1/3P2B1/4P3/2NB4/PP1Q1PPP/2R1R1K1 b - - 9 14",
+      "move": "d8b6",
+      "san": "Qb6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d8b6",
+          "score": 11,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d8b6",
+          "score": 11,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-58",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "6rk/5p1p/1nq1pP2/3pP3/pPpP3P/1rP5/2QN3K/R4R2 b - - 0 29",
+      "move": "c6e8",
+      "san": "Qe8",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6e8",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c6e8",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-38-25",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b2rk1/pp1nq1pp/2pb4/3pp3/4p3/1PN1P2P/PBPPBPP1/R2QK2R w KQ - 0 13",
+      "move": "f2f4",
+      "san": "f4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 38,
+        "event": "[e3] —Nd7 to stop Ne5. e5. VladOlen (1153)",
+        "site": "Chess.com",
+        "date": "2023.03.27",
+        "round": "-",
+        "white": "VladOlen",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f2f4",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f2f4",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-26-25",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r3k2r/1ppqn2p/p1nb1p2/1Q1p1bp1/3P4/1NP2N2/PP2BPPP/R1B2RK1 w kq - 0 13",
+      "move": "b5b7",
+      "san": "Qxb7",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 26,
+        "event": "(exchange aggressive no castle) kiwikiwiz - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.15",
+        "round": "-",
+        "white": "kiwikiwiz",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b5b7",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b5b7",
+          "score": 12,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-67",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "7k/3n1p1p/4pP1q/3pP1R1/pPpP3P/1rP4K/2QN4/8 w - - 5 34",
+      "move": "h3g4",
+      "san": "Kg4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h3g4",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h3g4",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-29",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b1r1k1/pp2npbp/1q1pp1p1/3P2B1/4P3/2NB4/PP1Q1PPP/2R1R1K1 w - - 10 15",
+      "move": "h2h3",
+      "san": "h3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h2h3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h2h3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-4-11",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnbqk1nr/pp2b1pp/2p1p3/2Pp1pB1/3P4/5N2/PP2PPPP/RN1QKB1R w KQkq - 2 6",
+      "move": "d1a4",
+      "san": "Qa4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 4,
+        "event": "[d4] opponent blunders piece — pucxii (401)",
+        "site": "Chess.com",
+        "date": "2023.03.11",
+        "round": "-",
+        "white": "pucxii",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d1a4",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d1a4",
+          "score": 9,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-26-41",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "7r/2pkn3/1rnb1p2/3p4/1P1P2bp/2P2N2/P3BPP1/R1B2RK1 w - - 0 21",
+      "move": "c1f4",
+      "san": "Bf4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 26,
+        "event": "(exchange aggressive no castle) kiwikiwiz - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.15",
+        "round": "-",
+        "white": "kiwikiwiz",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1f4",
+          "score": 37,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1f4",
+          "score": 37,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-44-29",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r3brk1/pp4pp/2pbp2q/3pNp2/3P1P2/4P3/PPP1Q1PP/2KR1B1R w - - 2 15",
+      "move": "h2h4",
+      "san": "h4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 44,
+        "event": "[d4] London Bxf6 (knight) LSB maneuver — enchevdee (1371)",
+        "site": "Chess.com",
+        "date": "2023.03.30",
+        "round": "-",
+        "white": "enchevdee",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h2h4",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "h2h4",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-68",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "7k/3n1p1p/4pP1q/3pP1R1/pPpP2KP/1rP5/2QN4/8 b - - 6 34",
+      "move": "d7f8",
+      "san": "Nf8",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d7f8",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d7f8",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-31",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r3r1k1/pp1bnpbp/1q1pp1p1/3P2B1/4P3/2NB3P/PP1Q1PP1/2R1R1K1 w - - 1 16",
+      "move": "a2a4",
+      "san": "a4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a2a4",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a2a4",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-45-19",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rn1qbrk1/pp4pp/2pbpn2/3pNp2/3P1P2/2PBP3/PP1N2PP/R1BQ1RK1 w - - 3 10",
+      "move": "f1f3",
+      "san": "Rf3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 45,
+        "event": "[d4] vs stonewall, LSB maneuver — RJWBrouwer (1310)",
+        "site": "Chess.com",
+        "date": "2023.03.31",
+        "round": "-",
+        "white": "RJWBrouwer",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f1f3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f1f3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-27-25",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rnb1r1k1/ppp2p2/5p1p/8/1bBq4/8/PP1NNPPP/R2QK2R w KQ - 0 13",
+      "move": "e1g1",
+      "san": "O-O",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 27,
+        "event": "(exchange 4. c4) Dom910 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.16",
+        "round": "-",
+        "white": "Dom910",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e1g1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e1g1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-32",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r3r1k1/pp1bnpbp/1q1pp1p1/3P2B1/P3P3/2NB3P/1P1Q1PP1/2R1R1K1 b - - 0 16",
+      "move": "f7f6",
+      "san": "f6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f7f6",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f7f6",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-28-21",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r3kbnr/1p1b1ppp/p3p3/3pP3/3q4/2NB4/PP3PPP/R1BQ1RK1 w kq - 0 11",
+      "move": "c1e3",
+      "san": "Be3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 28,
+        "event": "(advanced) Zat001ch1e - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.16",
+        "round": "-",
+        "white": "Zat001ch1e",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1e3",
+          "score": 41,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1e3",
+          "score": 41,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-110-70",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "5n1k/5p1p/4pP1q/3pP1RP/pPpP2K1/1rP5/2QN4/8 b - - 0 35",
+      "move": "b3a3",
+      "san": "Ra3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 110,
+        "event": "vs Grundfelt DSB maneuver g4 push e4 push  jonvon640 (2030)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "jonvon640"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b3a3",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b3a3",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-111-65",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "6k1/q6p/4p1p1/1P1pP1b1/2pPp1P1/2B1P2P/1P2K3/3Q4 w - - 1 33",
+      "move": "d1c2",
+      "san": "Qc2",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 111,
+        "event": "vs Symmetrical SW DSB maneuver g4 push frank0288 (2112)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "frank0288"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d1c2",
+          "score": 7,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "d1c2",
+          "score": 7,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-6-25",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rn3rk1/pp2q1pp/2pb4/3p4/3Pp1b1/2N1P1B1/PPQN1PPP/R3K2R w KQ - 4 13",
+      "move": "f2f3",
+      "san": "f3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 6,
+        "event": "[d4] QGD > French Exchange — RQB9921 (509)",
+        "site": "Chess.com",
+        "date": "2023.03.11",
+        "round": "-",
+        "white": "RQB9921",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f2f3",
+          "score": 14,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f2f3",
+          "score": 14,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-34",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r3r1k1/pp1bn1bp/1q1pppp1/3P4/P3P3/2NBB2P/1P1Q1PP1/2R1R1K1 b - - 1 17",
+      "move": "b6c7",
+      "san": "Qc7",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b6c7",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b6c7",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-6-31",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "rn3rk1/pp4pp/2pb4/3p1b2/3P4/4qPB1/PPQNN2P/R3K2R w KQ - 2 16",
+      "move": "c2c1",
+      "san": "Qc1",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 6,
+        "event": "[d4] QGD > French Exchange — RQB9921 (509)",
+        "site": "Chess.com",
+        "date": "2023.03.11",
+        "round": "-",
+        "white": "RQB9921",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c2c1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c2c1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-28-25",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "r3kb1r/1p1b1ppp/p3pn2/3pq3/8/2NBB3/PP3PPP/R2QR1K1 w kq - 2 13",
+      "move": "c3e2",
+      "san": "Ne2",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 28,
+        "event": "(advanced) Zat001ch1e - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.16",
+        "round": "-",
+        "white": "Zat001ch1e",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3e2",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3e2",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-111-67",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "6k1/5q1p/4p1p1/1P1pP1b1/2pPp1P1/2B1P2P/1PQ1K3/8 w - - 3 34",
+      "move": "e2d1",
+      "san": "Kd1",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 111,
+        "event": "vs Symmetrical SW DSB maneuver g4 push frank0288 (2112)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "frank0288"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2d1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e2d1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-52",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "1q4k1/pp1b3p/3p1Bp1/8/P7/3B3P/1P3PP1/4Q1K1 b - - 0 26",
+      "move": "b7b6",
+      "san": "b6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b7b6",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b7b6",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-30-59",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "6k1/Bp3p1p/4p1p1/3p4/r3nP2/7P/PP4P1/5RK1 w - - 1 30",
+      "move": "a7d4",
+      "san": "Bd4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 30,
+        "event": "(2. Nf3) hishamm9 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.16",
+        "round": "-",
+        "white": "hishamm9",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a7d4",
+          "score": 28,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a7d4",
+          "score": 28,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-6-43",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "rn4k1/pp4pp/2pb4/3p4/3P4/3b1P2/PP2rB1P/R3K2R w - - 2 22",
+      "move": "e1d1",
+      "san": "Kd1",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 6,
+        "event": "[d4] QGD > French Exchange — RQB9921 (509)",
+        "site": "Chess.com",
+        "date": "2023.03.11",
+        "round": "-",
+        "white": "RQB9921",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e1d1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e1d1",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-55",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "5qk1/p2bQ2p/1p1p1Bp1/8/P7/3B3P/1P3PP1/6K1 w - - 2 28",
+      "move": "e7d7",
+      "san": "Qxd7",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e7d7",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e7d7",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-111-69",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "6k1/5q1p/4p1p1/1P1pP3/2pPp1P1/2B1b2P/1PQ5/3K4 w - - 0 35",
+      "move": "b5b6",
+      "san": "b6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 111,
+        "event": "vs Symmetrical SW DSB maneuver g4 push frank0288 (2112)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "frank0288"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b5b6",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b5b6",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-71-72",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "4n3/5k1p/1p3p2/p2p1p1P/3P1P2/PP1P1P2/3K4/2R3rB b - - 2 36",
+      "move": "g1g3",
+      "san": "Rg3",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 71,
+        "event": "[e4] exchange 7. Qe2+ — tigrashka2023 (1589)",
+        "site": "Chess.com",
+        "date": "2023.04.13",
+        "round": "-",
+        "white": "tigrashka2023",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g1g3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g1g3",
+          "score": 5,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-33-55",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "1k4r1/p1p1n3/Pp3p1r/1P1p1B2/3P3p/2P1q3/2Q2RP1/5RK1 w - - 2 28",
+      "move": "c3c4",
+      "san": "c4",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 33,
+        "event": "(exchange aggressive O-O-O) spadi1969 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.17",
+        "round": "-",
+        "white": "spadi1969",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3c4",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c3c4",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-190-60",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "5k2/Q6p/1p1p1qp1/8/P1B5/7P/1P3PP1/6K1 b - - 0 30",
+      "move": "f6b2",
+      "san": "Qxb2",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 190,
+        "event": "Sicilian Defense: Old Sicilian",
+        "site": "Chess.com",
+        "date": "2021.02.28",
+        "round": "-",
+        "white": "VBKN",
+        "black": "1874Jerome1874"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6b2",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "f6b2",
+          "score": 4,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "french-defense-pgn-35-31",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r1b1r1k1/2q2pp1/2pb1n1p/p1np4/1p3P2/P1NP3P/BPP1NQP1/R1B2R1K w - - 0 16",
+      "move": "c1d2",
+      "san": "Bd2",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/french-defense.pgn",
+        "gameIndex": 35,
+        "event": "(exchange conservative O-O) miks121236 - sterkurstrakur",
+        "site": "Chess.com",
+        "date": "2023.01.17",
+        "round": "-",
+        "white": "miks121236",
+        "black": "sterkurstrakur"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1d2",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "c1d2",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-111-78",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "8/4Q2p/1q2p1pk/3pP3/2pPp1P1/2B1b2P/1P2K3/8 b - - 5 39",
+      "move": "e3g5",
+      "san": "Bg5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 111,
+        "event": "vs Symmetrical SW DSB maneuver g4 push frank0288 (2112)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "frank0288"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e3g5",
+          "score": 36,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "e3g5",
+          "score": 36,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-black-pgn-76-41",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r3br1k/1pb3qp/p1p1p3/2PpPpp1/PP1P4/R3P2P/3NQRPK/2B5 w - - 5 21",
+      "move": "b4b5",
+      "san": "b5",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-black.pgn",
+        "gameIndex": 76,
+        "event": "[f4] vs SW. SW knight for LSB trade. g5. LSB maneuver Famous_Musonda (1657)",
+        "site": "Chess.com",
+        "date": "2023.04.15",
+        "round": "-",
+        "white": "Famous_Musonda",
+        "black": "wonestall"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b4b5",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "b4b5",
+          "score": 10,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "building-habits-original-pgn-241-46",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "??",
+      "fen": "r5k1/2q1bppp/3p1n2/4p3/2pPP3/2P1B1NP/r4PP1/1Q1RR1K1 b - - 1 23",
+      "move": "a2a1",
+      "san": "Ra1",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/building-habits-original.pgn",
+        "gameIndex": 241,
+        "event": "Three Knights Opening",
+        "site": "Chess.com",
+        "date": "2021.03.07",
+        "round": "-",
+        "white": "VBKN",
+        "black": "slampky"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a2a1",
+          "score": 52,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "a2a1",
+          "score": 52,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    },
+    {
+      "id": "stonewall-white-pgn-111-76",
+      "status": "unreviewed",
+      "verdict": "candidate-negative",
+      "annotation": "?",
+      "fen": "8/4Q1kp/1q2p1p1/3pP3/2pPp1P1/2B1b2P/1P6/3K4 b - - 3 38",
+      "move": "g7h6",
+      "san": "Kh6",
+      "source": {
+        "file": "https://raw.githubusercontent.com/Dash1971/chessbrah-speedrun-PGNs-for-EnCroissant/main/pgn/stonewall-white.pgn",
+        "gameIndex": 111,
+        "event": "vs Symmetrical SW DSB maneuver g4 push frank0288 (2112)",
+        "site": "Chess.com",
+        "date": "2023.04.27",
+        "round": "-",
+        "white": "wonestall",
+        "black": "frank0288"
+      },
+      "depths": [
+        {
+          "depth": 12,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g7h6",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        },
+        {
+          "depth": 15,
+          "predictedBrilliant": false,
+          "confidence": 0,
+          "move": "g7h6",
+          "score": 8,
+          "analyzedMoves": 1,
+          "failedMoves": 0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "observed": 108,
+    "usable": 108,
+    "failed": 0,
+    "negatives": 100,
+    "negativeFalsePositives": 0,
+    "negativeFalsePositiveRate": 0,
+    "provisionalPositives": 8,
+    "provisionalPositiveDetected": 4,
+    "provisionalPositiveDetectionRate": 0.5,
+    "depthStable": 106,
+    "warning": "This is not final accuracy because the review sample is unreviewed and has only 8 positive candidates, not 100 expert-approved positives."
+  }
+}

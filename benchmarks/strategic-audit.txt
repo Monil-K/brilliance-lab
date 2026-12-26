@@ -1,0 +1,4056 @@
+CASE 000Sa
+{
+  "fen": "2Q2bk1/5p1p/p5p1/2p3P1/4B3/7P/qPr2P2/2K4R w - - 0 33",
+  "candidateMove": "e4c2",
+  "best": {
+    "centipawns": 427,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e4c2",
+      "a2a1",
+      "c2b1",
+      "a1a4",
+      "c8c7",
+      "h7h5",
+      "h1d1",
+      "a6a5",
+      "d1d8",
+      "a4c4",
+      "b1c2",
+      "c4f1",
+      "d8d1",
+      "f1h3",
+      "d1e1"
+    ],
+    "bestMove": "e4c2"
+  },
+  "played": {
+    "centipawns": 427,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e4c2",
+      "a2a1",
+      "c2b1",
+      "a1a4",
+      "c8c7",
+      "h7h5",
+      "h1d1",
+      "a6a5",
+      "d1d8",
+      "a4c4",
+      "b1c2",
+      "c4f1",
+      "d8d1",
+      "f1h3",
+      "d1e1"
+    ],
+    "bestMove": "e4c2"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Goal detected: win decisive material"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "e4c2",
+        "bestScore": 427,
+        "playedScore": 427
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": "win decisive material",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 5 material points"
+        ]
+      },
+      "goal": {
+        "type": "win decisive material",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 5 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "e4c2",
+          "a2a1",
+          "c2b1",
+          "a1a4",
+          "c8c7",
+          "h7h5",
+          "h1d1",
+          "a6a5",
+          "d1d8",
+          "a4c4",
+          "b1c2",
+          "c4f1",
+          "d8d1",
+          "f1h3",
+          "d1e1"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: win decisive material"
+        ]
+      }
+    }
+  }
+}
+CASE 000aY
+{
+  "fen": "r4rk1/pp2Bppp/2n1b3/q1pp4/8/P1Q2NP1/1PP1PP1P/2KR3R b - - 1 15",
+  "candidateMove": "a5c3",
+  "best": {
+    "centipawns": 469,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "a5c3",
+      "b2c3",
+      "c6e7",
+      "h1e1",
+      "h7h6",
+      "f3e5",
+      "b7b6",
+      "e5d3",
+      "g7g5",
+      "e2e4",
+      "d5e4",
+      "e1e4",
+      "f8d8",
+      "e4e1",
+      "e7c6"
+    ],
+    "bestMove": "a5c3"
+  },
+  "played": {
+    "centipawns": 469,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "a5c3",
+      "b2c3",
+      "c6e7",
+      "h1e1",
+      "h7h6",
+      "f3e5",
+      "b7b6",
+      "e5d3",
+      "g7g5",
+      "e2e4",
+      "d5e4",
+      "e1e4",
+      "f8d8",
+      "e4e1",
+      "e7c6"
+    ],
+    "bestMove": "a5c3"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 45,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Builds a stronger attack around the enemy king",
+        "Removes a defender with tempo, a deflection-style tactical motif",
+        "Motif detected: king-pressure lift",
+        "Motif detected: deflection or removing defender",
+        "Goal detected: win decisive material"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "a5c3",
+        "bestScore": 469,
+        "playedScore": 469
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "king-pressure lift",
+          "deflection or removing defender"
+        ],
+        "goal": "win decisive material",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 9 material points"
+        ]
+      },
+      "goal": {
+        "type": "win decisive material",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 9 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "a5c3",
+          "b2c3",
+          "c6e7",
+          "h1e1",
+          "h7h6",
+          "f3e5",
+          "b7b6",
+          "e5d3",
+          "g7g5",
+          "e2e4",
+          "d5e4",
+          "e1e4",
+          "f8d8",
+          "e4e1",
+          "e7c6"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 45,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Builds a stronger attack around the enemy king",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Motif detected: king-pressure lift",
+          "Motif detected: deflection or removing defender",
+          "Goal detected: win decisive material"
+        ]
+      }
+    }
+  }
+}
+CASE 00143
+{
+  "fen": "r4rk1/5ppp/1np2q2/p1b5/2p1B3/P7/1P3PPP/R1BQ1RK1 w - - 2 18",
+  "candidateMove": "d1h5",
+  "best": {
+    "centipawns": 363,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d1h5",
+      "h7h6",
+      "h5c5",
+      "a8e8",
+      "e4f3",
+      "e8b8",
+      "c5c6",
+      "f6c6",
+      "f3c6",
+      "c4c3",
+      "b2c3"
+    ],
+    "bestMove": "d1h5"
+  },
+  "played": {
+    "centipawns": 363,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d1h5",
+      "h7h6",
+      "h5c5",
+      "a8e8",
+      "e4f3",
+      "e8b8",
+      "c5c6",
+      "f6c6",
+      "f3c6",
+      "c4c3",
+      "b2c3"
+    ],
+    "bestMove": "d1h5"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 50,
+      "label": "Great",
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Uses a difficult quiet move rather than an obvious capture or check",
+        "Creates multiple threats or overloads an important defender"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "d1h5",
+        "bestScore": 363,
+        "playedScore": 363
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "d1h5",
+          "h7h6",
+          "h5c5",
+          "a8e8",
+          "e4f3",
+          "e8b8",
+          "c5c6",
+          "f6c6",
+          "f3c6",
+          "c4c3",
+          "b2c3"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 50,
+        "label": "Great",
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check",
+          "Creates multiple threats or overloads an important defender"
+        ]
+      }
+    }
+  }
+}
+CASE 0017R
+{
+  "fen": "r2qk2r/pp2ppbp/1n1p2p1/3P4/2n5/2NBBP1P/PP3P2/R2QK2R w KQkq - 0 13",
+  "candidateMove": "d3c4",
+  "best": {
+    "centipawns": 316,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d3c4",
+      "e8g8",
+      "c4b3",
+      "e7e6",
+      "d5e6",
+      "f7e6",
+      "d1e2",
+      "g8h8",
+      "a1d1",
+      "d6d5",
+      "e3c1",
+      "d5d4"
+    ],
+    "bestMove": "d3c4"
+  },
+  "played": {
+    "centipawns": 316,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d3c4",
+      "e8g8",
+      "c4b3",
+      "e7e6",
+      "d5e6",
+      "f7e6",
+      "d1e2",
+      "g8h8",
+      "a1d1",
+      "d6d5",
+      "e3c1",
+      "d5d4"
+    ],
+    "bestMove": "d3c4"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Goal detected: convert material advantage"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "d3c4",
+        "bestScore": 316,
+        "playedScore": 316
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": "convert material advantage",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "goal": {
+        "type": "convert material advantage",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "d3c4",
+          "e8g8",
+          "c4b3",
+          "e7e6",
+          "d5e6",
+          "f7e6",
+          "d1e2",
+          "g8h8",
+          "a1d1",
+          "d6d5",
+          "e3c1",
+          "d5d4"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: convert material advantage"
+        ]
+      }
+    }
+  }
+}
+CASE 0018S
+{
+  "fen": "2kr3r/p4p2/1p2p2p/1N1p2p1/3Q4/1P1P4/2q2PPP/5RK1 w - - 0 21",
+  "candidateMove": "d4a1",
+  "best": {
+    "centipawns": 334,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d4a1",
+      "c8d7",
+      "f1c1",
+      "c2c1",
+      "a1c1",
+      "d7e7",
+      "h2h3",
+      "a7a6",
+      "c1c7",
+      "d8d7",
+      "c7c3",
+      "a6b5",
+      "c3h8",
+      "d7d8",
+      "h8h6"
+    ],
+    "bestMove": "d4a1"
+  },
+  "played": {
+    "centipawns": 334,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d4a1",
+      "c8d7",
+      "f1c1",
+      "c2c1",
+      "a1c1",
+      "d7e7",
+      "h2h3",
+      "a7a6",
+      "c1c7",
+      "d8d7",
+      "c7c3",
+      "a6b5",
+      "c3h8",
+      "d7d8",
+      "h8h6"
+    ],
+    "bestMove": "d4a1"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 40,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Uses a difficult quiet move rather than an obvious capture or check"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "d4a1",
+        "bestScore": 334,
+        "playedScore": 334
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "d4a1",
+          "c8d7",
+          "f1c1",
+          "c2c1",
+          "a1c1",
+          "d7e7",
+          "h2h3",
+          "a7a6",
+          "c1c7",
+          "d8d7",
+          "c7c3",
+          "a6b5",
+          "c3h8",
+          "d7d8",
+          "h8h6"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 40,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check"
+        ]
+      }
+    }
+  }
+}
+CASE 001kG
+{
+  "fen": "rnbq3r/1p3kpp/p4n2/2b5/2pNP3/2N5/PPP3PP/R1BQ1RK1 w - - 2 12",
+  "candidateMove": "d1h5",
+  "best": {
+    "centipawns": 434,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d1h5",
+      "f7g8",
+      "h5c5",
+      "h7h6",
+      "e4e5",
+      "f6h5",
+      "e5e6",
+      "g8h7",
+      "c5f5",
+      "g7g6",
+      "f5f7",
+      "h5g7",
+      "c1e3",
+      "b8c6",
+      "d4c6",
+      "b7c6",
+      "e6e7"
+    ],
+    "bestMove": "d1h5"
+  },
+  "played": {
+    "centipawns": 434,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d1h5",
+      "f7g8",
+      "h5c5",
+      "h7h6",
+      "e4e5",
+      "f6h5",
+      "e5e6",
+      "g8h7",
+      "c5f5",
+      "g7g6",
+      "f5f7",
+      "h5g7",
+      "c1e3",
+      "b8c6",
+      "d4c6",
+      "b7c6",
+      "e6e7"
+    ],
+    "bestMove": "d1h5"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 57,
+      "label": "Great",
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Creates a forcing check",
+        "Builds a stronger attack around the enemy king",
+        "Creates multiple threats or overloads an important defender",
+        "Motif detected: forcing check"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "d1h5",
+        "bestScore": 434,
+        "playedScore": 434
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "forcing check"
+        ],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "d1h5",
+          "f7g8",
+          "h5c5",
+          "h7h6",
+          "e4e5",
+          "f6h5",
+          "e5e6",
+          "g8h7",
+          "c5f5",
+          "g7g6",
+          "f5f7",
+          "h5g7",
+          "c1e3",
+          "b8c6",
+          "d4c6",
+          "b7c6",
+          "e6e7"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 57,
+        "label": "Great",
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Builds a stronger attack around the enemy king",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: forcing check"
+        ]
+      }
+    }
+  }
+}
+CASE 001uD
+{
+  "fen": "6k1/1p4p1/1p3p1p/2r1p3/2n5/r3PN2/2RnNPPP/2R3K1 w - - 0 33",
+  "candidateMove": "f3d2",
+  "best": {
+    "centipawns": 256,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f3d2",
+      "c4d2",
+      "c2d2",
+      "c5c1",
+      "e2c1",
+      "b6b5",
+      "g1f1",
+      "a3c3",
+      "c1d3",
+      "e5e4",
+      "d3f4",
+      "b5b4",
+      "f1e2",
+      "c3c5",
+      "f2f3",
+      "e4f3",
+      "e2f3",
+      "b4b3",
+      "d2b2",
+      "g7g5"
+    ],
+    "bestMove": "f3d2"
+  },
+  "played": {
+    "centipawns": 256,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f3d2",
+      "c4d2",
+      "c2d2",
+      "c5c1",
+      "e2c1",
+      "b6b5",
+      "g1f1",
+      "a3c3",
+      "c1d3",
+      "e5e4",
+      "d3f4",
+      "b5b4",
+      "f1e2",
+      "c3c5",
+      "f2f3",
+      "e4f3",
+      "e2f3",
+      "b4b3",
+      "d2b2",
+      "g7g5"
+    ],
+    "bestMove": "f3d2"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Goal detected: convert material advantage"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "f3d2",
+        "bestScore": 256,
+        "playedScore": 256
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": "convert material advantage",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "goal": {
+        "type": "convert material advantage",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "f3d2",
+          "c4d2",
+          "c2d2",
+          "c5c1",
+          "e2c1",
+          "b6b5",
+          "g1f1",
+          "a3c3",
+          "c1d3",
+          "e5e4",
+          "d3f4",
+          "b5b4",
+          "f1e2",
+          "c3c5",
+          "f2f3",
+          "e4f3",
+          "e2f3",
+          "b4b3",
+          "d2b2",
+          "g7g5"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: convert material advantage"
+        ]
+      }
+    }
+  }
+}
+CASE 002LW
+{
+  "fen": "3r1rk1/1b3pp1/3p4/p3nPPQ/4P3/3q1BN1/8/2R2RK1 w - - 2 29",
+  "candidateMove": "f5f6",
+  "best": {
+    "centipawns": 164,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f5f6",
+      "d8c8",
+      "g3f5",
+      "e5f3",
+      "g1h1",
+      "d3e4",
+      "f5e7",
+      "e4e7",
+      "f6e7",
+      "f8e8",
+      "g5g6",
+      "f3e5",
+      "h1h2"
+    ],
+    "bestMove": "f5f6"
+  },
+  "played": {
+    "centipawns": 164,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f5f6",
+      "d8c8",
+      "g3f5",
+      "e5f3",
+      "g1h1",
+      "d3e4",
+      "f5e7",
+      "e4e7",
+      "f6e7",
+      "f8e8",
+      "g5g6",
+      "f3e5",
+      "h1h2"
+    ],
+    "bestMove": "f5f6"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 47,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "f5f6",
+        "bestScore": 164,
+        "playedScore": 164
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "f5f6",
+          "d8c8",
+          "g3f5",
+          "e5f3",
+          "g1h1",
+          "d3e4",
+          "f5e7",
+          "e4e7",
+          "f6e7",
+          "f8e8",
+          "g5g6",
+          "f3e5",
+          "h1h2"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [
+          {
+            "square": "f6",
+            "value": 1,
+            "piece": "p",
+            "moved": true
+          }
+        ],
+        "materialInvestment": 1,
+        "realized": false
+      },
+      "verdict": {
+        "score": 47,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play"
+        ]
+      }
+    }
+  }
+}
+CASE 002Tf
+{
+  "fen": "r3kbnr/ppp1qppp/2n5/1B1pP3/5B2/4PQ2/PPP2PPP/RN2K2R b KQkq - 2 7",
+  "candidateMove": "e7b4",
+  "best": {
+    "centipawns": 110,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e7b4",
+      "b1c3",
+      "b4b2",
+      "c3d5",
+      "e8c8",
+      "b5c6",
+      "b2a1",
+      "e1e2",
+      "a1b2",
+      "c6a4",
+      "b2a2",
+      "a4b3",
+      "a2a6",
+      "c2c4",
+      "g8e7"
+    ],
+    "bestMove": "e7b4"
+  },
+  "played": {
+    "centipawns": 110,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e7b4",
+      "b1c3",
+      "b4b2",
+      "c3d5",
+      "e8c8",
+      "b5c6",
+      "b2a1",
+      "e1e2",
+      "a1b2",
+      "c6a4",
+      "b2a2",
+      "a4b3",
+      "a2a6",
+      "c2c4",
+      "g8e7"
+    ],
+    "bestMove": "e7b4"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 57,
+      "label": "Great",
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Creates a forcing check",
+        "Builds a stronger attack around the enemy king",
+        "Creates multiple threats or overloads an important defender",
+        "Motif detected: forcing check",
+        "Motif detected: fork or multi-threat"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "e7b4",
+        "bestScore": 110,
+        "playedScore": 110
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "forcing check",
+          "fork or multi-threat"
+        ],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "e7b4",
+          "b1c3",
+          "b4b2",
+          "c3d5",
+          "e8c8",
+          "b5c6",
+          "b2a1",
+          "e1e2",
+          "a1b2",
+          "c6a4",
+          "b2a2",
+          "a4b3",
+          "a2a6",
+          "c2c4",
+          "g8e7"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 57,
+        "label": "Great",
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Builds a stronger attack around the enemy king",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: forcing check",
+          "Motif detected: fork or multi-threat"
+        ]
+      }
+    }
+  }
+}
+CASE 003aS
+{
+  "fen": "8/8/5k1p/6pP/1R4P1/1p2KP2/8/1r6 b - - 0 43",
+  "candidateMove": "b3b2",
+  "best": {
+    "centipawns": 291,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "b3b2",
+      "b4b6",
+      "f6e5",
+      "b6b5",
+      "e5d6",
+      "e3d2"
+    ],
+    "bestMove": "b3b2"
+  },
+  "played": {
+    "centipawns": 291,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "b3b2",
+      "b4b6",
+      "f6e5",
+      "b6b5",
+      "e5d6",
+      "e3d2"
+    ],
+    "bestMove": "b3b2"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 43,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "b3b2",
+        "bestScore": 291,
+        "playedScore": 291
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "b3b2",
+          "b4b6",
+          "f6e5",
+          "b6b5",
+          "e5d6",
+          "e3d2"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [
+          {
+            "square": "b2",
+            "value": 1,
+            "piece": "p",
+            "moved": true
+          }
+        ],
+        "materialInvestment": 1,
+        "realized": false
+      },
+      "verdict": {
+        "score": 43,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play"
+        ]
+      }
+    }
+  }
+}
+CASE 004BW
+{
+  "fen": "r1bk2r1/ppq2NQp/3bpn2/1Bpn4/5P2/1P6/PBPP2PP/RN2K2R b KQ - 0 13",
+  "candidateMove": "d8e7",
+  "best": {
+    "centipawns": 159,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d8e7",
+      "g7h6",
+      "d6f4",
+      "h6h4",
+      "g8g4",
+      "h4h3",
+      "e7f7",
+      "b1c3",
+      "f4e5",
+      "e1c1",
+      "f7g8",
+      "d1f1",
+      "d5f4",
+      "h3f3",
+      "g4g2",
+      "h1g1",
+      "g2g1",
+      "f1g1",
+      "f4g6"
+    ],
+    "bestMove": "d8e7"
+  },
+  "played": {
+    "centipawns": 159,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d8e7",
+      "g7h6",
+      "d6f4",
+      "h6h4",
+      "g8g4",
+      "h4h3",
+      "e7f7",
+      "b1c3",
+      "f4e5",
+      "e1c1",
+      "f7g8",
+      "d1f1",
+      "d5f4",
+      "h3f3",
+      "g4g2",
+      "h1g1",
+      "g2g1",
+      "f1g1",
+      "f4g6"
+    ],
+    "bestMove": "d8e7"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 40,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Uses a difficult quiet move rather than an obvious capture or check"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "d8e7",
+        "bestScore": 159,
+        "playedScore": 159
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "d8e7",
+          "g7h6",
+          "d6f4",
+          "h6h4",
+          "g8g4",
+          "h4h3",
+          "e7f7",
+          "b1c3",
+          "f4e5",
+          "e1c1",
+          "f7g8",
+          "d1f1",
+          "d5f4",
+          "h3f3",
+          "g4g2",
+          "h1g1",
+          "g2g1",
+          "f1g1",
+          "f4g6"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 40,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check"
+        ]
+      }
+    }
+  }
+}
+CASE 004Ud
+{
+  "fen": "r1bqk2r/p3nppp/3p4/1pp5/4P3/4Q3/PPP2PPP/2KR1B1R w kq - 0 12",
+  "candidateMove": "f1b5",
+  "best": {
+    "centipawns": -25,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f1b5",
+      "e8f8",
+      "e3f4",
+      "d6d5",
+      "e4d5",
+      "c8d7",
+      "b5d7",
+      "d8d7",
+      "d5d6",
+      "e7c6",
+      "f4c4",
+      "h7h5",
+      "c4c5"
+    ],
+    "bestMove": "f1b5"
+  },
+  "played": {
+    "centipawns": -25,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f1b5",
+      "e8f8",
+      "e3f4",
+      "d6d5",
+      "e4d5",
+      "c8d7",
+      "b5d7",
+      "d8d7",
+      "d5d6",
+      "e7c6",
+      "f4c4",
+      "h7h5",
+      "c4c5"
+    ],
+    "bestMove": "f1b5"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 54,
+      "label": "Great",
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Creates a forcing check",
+        "Builds a stronger attack around the enemy king",
+        "Removes a defender with tempo, a deflection-style tactical motif",
+        "Develops a piece while increasing attacking pressure",
+        "Motif detected: forcing check",
+        "Motif detected: deflection or removing defender"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "f1b5",
+        "bestScore": -25,
+        "playedScore": -25
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "forcing check",
+          "deflection or removing defender"
+        ],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "f1b5",
+          "e8f8",
+          "e3f4",
+          "d6d5",
+          "e4d5",
+          "c8d7",
+          "b5d7",
+          "d8d7",
+          "d5d6",
+          "e7c6",
+          "f4c4",
+          "h7h5",
+          "c4c5"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 54,
+        "label": "Great",
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Builds a stronger attack around the enemy king",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Develops a piece while increasing attacking pressure",
+          "Motif detected: forcing check",
+          "Motif detected: deflection or removing defender"
+        ]
+      }
+    }
+  }
+}
+CASE 004sg
+{
+  "fen": "6k1/p3b2p/1p1pP3/2P3P1/2np3B/P6P/3Q3K/8 b - - 0 38",
+  "candidateMove": "c4d2",
+  "best": {
+    "centipawns": 192,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "c4d2",
+      "c5c6",
+      "d6d5",
+      "g5g6",
+      "e7d6",
+      "h4g3",
+      "d6g3",
+      "h2g3",
+      "h7g6",
+      "g3f4",
+      "d2c4",
+      "c6c7",
+      "c4d6",
+      "f4e5",
+      "d6c8",
+      "e5d4",
+      "g8f8",
+      "d4d5",
+      "f8e7",
+      "d5e5",
+      "b6b5",
+      "e5d5",
+      "a7a5",
+      "d5c5",
+      "c8d6",
+      "c5c6",
+      "e7e6"
+    ],
+    "bestMove": "c4d2"
+  },
+  "played": {
+    "centipawns": 192,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "c4d2",
+      "c5c6",
+      "d6d5",
+      "g5g6",
+      "e7d6",
+      "h4g3",
+      "d6g3",
+      "h2g3",
+      "h7g6",
+      "g3f4",
+      "d2c4",
+      "c6c7",
+      "c4d6",
+      "f4e5",
+      "d6c8",
+      "e5d4",
+      "g8f8",
+      "d4d5",
+      "f8e7",
+      "d5e5",
+      "b6b5",
+      "e5d5",
+      "a7a5",
+      "d5c5",
+      "c8d6",
+      "c5c6",
+      "e7e6"
+    ],
+    "bestMove": "c4d2"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Goal detected: win decisive material"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "c4d2",
+        "bestScore": 192,
+        "playedScore": 192
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": "win decisive material",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 9 material points"
+        ]
+      },
+      "goal": {
+        "type": "win decisive material",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 9 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "c4d2",
+          "c5c6",
+          "d6d5",
+          "g5g6",
+          "e7d6",
+          "h4g3",
+          "d6g3",
+          "h2g3",
+          "h7g6",
+          "g3f4",
+          "d2c4",
+          "c6c7",
+          "c4d6",
+          "f4e5",
+          "d6c8",
+          "e5d4",
+          "g8f8",
+          "d4d5",
+          "f8e7",
+          "d5e5",
+          "b6b5",
+          "e5d5",
+          "a7a5",
+          "d5c5",
+          "c8d6",
+          "c5c6",
+          "e7e6"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: win decisive material"
+        ]
+      }
+    }
+  }
+}
+CASE 0055Y
+{
+  "fen": "r1b2rk1/p3pp2/2B5/2Qpq3/3N2pp/4b3/2P2PPP/1R2K2R w K - 0 24",
+  "candidateMove": "f2e3",
+  "best": {
+    "centipawns": 0,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f2e3",
+      "e5e3",
+      "e1d1",
+      "g4g3",
+      "h2h3",
+      "c8h3",
+      "h1h3",
+      "e3g1",
+      "d1d2",
+      "g1g2",
+      "d4e2",
+      "g2h3",
+      "c6a8",
+      "f8a8",
+      "c5d5",
+      "a8e8",
+      "d5g5",
+      "g8h7"
+    ],
+    "bestMove": "f2e3"
+  },
+  "played": {
+    "centipawns": 0,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f2e3",
+      "e5e3",
+      "e1d1",
+      "g4g3",
+      "h2h3",
+      "c8h3",
+      "h1h3",
+      "e3g1",
+      "d1d2",
+      "g1g2",
+      "d4e2",
+      "g2h3",
+      "c6a8",
+      "f8a8",
+      "c5d5",
+      "a8e8",
+      "d5g5",
+      "g8h7"
+    ],
+    "bestMove": "f2e3"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Goal detected: convert material advantage"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "f2e3",
+        "bestScore": 0,
+        "playedScore": 0
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": "convert material advantage",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "goal": {
+        "type": "convert material advantage",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "f2e3",
+          "e5e3",
+          "e1d1",
+          "g4g3",
+          "h2h3",
+          "c8h3",
+          "h1h3",
+          "e3g1",
+          "d1d2",
+          "g1g2",
+          "d4e2",
+          "g2h3",
+          "c6a8",
+          "f8a8",
+          "c5d5",
+          "a8e8",
+          "d5g5",
+          "g8h7"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: convert material advantage"
+        ]
+      }
+    }
+  }
+}
+CASE 005HG
+{
+  "fen": "r2q1rk1/p1p2pp1/3bbn1p/4N3/8/1P4P1/PBQPPP1P/RN2K2R b KQ - 2 12",
+  "candidateMove": "d6e5",
+  "best": {
+    "centipawns": 335,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d6e5",
+      "d2d4",
+      "e5d4",
+      "b1c3",
+      "d8c8",
+      "e1g1",
+      "c7c5",
+      "e2e3",
+      "d4e5",
+      "a1d1",
+      "e6h3"
+    ],
+    "bestMove": "d6e5"
+  },
+  "played": {
+    "centipawns": 335,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d6e5",
+      "d2d4",
+      "e5d4",
+      "b1c3",
+      "d8c8",
+      "e1g1",
+      "c7c5",
+      "e2e3",
+      "d4e5",
+      "a1d1",
+      "e6h3"
+    ],
+    "bestMove": "d6e5"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 45,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Removes a defender with tempo, a deflection-style tactical motif",
+        "Motif detected: deflection or removing defender",
+        "Goal detected: convert material advantage"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "d6e5",
+        "bestScore": 335,
+        "playedScore": 335
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "deflection or removing defender"
+        ],
+        "goal": "convert material advantage",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "goal": {
+        "type": "convert material advantage",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "d6e5",
+          "d2d4",
+          "e5d4",
+          "b1c3",
+          "d8c8",
+          "e1g1",
+          "c7c5",
+          "e2e3",
+          "d4e5",
+          "a1d1",
+          "e6h3"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 45,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Motif detected: deflection or removing defender",
+          "Goal detected: convert material advantage"
+        ]
+      }
+    }
+  }
+}
+CASE 005YM
+{
+  "fen": "5k2/p4pp1/1qn3r1/3pP2p/3N1P2/2PQ4/Pr3RPP/R5K1 b - - 6 24",
+  "candidateMove": "b2f2",
+  "best": {
+    "centipawns": 428,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "b2f2",
+      "g1f2",
+      "c6d4",
+      "a1d1",
+      "d4e6",
+      "f2f1",
+      "e6f4",
+      "d3f5",
+      "f4e6"
+    ],
+    "bestMove": "b2f2"
+  },
+  "played": {
+    "centipawns": 428,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "b2f2",
+      "g1f2",
+      "c6d4",
+      "a1d1",
+      "d4e6",
+      "f2f1",
+      "e6f4",
+      "d3f5",
+      "f4e6"
+    ],
+    "bestMove": "b2f2"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Goal detected: win decisive material"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "b2f2",
+        "bestScore": 428,
+        "playedScore": 428
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": "win decisive material",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 5 material points"
+        ]
+      },
+      "goal": {
+        "type": "win decisive material",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 5 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "b2f2",
+          "g1f2",
+          "c6d4",
+          "a1d1",
+          "d4e6",
+          "f2f1",
+          "e6f4",
+          "d3f5",
+          "f4e6"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: win decisive material"
+        ]
+      }
+    }
+  }
+}
+CASE 006NL
+{
+  "fen": "1r6/k2qn1b1/p1N1p1p1/2PpPpN1/2n2P1P/p4B2/1PP2Q2/1K1R3R b - - 0 32",
+  "candidateMove": "e7c6",
+  "best": {
+    "centipawns": 35,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e7c6",
+      "b2b3",
+      "a3a2",
+      "b1a1",
+      "c4e5",
+      "f4e5",
+      "g7e5",
+      "a1a2",
+      "d7d8",
+      "f2d2"
+    ],
+    "bestMove": "e7c6"
+  },
+  "played": {
+    "centipawns": 35,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e7c6",
+      "b2b3",
+      "a3a2",
+      "b1a1",
+      "c4e5",
+      "f4e5",
+      "g7e5",
+      "a1a2",
+      "d7d8",
+      "f2d2"
+    ],
+    "bestMove": "e7c6"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Goal detected: convert material advantage"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "e7c6",
+        "bestScore": 35,
+        "playedScore": 35
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": "convert material advantage",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "goal": {
+        "type": "convert material advantage",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "e7c6",
+          "b2b3",
+          "a3a2",
+          "b1a1",
+          "c4e5",
+          "f4e5",
+          "g7e5",
+          "a1a2",
+          "d7d8",
+          "f2d2"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: convert material advantage"
+        ]
+      }
+    }
+  }
+}
+CASE 006XF
+{
+  "fen": "r5kr/pp1qb1p1/2p4p/3pP2Q/3Pb3/2P1B3/PP4PP/R4RK1 w - - 2 18",
+  "candidateMove": "h5f7",
+  "best": {
+    "centipawns": -330,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "h5f7",
+      "g8h7",
+      "e3h6",
+      "h7h6",
+      "f1f4",
+      "d7e8",
+      "f7e6",
+      "g7g6",
+      "a1f1",
+      "e7g5",
+      "e6h3",
+      "h6g7",
+      "f4f7",
+      "e8f7",
+      "f1f7",
+      "g7f7",
+      "h3d7",
+      "f7g8"
+    ],
+    "bestMove": "h5f7"
+  },
+  "played": {
+    "centipawns": -330,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "h5f7",
+      "g8h7",
+      "e3h6",
+      "h7h6",
+      "f1f4",
+      "d7e8",
+      "f7e6",
+      "g7g6",
+      "a1f1",
+      "e7g5",
+      "e6h3",
+      "h6g7",
+      "f4f7",
+      "e8f7",
+      "f1f7",
+      "g7f7",
+      "h3d7",
+      "f7g8"
+    ],
+    "bestMove": "h5f7"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 57,
+      "label": "Great",
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Creates a forcing check",
+        "Builds a stronger attack around the enemy king",
+        "Creates multiple threats or overloads an important defender",
+        "Motif detected: forcing check"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "h5f7",
+        "bestScore": -330,
+        "playedScore": -330
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "forcing check"
+        ],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "h5f7",
+          "g8h7",
+          "e3h6",
+          "h7h6",
+          "f1f4",
+          "d7e8",
+          "f7e6",
+          "g7g6",
+          "a1f1",
+          "e7g5",
+          "e6h3",
+          "h6g7",
+          "f4f7",
+          "e8f7",
+          "f1f7",
+          "g7f7",
+          "h3d7",
+          "f7g8"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 57,
+        "label": "Great",
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Builds a stronger attack around the enemy king",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: forcing check"
+        ]
+      }
+    }
+  }
+}
+CASE 006i7
+{
+  "fen": "r4rk1/3nqpp1/2N1bn1p/3p4/1p1P4/2NQP2P/1PB2PP1/R4RK1 b - - 0 18",
+  "candidateMove": "e7d6",
+  "best": {
+    "centipawns": 207,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e7d6",
+      "c6b4",
+      "d6b4",
+      "d3b5",
+      "b4d6",
+      "f1c1",
+      "f8c8",
+      "c2d3"
+    ],
+    "bestMove": "e7d6"
+  },
+  "played": {
+    "centipawns": 207,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e7d6",
+      "c6b4",
+      "d6b4",
+      "d3b5",
+      "b4d6",
+      "f1c1",
+      "f8c8",
+      "c2d3"
+    ],
+    "bestMove": "e7d6"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 48,
+      "label": "Great",
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Uses a difficult quiet move rather than an obvious capture or check",
+        "Creates multiple threats or overloads an important defender"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "e7d6",
+        "bestScore": 207,
+        "playedScore": 207
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "e7d6",
+          "c6b4",
+          "d6b4",
+          "d3b5",
+          "b4d6",
+          "f1c1",
+          "f8c8",
+          "c2d3"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 48,
+        "label": "Great",
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check",
+          "Creates multiple threats or overloads an important defender"
+        ]
+      }
+    }
+  }
+}
+CASE 006of
+{
+  "fen": "r2qr2k/1pp2Qp1/1b4np/pP2P3/P4n2/B1N2N1P/5PP1/R3R1K1 b - - 0 20",
+  "candidateMove": "d8d3",
+  "best": {
+    "centipawns": 222,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d8d3",
+      "c3e4",
+      "e8f8",
+      "a3f8",
+      "a8f8",
+      "e5e6",
+      "f8f7",
+      "e6f7",
+      "f4e2",
+      "g1h2"
+    ],
+    "bestMove": "d8d3"
+  },
+  "played": {
+    "centipawns": 222,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d8d3",
+      "c3e4",
+      "e8f8",
+      "a3f8",
+      "a8f8",
+      "e5e6",
+      "f8f7",
+      "e6f7",
+      "f4e2",
+      "g1h2"
+    ],
+    "bestMove": "d8d3"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 52,
+      "label": "Great",
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Uses a difficult quiet move rather than an obvious capture or check",
+        "Creates multiple threats or overloads an important defender",
+        "Motif detected: fork or multi-threat"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "d8d3",
+        "bestScore": 222,
+        "playedScore": 222
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "fork or multi-threat"
+        ],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "d8d3",
+          "c3e4",
+          "e8f8",
+          "a3f8",
+          "a8f8",
+          "e5e6",
+          "f8f7",
+          "e6f7",
+          "f4e2",
+          "g1h2"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 52,
+        "label": "Great",
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: fork or multi-threat"
+        ]
+      }
+    }
+  }
+}
+CASE 008D5
+{
+  "fen": "r1bqk2r/pp3ppp/4p3/3pPn2/1b1P1P2/2N5/PP4PP/R1BQKB1R w KQkq - 3 10",
+  "candidateMove": "d1a4",
+  "best": {
+    "centipawns": 237,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d1a4",
+      "c8d7",
+      "a4b4",
+      "a7a5",
+      "b4a3",
+      "f5d4",
+      "f1d3",
+      "d8h4",
+      "g2g3",
+      "h4h5",
+      "c1e3",
+      "d4f3",
+      "e1f2",
+      "f3h2"
+    ],
+    "bestMove": "d1a4"
+  },
+  "played": {
+    "centipawns": 237,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "d1a4",
+      "c8d7",
+      "a4b4",
+      "a7a5",
+      "b4a3",
+      "f5d4",
+      "f1d3",
+      "d8h4",
+      "g2g3",
+      "h4h5",
+      "c1e3",
+      "d4f3",
+      "e1f2",
+      "f3h2"
+    ],
+    "bestMove": "d1a4"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 57,
+      "label": "Great",
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Creates a forcing check",
+        "Builds a stronger attack around the enemy king",
+        "Creates multiple threats or overloads an important defender",
+        "Motif detected: forcing check"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "d1a4",
+        "bestScore": 237,
+        "playedScore": 237
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "forcing check"
+        ],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "d1a4",
+          "c8d7",
+          "a4b4",
+          "a7a5",
+          "b4a3",
+          "f5d4",
+          "f1d3",
+          "d8h4",
+          "g2g3",
+          "h4h5",
+          "c1e3",
+          "d4f3",
+          "e1f2",
+          "f3h2"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 57,
+        "label": "Great",
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Builds a stronger attack around the enemy king",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: forcing check"
+        ]
+      }
+    }
+  }
+}
+CASE 008qL
+{
+  "fen": "r7/6pk/p2Q4/2p1p1qp/1pP1PrP1/1P3P1P/1P4K1/R4R2 b - - 0 25",
+  "candidateMove": "a8d8",
+  "best": {
+    "centipawns": 263,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "a8d8",
+      "d6c5",
+      "h5g4",
+      "g2h1",
+      "d8d3",
+      "c5g1",
+      "g5h4",
+      "g1f2",
+      "h4h3",
+      "f2h2",
+      "h3h2",
+      "h1h2",
+      "g4f3",
+      "h2g3",
+      "f3f2",
+      "g3g2",
+      "d3b3",
+      "f1f2",
+      "f4f2",
+      "g2f2",
+      "b3b2",
+      "f2e3"
+    ],
+    "bestMove": "a8d8"
+  },
+  "played": {
+    "centipawns": 263,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "a8d8",
+      "d6c5",
+      "h5g4",
+      "g2h1",
+      "d8d3",
+      "c5g1",
+      "g5h4",
+      "g1f2",
+      "h4h3",
+      "f2h2",
+      "h3h2",
+      "h1h2",
+      "g4f3",
+      "h2g3",
+      "f3f2",
+      "g3g2",
+      "d3b3",
+      "f1f2",
+      "f4f2",
+      "g2f2",
+      "b3b2",
+      "f2e3"
+    ],
+    "bestMove": "a8d8"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 87,
+      "label": "Brilliant",
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Offers a rook for tactical compensation",
+        "Creates multiple threats or overloads an important defender",
+        "Motif detected: quiet tactical threat"
+      ]
+    },
+    "verified": false,
+    "failure": "unrealized-sacrifice",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "a8d8",
+        "bestScore": 263,
+        "playedScore": 263
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "quiet tactical threat"
+        ],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "a8d8",
+          "d6c5",
+          "h5g4",
+          "g2h1",
+          "d8d3",
+          "c5g1",
+          "g5h4",
+          "g1f2",
+          "h4h3",
+          "f2h2",
+          "h3h2",
+          "h1h2",
+          "g4f3",
+          "h2g3",
+          "f3f2",
+          "g3g2",
+          "d3b3",
+          "f1f2",
+          "f4f2",
+          "g2f2",
+          "b3b2",
+          "f2e3"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [
+          {
+            "square": "d8",
+            "value": 5,
+            "piece": "r",
+            "moved": true
+          }
+        ],
+        "materialInvestment": 5,
+        "realized": false
+      },
+      "verdict": {
+        "score": 87,
+        "label": "Brilliant",
+        "verified": false,
+        "failure": "unrealized-sacrifice",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Offers a rook for tactical compensation",
+          "Creates multiple threats or overloads an important defender",
+          "Motif detected: quiet tactical threat"
+        ]
+      }
+    }
+  }
+}
+CASE 0091A
+{
+  "fen": "5rk1/q4ppp/p3Pb2/3nN3/P2P4/7Q/1r4PP/1R3RK1 w - - 0 25",
+  "candidateMove": "e6f7",
+  "best": {
+    "centipawns": 285,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e6f7",
+      "f8f7",
+      "h3c8",
+      "f7f8",
+      "c8e6",
+      "g8h8",
+      "b1b2",
+      "a7d4",
+      "g1h1",
+      "d5c7",
+      "e5f7",
+      "h8g8",
+      "f7h6",
+      "g8h8",
+      "e6b6",
+      "d4b6",
+      "b2b6",
+      "c7d5",
+      "b6d6",
+      "d5e3",
+      "f1f4",
+      "a6a5",
+      "h2h3",
+      "g7g6"
+    ],
+    "bestMove": "e6f7"
+  },
+  "played": {
+    "centipawns": 285,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "e6f7",
+      "f8f7",
+      "h3c8",
+      "f7f8",
+      "c8e6",
+      "g8h8",
+      "b1b2",
+      "a7d4",
+      "g1h1",
+      "d5c7",
+      "e5f7",
+      "h8g8",
+      "f7h6",
+      "g8h8",
+      "e6b6",
+      "d4b6",
+      "b2b6",
+      "c7d5",
+      "b6d6",
+      "d5e3",
+      "f1f4",
+      "a6a5",
+      "h2h3",
+      "g7g6"
+    ],
+    "bestMove": "e6f7"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 47,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Creates a forcing check",
+        "Removes a defender with tempo, a deflection-style tactical motif",
+        "Motif detected: forcing check",
+        "Motif detected: deflection or removing defender"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "e6f7",
+        "bestScore": 285,
+        "playedScore": 285
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "forcing check",
+          "deflection or removing defender"
+        ],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "e6f7",
+          "f8f7",
+          "h3c8",
+          "f7f8",
+          "c8e6",
+          "g8h8",
+          "b1b2",
+          "a7d4",
+          "g1h1",
+          "d5c7",
+          "e5f7",
+          "h8g8",
+          "f7h6",
+          "g8h8",
+          "e6b6",
+          "d4b6",
+          "b2b6",
+          "c7d5",
+          "b6d6",
+          "d5e3",
+          "f1f4",
+          "a6a5",
+          "h2h3",
+          "g7g6"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 47,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Creates a forcing check",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Motif detected: forcing check",
+          "Motif detected: deflection or removing defender"
+        ]
+      }
+    }
+  }
+}
+CASE 0095W
+{
+  "fen": "8/pp1r2kp/q2P1ppb/4N3/4P3/1Q5P/PPR2PP1/6K1 b - - 0 32",
+  "candidateMove": "f6e5",
+  "best": {
+    "centipawns": 129,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f6e5",
+      "c2c8",
+      "a6d6",
+      "b3g8",
+      "g7f6",
+      "g8h8",
+      "h6g7",
+      "h8h7",
+      "d6d1",
+      "g1h2",
+      "d1d2",
+      "c8c3",
+      "d2f4",
+      "c3g3",
+      "g6g5",
+      "h7g8",
+      "d7f7",
+      "h2g1",
+      "f6g6",
+      "g3f3"
+    ],
+    "bestMove": "f6e5"
+  },
+  "played": {
+    "centipawns": 129,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "f6e5",
+      "c2c8",
+      "a6d6",
+      "b3g8",
+      "g7f6",
+      "g8h8",
+      "h6g7",
+      "h8h7",
+      "d6d1",
+      "g1h2",
+      "d1d2",
+      "c8c3",
+      "d2f4",
+      "c3g3",
+      "g6g5",
+      "h7g8",
+      "d7f7",
+      "h2g1",
+      "f6g6",
+      "g3f3"
+    ],
+    "bestMove": "f6e5"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Goal detected: convert material advantage"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "f6e5",
+        "bestScore": 129,
+        "playedScore": 129
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": "convert material advantage",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "goal": {
+        "type": "convert material advantage",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "f6e5",
+          "c2c8",
+          "a6d6",
+          "b3g8",
+          "g7f6",
+          "g8h8",
+          "h6g7",
+          "h8h7",
+          "d6d1",
+          "g1h2",
+          "d1d2",
+          "c8c3",
+          "d2f4",
+          "c3g3",
+          "g6g5",
+          "h7g8",
+          "d7f7",
+          "h2g1",
+          "f6g6",
+          "g3f3"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: convert material advantage"
+        ]
+      }
+    }
+  }
+}
+CASE 009aD
+{
+  "fen": "r4k1r/pp3pp1/4p3/3pP1np/6Pq/1PP5/P3B1PP/RN1Q1RK1 b - - 0 14",
+  "candidateMove": "h5g4",
+  "best": {
+    "centipawns": 215,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "h5g4",
+      "e2g4",
+      "h4h2",
+      "g1f2",
+      "g5e4",
+      "f2e3",
+      "h2e5",
+      "e3d3",
+      "a8c8",
+      "d1e1",
+      "h8h2",
+      "g4f3",
+      "e5f5",
+      "d3c2",
+      "e4g3",
+      "c2b2",
+      "g3f1",
+      "e1f1",
+      "b7b5",
+      "b1d2",
+      "b5b4",
+      "a1c1",
+      "c8c3",
+      "c1c3",
+      "b4c3",
+      "b2c3",
+      "g7g6"
+    ],
+    "bestMove": "h5g4"
+  },
+  "played": {
+    "centipawns": 215,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "h5g4",
+      "e2g4",
+      "h4h2",
+      "g1f2",
+      "g5e4",
+      "f2e3",
+      "h2e5",
+      "e3d3",
+      "a8c8",
+      "d1e1",
+      "h8h2",
+      "g4f3",
+      "e5f5",
+      "d3c2",
+      "e4g3",
+      "c2b2",
+      "g3f1",
+      "e1f1",
+      "b7b5",
+      "b1d2",
+      "b5b4",
+      "a1c1",
+      "c8c3",
+      "c1c3",
+      "b4c3",
+      "b2c3",
+      "g7g6"
+    ],
+    "bestMove": "h5g4"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "h5g4",
+        "bestScore": 215,
+        "playedScore": 215
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "h5g4",
+          "e2g4",
+          "h4h2",
+          "g1f2",
+          "g5e4",
+          "f2e3",
+          "h2e5",
+          "e3d3",
+          "a8c8",
+          "d1e1",
+          "h8h2",
+          "g4f3",
+          "e5f5",
+          "d3c2",
+          "e4g3",
+          "c2b2",
+          "g3f1",
+          "e1f1",
+          "b7b5",
+          "b1d2",
+          "b5b4",
+          "a1c1",
+          "c8c3",
+          "c1c3",
+          "b4c3",
+          "b2c3",
+          "g7g6"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play"
+        ]
+      }
+    }
+  }
+}
+CASE 009zS
+{
+  "fen": "r3r1k1/1p3p1p/p1p3p1/8/6bP/Q3b1P1/PP2B3/R3K2R b KQ - 0 20",
+  "candidateMove": "g4e2",
+  "best": {
+    "centipawns": 300,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "g4e2",
+      "h1h2",
+      "e2b5",
+      "e1d1",
+      "e8e5",
+      "b2b4",
+      "e3h6",
+      "h2f2",
+      "e5e3",
+      "a3a5",
+      "e3g3",
+      "d1c2",
+      "b5d3",
+      "c2b3",
+      "d3f5",
+      "b3a4"
+    ],
+    "bestMove": "g4e2"
+  },
+  "played": {
+    "centipawns": 300,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "g4e2",
+      "h1h2",
+      "e2b5",
+      "e1d1",
+      "e8e5",
+      "b2b4",
+      "e3h6",
+      "h2f2",
+      "e5e3",
+      "a3a5",
+      "e3g3",
+      "d1c2",
+      "b5d3",
+      "c2b3",
+      "d3f5",
+      "b3a4"
+    ],
+    "bestMove": "g4e2"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 41,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Removes a defender with tempo, a deflection-style tactical motif",
+        "Motif detected: deflection or removing defender",
+        "Goal detected: convert material advantage"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "g4e2",
+        "bestScore": 300,
+        "playedScore": 300
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [
+          "deflection or removing defender"
+        ],
+        "goal": "convert material advantage",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "goal": {
+        "type": "convert material advantage",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 3 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "g4e2",
+          "h1h2",
+          "e2b5",
+          "e1d1",
+          "e8e5",
+          "b2b4",
+          "e3h6",
+          "h2f2",
+          "e5e3",
+          "a3a5",
+          "e3g3",
+          "d1c2",
+          "b5d3",
+          "c2b3",
+          "d3f5",
+          "b3a4"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 41,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Removes a defender with tempo, a deflection-style tactical motif",
+          "Motif detected: deflection or removing defender",
+          "Goal detected: convert material advantage"
+        ]
+      }
+    }
+  }
+}
+CASE 00AXb
+{
+  "fen": "5kr1/pp3p1p/1q2pBb1/1B1p4/P7/5P2/1P5P/2Q1K1rR w K - 1 22",
+  "candidateMove": "h1g1",
+  "best": {
+    "centipawns": 291,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "h1g1",
+      "b6g1",
+      "b5f1",
+      "g6c2",
+      "c1f4",
+      "f8e8",
+      "f4b8",
+      "e8d7",
+      "b8b7",
+      "d7d6",
+      "f6e7",
+      "d6e5",
+      "b7c7",
+      "e5f5",
+      "c7c2",
+      "f5f4",
+      "e7c5",
+      "g1g5",
+      "c5a7",
+      "g8g6",
+      "c2d2",
+      "f4f3",
+      "d2f2",
+      "f3g4"
+    ],
+    "bestMove": "h1g1"
+  },
+  "played": {
+    "centipawns": 291,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "h1g1",
+      "b6g1",
+      "b5f1",
+      "g6c2",
+      "c1f4",
+      "f8e8",
+      "f4b8",
+      "e8d7",
+      "b8b7",
+      "d7d6",
+      "f6e7",
+      "d6e5",
+      "b7c7",
+      "e5f5",
+      "c7c2",
+      "f5f4",
+      "e7c5",
+      "g1g5",
+      "c5a7",
+      "g8g6",
+      "c2d2",
+      "f4f3",
+      "d2f2",
+      "f3g4"
+    ],
+    "bestMove": "h1g1"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 39,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Goal detected: win decisive material"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "h1g1",
+        "bestScore": 291,
+        "playedScore": 291
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": "win decisive material",
+        "goalAchieved": true,
+        "evidence": [
+          "principal variation gains 5 material points"
+        ]
+      },
+      "goal": {
+        "type": "win decisive material",
+        "achieved": true,
+        "evidence": [
+          "principal variation gains 5 material points"
+        ]
+      },
+      "proof": {
+        "principalVariation": [
+          "h1g1",
+          "b6g1",
+          "b5f1",
+          "g6c2",
+          "c1f4",
+          "f8e8",
+          "f4b8",
+          "e8d7",
+          "b8b7",
+          "d7d6",
+          "f6e7",
+          "d6e5",
+          "b7c7",
+          "e5f5",
+          "c7c2",
+          "f5f4",
+          "e7c5",
+          "g1g5",
+          "c5a7",
+          "g8g6",
+          "c2d2",
+          "f4f3",
+          "d2f2",
+          "f3g4"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 39,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Goal detected: win decisive material"
+        ]
+      }
+    }
+  }
+}
+CASE 00Ac7
+{
+  "fen": "8/2p1pk1p/Pp4p1/8/2P2P2/p2r2P1/3PR2P/3K4 w - - 0 34",
+  "candidateMove": "a6a7",
+  "best": {
+    "centipawns": 215,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "a6a7",
+      "d3d8",
+      "e2e3",
+      "a3a2",
+      "e3a3",
+      "d8a8",
+      "a3a2",
+      "f7e6",
+      "d1e2",
+      "e6d7",
+      "e2e3",
+      "d7c6",
+      "e3e4",
+      "c6b7",
+      "e4e5",
+      "a8a7",
+      "a2a7",
+      "b7a7",
+      "e5e6",
+      "c7c6",
+      "e6e7",
+      "b6b5",
+      "c4b5",
+      "c6b5",
+      "d2d4",
+      "b5b4",
+      "d4d5",
+      "b4b3",
+      "d5d6",
+      "a7a8"
+    ],
+    "bestMove": "a6a7"
+  },
+  "played": {
+    "centipawns": 215,
+    "mate": null,
+    "depth": 15,
+    "pv": [
+      "a6a7",
+      "d3d8",
+      "e2e3",
+      "a3a2",
+      "e3a3",
+      "d8a8",
+      "a3a2",
+      "f7e6",
+      "d1e2",
+      "e6d7",
+      "e2e3",
+      "d7c6",
+      "e3e4",
+      "c6b7",
+      "e4e5",
+      "a8a7",
+      "a2a7",
+      "b7a7",
+      "e5e6",
+      "c7c6",
+      "e6e7",
+      "b6b5",
+      "c4b5",
+      "c6b5",
+      "d2d4",
+      "b5b4",
+      "d4d5",
+      "b4b3",
+      "d5d6",
+      "a7a8"
+    ],
+    "bestMove": "a6a7"
+  },
+  "classification": {
+    "label": "Best",
+    "loss": 0
+  },
+  "verification": {
+    "assessment": {
+      "score": 40,
+      "label": null,
+      "reasons": [
+        "Matches the engine’s strongest play",
+        "Uses a difficult quiet move rather than an obvious capture or check"
+      ]
+    },
+    "verified": false,
+    "failure": "classifier",
+    "evidence": {
+      "objective": {
+        "sound": true,
+        "exactBest": true,
+        "loss": 0,
+        "maxSoundLoss": 25,
+        "depth": 15,
+        "bestMove": "a6a7",
+        "bestScore": 215,
+        "playedScore": 215
+      },
+      "human": null,
+      "motifs": {
+        "motifs": [],
+        "goal": null,
+        "goalAchieved": false,
+        "evidence": []
+      },
+      "goal": {
+        "type": null,
+        "achieved": false,
+        "evidence": []
+      },
+      "proof": {
+        "principalVariation": [
+          "a6a7",
+          "d3d8",
+          "e2e3",
+          "a3a2",
+          "e3a3",
+          "d8a8",
+          "a3a2",
+          "f7e6",
+          "d1e2",
+          "e6d7",
+          "e2e3",
+          "d7c6",
+          "e3e4",
+          "c6b7",
+          "e4e5",
+          "a8a7",
+          "a2a7",
+          "b7a7",
+          "e5e6",
+          "c7c6",
+          "e6e7",
+          "b6b5",
+          "c4b5",
+          "c6b5",
+          "d2d4",
+          "b5b4",
+          "d4d5",
+          "b4b3",
+          "d5d6",
+          "a7a8"
+        ],
+        "sacrificeRealized": false,
+        "quietProof": false,
+        "forcingProof": false,
+        "strategicProof": false,
+        "endgameProof": false,
+        "externalProof": false,
+        "category": null,
+        "counterfactualGain": null,
+        "depthStable": null,
+        "bestDefenseSurvives": null
+      },
+      "sacrifice": {
+        "offered": [],
+        "materialInvestment": 0,
+        "realized": false
+      },
+      "verdict": {
+        "score": 40,
+        "label": null,
+        "verified": false,
+        "failure": "classifier",
+        "reasons": [
+          "Matches the engine’s strongest play",
+          "Uses a difficult quiet move rather than an obvious capture or check"
+        ]
+      }
+    }
+  }
+}

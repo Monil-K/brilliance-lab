@@ -1,0 +1,9 @@
+{
+  "identity": "315971acd4b0a63fe7ee15d744f6d6c8df623e8f8bc6cbb7babc05b89566b1f2",
+  "started": "2026-12-26T04:46:16.177Z",
+  "cases": 90,
+  "games": 83,
+  "sample": "benchmarks/runs/thousand/sample.json",
+  "engine": "Stockfish 18 lite single",
+  "deadlines": "app defaults (20 s, 60 s, one cold two-line retry per game)"
+}

@@ -1,0 +1,32 @@
+{
+  "browser": "151.0.7922.34",
+  "failures": 0,
+  "discovery": {
+    "total": 10,
+    "completed": 10,
+    "unstable": 0,
+    "degraded": 0,
+    "candidates": 0,
+    "immediate": 1,
+    "paths": 0,
+    "correctImmediate": 1,
+    "ordinaryAlerts": 0
+  },
+  "annotation": {
+    "total": 108,
+    "completed": 108,
+    "unstable": 0,
+    "degraded": 0,
+    "candidates": 5,
+    "immediate": 0,
+    "paths": 0,
+    "candidate-positive": {
+      "total": 8,
+      "detected": 5
+    },
+    "candidate-negative": {
+      "total": 100,
+      "detected": 0
+    }
+  }
+}

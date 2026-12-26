@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "generatedAt": "2026-08-25T12:41:04.404Z",
+  "startedAt": "2026-08-25T12:32:36.633Z",
+  "source": "public/data/lichess-openings.tsv deterministic legal-move sampling",
+  "targetCases": 10000,
+  "cases": 10000,
+  "checks": 50000,
+  "uniquePositions": 3808,
+  "moveMix": {
+    "quietMoves": 9476,
+    "captureMoves": 445,
+    "endgames": 0
+  },
+  "rawBrilliantCandidatesChallenged": 1516,
+  "failures": 0,
+  "sampleFailures": [],
+  "status": "PASS",
+  "policy": "Every sampled move must fail no-proof, malformed-PV, unsound, shallow-proof, and unstable-proof adversarial gates."
+}
