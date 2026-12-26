@@ -100,8 +100,10 @@ test('gives a move the same grade alone and in a whole-game review', async ({pag
   await expect(last).toContainText('Candidate', {timeout:60000})
   const alone = await feedback.textContent()
   await page.getByRole('button',{name:'ON',exact:true}).click()
-  await page.getByRole('button',{name:'Analyze game'}).click()
+  // Load it again, because a review keeps grades it already has.
+  await page.getByRole('button',{name:'Load and replay'}).click()
   await expect(last).toHaveText('Not analyzed')
+  await page.getByRole('button',{name:'Analyze game'}).click()
   await expect(page.getByRole('button',{name:'Analyze game'})).toBeVisible({timeout:120000})
   expect(await feedback.textContent()).toBe(alone)
 })
@@ -116,4 +118,37 @@ test('keeps the current game when an import has no moves or an impossible positi
   await page.getByRole('button',{name:'Open position'}).click()
   await expect(page.getByRole('alert')).toContainText('Impossible position')
   await expect(page.locator('.move-list strong')).toHaveText(['e4','e5','Nf3','Nc6'])
+})
+
+test('finishes the review around a move Stockfish cannot settle, then retries only that move', async ({page}) => {
+  // Fail the searches of 2. Nf3 with the engine's own timeout message. Count positions sent.
+  await page.addInitScript(() => {
+    const send = Worker.prototype.postMessage, state = window as unknown as {stall: boolean, searched: string[]}
+    state.stall = true
+    state.searched = []
+    const timers = window.setTimeout.bind(window)
+    let stalled = false
+    Worker.prototype.postMessage = function (this: Worker, message: string) {
+      if (String(message).startsWith('position')) {
+        stalled = state.stall && / moves e2e4 e7e5$/.test(message)
+        state.searched.push(String(message).split(' moves ')[1] ?? '')
+      }
+      if (stalled && String(message).startsWith('go')) return
+      send.call(this, message)
+    } as typeof Worker.prototype.postMessage
+    window.setTimeout = ((run: TimerHandler, ms?: number) => timers(run, ms && ms >= 20000 ? 1500 : ms)) as typeof window.setTimeout
+  })
+  await page.goto('/')
+  await page.getByRole('button',{name:'ON',exact:true}).click()
+  await load(page, '1. e4 e5 2. Nf3 Nc6 3. Bb5')
+  await page.getByRole('button',{name:'Analyze game'}).click()
+  await expect(page.getByRole('alert')).toContainText('could not finish checking 2. Nf3', {timeout:30000})
+  await expect(page.locator('.move-list em').nth(2)).toHaveText('Not finished')
+  await expect(page.locator('.move-list em').last()).not.toHaveText('Not analyzed')
+  await page.evaluate(() => { const s = window as unknown as {stall: boolean, searched: string[]}; s.stall = false; s.searched = [] })
+  await page.getByRole('button',{name:'Analyze game'}).click()
+  await expect(page.locator('.move-list em').nth(2)).not.toHaveText(/Not/, {timeout:30000})
+  await expect(page.getByRole('alert')).toHaveCount(0)
+  const searched = await page.evaluate(() => (window as unknown as {searched: string[]}).searched)
+  expect(new Set(searched)).toEqual(new Set(['e2e4 e7e5']))
 })

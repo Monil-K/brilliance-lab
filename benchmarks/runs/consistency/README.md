@@ -30,6 +30,8 @@ Final app code: the handed-over detector with consistent grading. The old column
 
 The total is the same, but the moves are not. With the same detector rules, 27 awards appeared and 26 disappeared in the 996 games both runs finished. The judge supports 25 of the new ones and 25 of the lost ones. These are close decisions that either answer could defend. The fix makes the app consistent. It does not make it measurably more accurate.
 
+One measure got slightly worse. The judge's own first choice matched 93.2% of awards before and 90.4% now, a drop of 2.9 points (95% interval 0.2 to 5.8, resampling whole games). Support stayed level: a drop of 0.5 points, interval −2.2 to +1.1. So the extra awards are sound moves, but a little more often the second-best one.
+
 Unsupported awards: [5VQLYUyX 31...Qe1+](https://lichess.org/5VQLYUyX#61), which loses 81 centipawns while staying at +8.73, and [7Q5ExwpI 9.Nxd5](https://lichess.org/7Q5ExwpI#16), which loses 38. `Cl9l1KE7` and `ZnDvFkLr` timed out twice and are unresolved.
 
 ## Why the detector change was removed

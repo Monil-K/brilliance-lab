@@ -19,9 +19,11 @@ const worker=async()=>{while(list.length){
   const cell=page.locator('.move-list em').nth(+index), graded=()=>page.waitForFunction(i=>!/Not analyzed/.test(document.querySelectorAll('.move-list em')[i]?.textContent??'Not analyzed'),+index,{timeout:600000})
   await graded();const alone=await cell.textContent()
   await page.getByRole('button',{name:'ON',exact:true}).click()
+  // Load it again, because a review keeps grades it already has.
+  await page.getByRole('button',{name:'Load and replay'}).click()
+  await page.waitForFunction(i=>/Not analyzed/.test(document.querySelectorAll('.move-list em')[i]?.textContent),+index)
   const start=Date.now()
   await page.getByRole('button',{name:'Analyze game'}).click()
-  await page.waitForFunction(i=>/Not analyzed/.test(document.querySelectorAll('.move-list em')[i]?.textContent),+index)
   await graded()
   rows.push({id,index:+index,san:b.history().at(-1),alone,wholeGame:await cell.textContent(),reviewSeconds:Math.round((Date.now()-start)/1000)});console.log(JSON.stringify(rows.at(-1)))
   await page.close()

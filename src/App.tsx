@@ -3,7 +3,7 @@ import { Chessboard } from 'react-chessboard'
 import { Chess } from 'chess.js'
 import { moveNumber, parsePgn, positionAt, type ReplayGame, validateFen } from './lib/game'
 import { labelGlyph, type MoveAnalysis } from './lib/labels'
-import { ReviewEngine } from './reviewEngine'
+import { isUnfinished, ReviewEngine } from './reviewEngine'
 import { StockfishClient } from './lib/stockfish'
 import { analyzeMove, evaluationText } from './lib/analysis'
 import { searchPosition, type Plan } from './lib/coach'
@@ -64,6 +64,7 @@ function App() {
   const [error, setError] = useState('')
   const [analyses, setAnalyses] = useState<Record<number, MoveAnalysis>>({})
   const [analysisProgress, setAnalysisProgress] = useState<number | null>(null)
+  const [unfinished, setUnfinished] = useState<number[]>([])
   const [elo, setElo] = useState(1500)
   const [creativity, setCreativity] = useState(50)
   const [planLoading, setPlanLoading] = useState(false)
@@ -219,6 +220,7 @@ function App() {
       setPly(parsed.moves.length)
       setFen(parsed.initialFen)
       setAnalyses({})
+      setUnfinished([])
       setError('')
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : 'Could not read that PGN.')
@@ -234,6 +236,7 @@ function App() {
       setPly(0)
       setFen(normalized)
       setAnalyses({})
+      setUnfinished([])
       setError('')
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : 'Could not read that FEN.')
@@ -244,7 +247,11 @@ function App() {
     if (!game.moves.length || analysisProgress !== null) return
     setError('')
     setPlaying(false)
-    setAnalyses({})
+    // Each move is graded independently, so a stopped review can keep its grades.
+    const done = Object.keys(analyses).length < game.moves.length ? analyses : {}
+    const skipped: number[] = []
+    setAnalyses(done)
+    setUnfinished([])
     setAnalysisProgress(0)
     const engine = new ReviewEngine()
     engineRef.current = engine
@@ -255,13 +262,25 @@ function App() {
       for (let index = 0; index < game.moves.length; index += 1) {
         const playedMove = game.moves[index]
         if (engineRef.current !== engine) return
-        if (index) await engine.startMove()
-        if (engineRef.current !== engine) return
-        const result = await analyzeMove(engine, before, playedMove)
-        if (engineRef.current !== engine) return
-        setAnalyses((current) => ({ ...current, [index]: result }))
+        if (!done[index]) {
+          if (index) await engine.startMove()
+          if (engineRef.current !== engine) return
+          try {
+            const result = await analyzeMove(engine, before, playedMove)
+            if (engineRef.current !== engine) return
+            setAnalyses((current) => ({ ...current, [index]: result }))
+          } catch (cause) {
+            if (engineRef.current !== engine || !isUnfinished(cause)) throw cause
+            skipped.push(index)
+            setUnfinished([...skipped])
+          }
+        }
         before.move(playedMove.lan)
         setAnalysisProgress(index + 1)
+      }
+      if (skipped.length) {
+        const names = skipped.map(index => `${moveNumber(index, game.initialFen)} ${game.moves[index].san}`).join(', ')
+        setError(`Stockfish could not finish checking ${names}. Every other move is graded. Choose Analyze game to try again.`)
       }
     } catch (cause) {
       if (engineRef.current === engine) setError(cause instanceof Error ? cause.message : 'Game analysis failed.')
@@ -285,6 +304,7 @@ function App() {
     cancelAnalysis()
     setError('')
     setPromotion('q')
+    setUnfinished([])
     if (original) {
       setGame(original.game)
       setPly(original.ply)
@@ -305,6 +325,7 @@ function App() {
       const nextGame = { ...game, moves: [...game.moves, move] }
       cancelAnalysis()
       setGame(nextGame)
+      setUnfinished([])
       setPly(nextGame.moves.length)
       setFen(editable.fen())
       setPromotion('q')
@@ -463,7 +484,7 @@ function App() {
               const analysis = analyses[index]
               return (
               <button className={ply === index + 1 ? 'active' : ''} key={`${move.lan}-${index}`} onClick={() => seek(index + 1)}>
-                <span>{moveNumber(index, game.initialFen)}</span><strong>{move.san}</strong><em className={analysis ? `move-badge label-${analysis.label.toLowerCase()}` : ''}>{analysis ? <><b>{labelGlyph[analysis.label]}</b>{analysis.label === 'Brilliant' ? 'Candidate' : analysis.label}</> : 'Not analyzed'}</em>
+                <span>{moveNumber(index, game.initialFen)}</span><strong>{move.san}</strong><em className={analysis ? `move-badge label-${analysis.label.toLowerCase()}` : ''}>{analysis ? <><b>{labelGlyph[analysis.label]}</b>{analysis.label === 'Brilliant' ? 'Candidate' : analysis.label}</> : unfinished.includes(index) ? 'Not finished' : 'Not analyzed'}</em>
               </button>
               )
             })}

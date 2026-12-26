@@ -53,3 +53,19 @@ it('does not treat a PGN without moves as a game', () => {
   expect(() => parsePgn('{Only a comment}')).toThrow('No moves found')
   expect(parsePgn('[SetUp "1"]\n[FEN "4k3/8/8/8/8/8/4R3/4K3 b - - 0 1"]\n\n*').moves).toEqual([])
 })
+
+it('rejects impossible piece counts, checks and en passant squares', () => {
+  const bad: [string, string][] = [
+    ['4k3/8/8/8/8/P7/PPPPPPPP/4K3 w - - 0 1','too many pieces'],
+    ['4k3/8/8/8/8/N7/PPPPPPPP/RNBQKBNR w KQ - 0 1','too many pieces'],
+    ['4k3/8/8/8/8/8/4P3/4K3 w - d6 0 12','en passant'],
+    ['4r2k/8/8/8/1b6/8/8/r3K3 w - - 0 1','More than two pieces'],
+  ]
+  for (const [fen, message] of bad) {
+    expect(() => validateFen(fen)).toThrow(message)
+    expect(() => parsePgn(`[SetUp "1"]\n[FEN "${fen}"]\n\n*`)).toThrow(message)
+  }
+  // Legal controls: promotions, double check, castling, a usable and an unusable en passant square.
+  for (const fen of ['NNNNN3/NNNNN3/8/8/8/8/8/K6k w - - 0 1','4r2k/8/8/8/1b6/8/8/4K3 w - - 0 1','r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1','4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 12']) expect(validateFen(fen)).toBe(fen)
+  expect(() => validateFen('rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1')).not.toThrow()
+})

@@ -1,7 +1,7 @@
 import {expect,it,vi} from 'vitest'
-import {ReviewEngine} from './reviewEngine'
+import {isUnfinished,ReviewEngine} from './reviewEngine'
 
-it('retries a stalled search at the original depth only once per review',async()=>{
+it('retries a stalled search at the original depth only once per move',async()=>{
   const stalled={analyze:vi.fn().mockRejectedValue(new Error('Stockfish analysis timed out.')),destroy:vi.fn(),reset:vi.fn()}
   const replacement={analyze:vi.fn().mockResolvedValueOnce({depth:18}).mockRejectedValue(new Error('Stockfish analysis timed out.')),destroy:vi.fn(),reset:vi.fn()}
   const factory=vi.fn().mockReturnValueOnce(stalled).mockReturnValue(replacement)
@@ -41,4 +41,18 @@ it('clears earlier searches before each move and drops the recovery engine after
   expect(fresh.reset).toHaveBeenCalledOnce()
   engine.destroy()
   await expect(engine.startMove()).rejects.toThrow('cancelled')
+})
+
+it('gives the next move its own retry after one could not be finished',async()=>{
+  const stalled=()=>({analyze:vi.fn().mockRejectedValue(new Error('Stockfish analysis timed out.')),destroy:vi.fn(),reset:vi.fn()})
+  const factory=vi.fn(stalled)
+  const engine=new ReviewEngine(factory)
+  const failure=await engine.analyze('position',18).catch(error=>error)
+  expect(isUnfinished(failure)).toBe(true)
+  await engine.startMove()
+  await expect(engine.analyze('position',18)).rejects.toThrow('timed out')
+  expect(factory.mock.calls).toEqual([[false],[true],[false],[true]])
+  expect(engine.retries).toBe(2)
+  expect(isUnfinished(new Error('Analysis cancelled.'))).toBe(false)
+  expect(isUnfinished(new Error('Stockfish startup timed out. Retry analysis.'))).toBe(false)
 })

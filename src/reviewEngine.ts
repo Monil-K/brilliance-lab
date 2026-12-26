@@ -3,8 +3,15 @@ import { StockfishClient } from './lib/stockfish'
 
 type WorkerClient = Engine & {destroy():void, reset():Promise<void>}
 
-// A review may contain hundreds of searches. Give a timed-out search one
-// cold retry per game. Cancellation and startup failures never restart it.
+const TIMED_OUT = 'Stockfish analysis timed out.'
+
+// The engine ran but could not settle this move. Other moves can still be graded.
+export function isUnfinished(error: unknown) {
+  return error instanceof Error && (error.message === TIMED_OUT || error.message.startsWith('Incomplete '))
+}
+
+// A review may contain hundreds of searches. Give a timed-out search one cold
+// retry per move. Cancellation and startup failures never restart it.
 export class ReviewEngine implements Engine {
   private client: WorkerClient
   private closed = false
@@ -24,7 +31,7 @@ export class ReviewEngine implements Engine {
     try {
       return await this.client.analyze(...args)
     } catch (error) {
-      if (this.closed || this.retries || !(error instanceof Error) || error.message !== 'Stockfish analysis timed out.') throw error
+      if (this.closed || this.recovering || !(error instanceof Error) || error.message !== TIMED_OUT) throw error
       this.retries++
       this.client.destroy()
       this.client = this.create(true)
